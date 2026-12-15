@@ -1,0 +1,885 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_R0805_2315cd36b56d650b/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 0,
+      "source_pads": 2,
+      "source_texts": 4,
+      "written_pins": 2,
+      "written_polylines": 3,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_rect on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'R_0805_2012Metric' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.125 x 1.5 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' paste, size 1.025 x 1.4 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1.125 x 1.5 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' paste, size 1.025 x 1.4 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 0,
+      "written_scanline_polylines": 0
+    },
+    "footprint": "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa",
+    "models": [
+      {
+        "bytes": 15084,
+        "canonical_path": "models/Resistor_SMD.3dshapes/R_0805_2012Metric.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+        "sha256": "81dcf6f1fad25c50fe6cc6d68758b3dbd555a99b42373a00e767568dce1571fd",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Resistor_SMD.3dshapes/R_0805_2012Metric.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -1.65
+      },
+      {
+        "content": "R_0805_2012Metric",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 1.65
+      },
+      {
+        "content": "SMD_2terminal_chip_molded",
+        "hidden": true,
+        "keep_upright": true,
+        "kind": "kilib_generator",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "KiLib_Generator",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 0.0,
+        "size_x": 0.5,
+        "size_y": 0.5,
+        "thickness": 0.08,
+        "x": 0.0,
+        "y": 0.0
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "R0805",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 15084,
+      "canonical_path": "models/Resistor_SMD.3dshapes/R_0805_2012Metric.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+      "sha256": "81dcf6f1fad25c50fe6cc6d68758b3dbd555a99b42373a00e767568dce1571fd",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Resistor_SMD.3dshapes/R_0805_2012Metric.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "~",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "~",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_R0805_2315cd36b56d650b/report.json",
+  "source": {
+    "footprint_identifier": "Resistor_SMD:R_0805_2012Metric",
+    "footprint_sha256": "f050b6a50cc7e6f86291fb7aa8f87b0d02255e21cfbddf291cdccc87e5889794",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "R",
+    "symbol_library": "../../../KiCad/Pickit-cache.lib",
+    "symbol_library_sha256": "2392caa9775ccf212837314970deee07105228d5070917c31d757d39af459b3d"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_R0805_2315cd36b56d650b/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "fa676a395fecca42baa6dd9c2aef178bd1c8fb02adf15e154c2b86d92494369c",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "footprint_name": "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "R1"
+    },
+    "counts": {
+      "assumptions": 1,
+      "components": 1,
+      "losses": 3,
+      "pins": 2,
+      "polylines": 3
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "ki_fp_filters"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {},
+        "message": "Physical pin numbers/connectivity records are retained; KiCad passive electrical type is not a native ERC attribute.",
+        "severity": "loss"
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "schema_version": 1,
+    "source_format": "legacy_lib",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "R",
+      "on_board": true,
+      "pin_name_offset": 0.0,
+      "pin_names_hidden": false,
+      "pin_numbers_hidden": true,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            0.0,
+            0.0,
+            0
+          ],
+          "hidden": false,
+          "name": "Datasheet",
+          "raw": [
+            "F3",
+            "",
+            "0",
+            "0",
+            "30",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Footprint": {
+          "at": [
+            -1.778,
+            0.0,
+            90
+          ],
+          "hidden": false,
+          "name": "Footprint",
+          "raw": [
+            "F2",
+            "",
+            "-70",
+            "0",
+            "30",
+            "V",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            2.032,
+            0.0,
+            90
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "F0",
+            "R",
+            "80",
+            "0",
+            "50",
+            "V",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": "R"
+        },
+        "Value": {
+          "at": [
+            0.0,
+            0.0,
+            90
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "F1",
+            "R",
+            "0",
+            "0",
+            "50",
+            "V",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": "R"
+        },
+        "ki_fp_filters": {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "hidden": true,
+          "name": "ki_fp_filters",
+          "raw": [
+            "R_*",
+            "Resistor_*"
+          ],
+          "value": "R_* Resistor_*"
+        }
+      },
+      "raw": [
+        "DEF R R 0 0 N Y 1 F N",
+        "F0 \"R\" 80 0 50 V V C CNN",
+        "F1 \"R\" 0 0 50 V V C CNN",
+        "F2 \"\" -70 0 30 V V C CNN",
+        "F3 \"\" 0 0 30 H V C CNN",
+        "$FPLIST",
+        "R_*",
+        "Resistor_*",
+        "$ENDFPLIST",
+        "DRAW",
+        "S -40 -100 40 100 0 1 10 N",
+        "X ~ 1 0 150 50 D 60 60 1 1 P",
+        "X ~ 2 0 -150 50 U 60 60 1 1 P",
+        "ENDDRAW",
+        "ENDDEF"
+      ],
+      "unit_count": 1,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  1.016,
+                  2.54
+                ],
+                "start": [
+                  -1.016,
+                  -2.54
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-40",
+                "-100",
+                "40",
+                "100",
+                "0",
+                "1",
+                "10",
+                "N"
+              ],
+              "width": 0.254
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "R_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                3.81,
+                270
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 1.27,
+              "name": "~",
+              "name_size": [
+                1.524,
+                1.524
+              ],
+              "number": "1",
+              "number_size": [
+                1.524,
+                1.524
+              ],
+              "raw": [
+                "X",
+                "~",
+                "1",
+                "0",
+                "150",
+                "50",
+                "D",
+                "60",
+                "60",
+                "1",
+                "1",
+                "P"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                -3.81,
+                90
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 1.27,
+              "name": "~",
+              "name_size": [
+                1.524,
+                1.524
+              ],
+              "number": "2",
+              "number_size": [
+                1.524,
+                1.524
+              ],
+              "raw": [
+                "X",
+                "~",
+                "2",
+                "0",
+                "-150",
+                "50",
+                "U",
+                "60",
+                "60",
+                "1",
+                "1",
+                "P"
+              ]
+            }
+          ],
+          "source_id": "R_1_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "2.3",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; source library coordinates preserved",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -1168400,
+        -3962400,
+        1168400,
+        3962400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 2,
+      "polylines": [
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1016000,
+              "y": -2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1016000,
+              "y": -2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1016000,
+              "y": 2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1016000,
+              "y": 2540000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": 3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 0,
+            "submerge": -1,
+            "value": "1",
+            "width": 0,
+            "x": 762000,
+            "y": 3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": -2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": -3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 0,
+            "submerge": -1,
+            "value": "2",
+            "width": 0,
+            "x": -762000,
+            "y": -3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 270,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "R1",
+        "width": 127000,
+        "x": 2032000,
+        "y": 0
+      },
+      "value": {
+        "angle": 270,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "R",
+        "width": 127000,
+        "x": 0,
+        "y": 0
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true
+  },
+  "target_footprint": "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa"
+}

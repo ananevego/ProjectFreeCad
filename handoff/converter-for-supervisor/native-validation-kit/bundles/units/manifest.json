@@ -1,0 +1,668 @@
+{
+  "artifact_hashes_verified": true,
+  "components": [
+    {
+      "chain_complete": true,
+      "footprint": "components/c_Array2_920a8d53d0bee6a2/footprint.fpl",
+      "gui_validated": false,
+      "id": "Array2",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 31184,
+          "canonical_path": "models/Resistor_SMD.3dshapes/R_Array_Concave_2x0603.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+          "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Concave_2x0603.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Resistor_SMD.3dshapes/R_Array_Concave_2x0603.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1.1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.1",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_Array2_920a8d53d0bee6a2/report.json",
+      "source": {
+        "footprint_identifier": "Resistor_SMD:R_Array_Concave_2x0603",
+        "footprint_sha256": "2a20378a19df8b853836a24e84c4f57086cd31b5396dd9566b9d6af25c6cbca0",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "R_Pack02_Split",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Concave_2x0603.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_Array2_920a8d53d0bee6a2/symbol.cds",
+      "target_footprint": "fp_Resistor_SMD_R_Array_Concave_2x0603_7f662ff52822a036"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_Array4_e9c4f9a4e5b43d55/footprint.fpl",
+      "gui_validated": false,
+      "id": "Array4",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 60684,
+          "canonical_path": "models/Resistor_SMD.3dshapes/R_Array_Concave_4x0603.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+          "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Concave_4x0603.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Resistor_SMD.3dshapes/R_Array_Concave_4x0603.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1.1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.1",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R3.1",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R4.1",
+                "style": 1,
+                "unit": 4
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R4.2",
+                "style": 1,
+                "unit": 4
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R3.2",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "7",
+            "pin": "7"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "8",
+            "pin": "8"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_Array4_e9c4f9a4e5b43d55/report.json",
+      "source": {
+        "footprint_identifier": "Resistor_SMD:R_Array_Concave_4x0603",
+        "footprint_sha256": "bd5991fb39612d06b71292dedc0004a404cbf8c3744f22742d59e16cc02f1e7e",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "R_Pack04_Split",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Concave_4x0603.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_Array4_e9c4f9a4e5b43d55/symbol.cds",
+      "target_footprint": "fp_Resistor_SMD_R_Array_Concave_4x0603_e417d5948ae7fceb"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_SIP4_3ac72b3c8ddc76e8/footprint.fpl",
+      "gui_validated": false,
+      "id": "SIP4",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 112384,
+          "canonical_path": "models/Resistor_THT.3dshapes/R_Array_SIP4.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+          "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Array_SIP4.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Resistor_THT.3dshapes/R_Array_SIP4.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1.1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.1",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_SIP4_3ac72b3c8ddc76e8/report.json",
+      "source": {
+        "footprint_identifier": "Resistor_THT:R_Array_SIP4",
+        "footprint_sha256": "f6735b1a668caffbac184cd2d74b796ba88d2e6d77976292b86abb00dacaac5b",
+        "selection": "source_property",
+        "source_footprint_property": "Resistor_THT:R_Array_SIP4",
+        "symbol": "R_Pack02_SIP_Split",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Array_SIP4.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_SIP4_3ac72b3c8ddc76e8/symbol.cds",
+      "target_footprint": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+    }
+  ],
+  "config_sha256": "304747e211a5ecae108b5d58aa783f8e111bb6de3fe4259c7aab730998cf46ef",
+  "files": [
+    {
+      "bytes": 768,
+      "path": "README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 2345,
+      "path": "components/c_Array2_920a8d53d0bee6a2/footprint.fpl",
+      "sha256": "c8c82924a4882bc3cef039f8101ff064956b3a306c702f43e1b12d70f754d299"
+    },
+    {
+      "bytes": 47710,
+      "path": "components/c_Array2_920a8d53d0bee6a2/report.json",
+      "sha256": "3097e04c475eabf11c19aade00662b7adc44a9329480aaaff20335b061ebd0ac"
+    },
+    {
+      "bytes": 1545,
+      "path": "components/c_Array2_920a8d53d0bee6a2/symbol.cds",
+      "sha256": "431b0f16c559123698f3c343eeff0cdd2e22d6c2887bc533520d05c2b8f75ea2"
+    },
+    {
+      "bytes": 3359,
+      "path": "components/c_Array4_e9c4f9a4e5b43d55/footprint.fpl",
+      "sha256": "854d1fb3bf065119580267c4ab32229915888e872d36d7b993f7190adcf86224"
+    },
+    {
+      "bytes": 70189,
+      "path": "components/c_Array4_e9c4f9a4e5b43d55/report.json",
+      "sha256": "d1e3b3d70de4584d51fee2aae389ab6248e507cf0052c90f6ea59f526eee15f8"
+    },
+    {
+      "bytes": 2557,
+      "path": "components/c_Array4_e9c4f9a4e5b43d55/symbol.cds",
+      "sha256": "b959ebac15dfb5c741d882f98a2fd465a48cc7a96703099d97039232ed4bfd41"
+    },
+    {
+      "bytes": 2554,
+      "path": "components/c_SIP4_3ac72b3c8ddc76e8/footprint.fpl",
+      "sha256": "d74aa5c76e1c9b5d4f05ea6b34b9c948888d2ad470b764d9cb96a2a6e6624e64"
+    },
+    {
+      "bytes": 47253,
+      "path": "components/c_SIP4_3ac72b3c8ddc76e8/report.json",
+      "sha256": "1c726121abd0fa75ba33f349a63aaf9b6f4b6f986877bc7b5a4dcc2dd8844606"
+    },
+    {
+      "bytes": 1539,
+      "path": "components/c_SIP4_3ac72b3c8ddc76e8/symbol.cds",
+      "sha256": "9f1a04b6dff3a6f9f3ddb21c490652362e4ed0198017ebc1176caa6a58dfd8e4"
+    },
+    {
+      "bytes": 31184,
+      "path": "models/Resistor_SMD.3dshapes/R_Array_Concave_2x0603.stl",
+      "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e"
+    },
+    {
+      "bytes": 60684,
+      "path": "models/Resistor_SMD.3dshapes/R_Array_Concave_4x0603.stl",
+      "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45"
+    },
+    {
+      "bytes": 112384,
+      "path": "models/Resistor_THT.3dshapes/R_Array_SIP4.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b"
+    },
+    {
+      "bytes": 31184,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+      "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e"
+    },
+    {
+      "bytes": 60684,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+      "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45"
+    },
+    {
+      "bytes": 112384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b"
+    }
+  ],
+  "gui_validated": false,
+  "kind": "component_bundle",
+  "model_geometry_validated": false,
+  "models": [
+    {
+      "bytes": 31184,
+      "canonical_path": "models/Resistor_SMD.3dshapes/R_Array_Concave_2x0603.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+      "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e",
+      "source_relative": "Resistor_SMD.3dshapes/R_Array_Concave_2x0603.stl"
+    },
+    {
+      "bytes": 60684,
+      "canonical_path": "models/Resistor_SMD.3dshapes/R_Array_Concave_4x0603.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+      "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45",
+      "source_relative": "Resistor_SMD.3dshapes/R_Array_Concave_4x0603.stl"
+    },
+    {
+      "bytes": 112384,
+      "canonical_path": "models/Resistor_THT.3dshapes/R_Array_SIP4.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b",
+      "source_relative": "Resistor_THT.3dshapes/R_Array_SIP4.stl"
+    }
+  ],
+  "native_import_verified": false,
+  "native_setup": {
+    "3d_folder": "openscad_models/Bundle.3dshapes",
+    "freepcb_version": "2.428",
+    "project_units": "MM",
+    "schemator_version": "1.429"
+  },
+  "schema_version": 1,
+  "settings": {
+    "allow_missing_models": false,
+    "aperture_defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "strict": false,
+    "symbol_unit_gap_mm": 2.54
+  },
+  "summary": {
+    "complete_chains": 3,
+    "generated_components": 3,
+    "generated_with_loss": 3,
+    "models": 3,
+    "total": 3
+  }
+}

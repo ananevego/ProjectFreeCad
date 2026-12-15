@@ -1,0 +1,373 @@
+{
+  "artifact_hashes_verified": true,
+  "components": [
+    {
+      "chain_complete": true,
+      "footprint": "components/c_FilledDiode_734fee43cd3e1af8/footprint.fpl",
+      "gui_validated": false,
+      "id": "FilledDiode",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 36384,
+          "canonical_path": "models/Diode_SMD.3dshapes/D_SOD-123.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+          "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Diode_SMD.3dshapes/D_SOD-123.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "K",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "A",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_FilledDiode_734fee43cd3e1af8/report.json",
+      "source": {
+        "footprint_identifier": "Diode_SMD:D_SOD-123",
+        "footprint_sha256": "fd16785935b01254e1076f490e12f0f096da73cf087adefce51225585c62557a",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "D_Filled",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_FilledDiode_734fee43cd3e1af8/symbol.cds",
+      "target_footprint": "fp_Diode_SMD_D_SOD-123_5cf3c48f62b532fb"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_MeterText_ac5edd0f7d9662ab/footprint.fpl",
+      "gui_validated": false,
+      "id": "MeterText",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 89984,
+          "canonical_path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+          "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "-",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_MeterText_ac5edd0f7d9662ab/report.json",
+      "source": {
+        "footprint_identifier": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+        "footprint_sha256": "5301303268f72ba9cc94b7fdbac355951933e6854272ce8d300b679b86b5d45d",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "Ammeter_DC",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_MeterText_ac5edd0f7d9662ab/symbol.cds",
+      "target_footprint": "fp_Connector_PinHeader_2.54mm_PinHeader_1x02_P2.54mm_Vertical_4e7324257e832076"
+    }
+  ],
+  "config_sha256": "a7931e443315c0df5f3454233a373406e4d16ca1bbfb26589edf4d3596b73c50",
+  "files": [
+    {
+      "bytes": 768,
+      "path": "README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 2383,
+      "path": "components/c_FilledDiode_734fee43cd3e1af8/footprint.fpl",
+      "sha256": "0eb42e706519edd21dbed3c859d34ca4d9042a7d09fce3e415ff6884357160a6"
+    },
+    {
+      "bytes": 55437,
+      "path": "components/c_FilledDiode_734fee43cd3e1af8/report.json",
+      "sha256": "f81ea1f7d100a74821f7ce33ce5f8a018f8c42fefd7169520a7ac4801a3cb24f"
+    },
+    {
+      "bytes": 3199,
+      "path": "components/c_FilledDiode_734fee43cd3e1af8/symbol.cds",
+      "sha256": "9e977ea015d2f569d3b84e87c6a48b5b8fb3500bd92e6845e8ea32412dbdbf4f"
+    },
+    {
+      "bytes": 2463,
+      "path": "components/c_MeterText_ac5edd0f7d9662ab/footprint.fpl",
+      "sha256": "5592ed8d1a243cd96672937edfe6b3f1e631844992da2464ca8f504a3441396c"
+    },
+    {
+      "bytes": 55637,
+      "path": "components/c_MeterText_ac5edd0f7d9662ab/report.json",
+      "sha256": "076e10fd651e68f1b0e05deb4e9ff4e287dc4a6f7a488a641efd0db2c7f2e3fc"
+    },
+    {
+      "bytes": 2733,
+      "path": "components/c_MeterText_ac5edd0f7d9662ab/symbol.cds",
+      "sha256": "78af9ba1de6c7faacb1b0fabd22211342574f627fc0a97ed24b640c53f39f8bd"
+    },
+    {
+      "bytes": 89984,
+      "path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.stl",
+      "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac"
+    },
+    {
+      "bytes": 36384,
+      "path": "models/Diode_SMD.3dshapes/D_SOD-123.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4"
+    },
+    {
+      "bytes": 89984,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+      "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac"
+    },
+    {
+      "bytes": 36384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4"
+    }
+  ],
+  "gui_validated": false,
+  "kind": "component_bundle",
+  "model_geometry_validated": false,
+  "models": [
+    {
+      "bytes": 89984,
+      "canonical_path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+      "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac",
+      "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.stl"
+    },
+    {
+      "bytes": 36384,
+      "canonical_path": "models/Diode_SMD.3dshapes/D_SOD-123.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4",
+      "source_relative": "Diode_SMD.3dshapes/D_SOD-123.stl"
+    }
+  ],
+  "native_import_verified": false,
+  "native_setup": {
+    "3d_folder": "openscad_models/Bundle.3dshapes",
+    "freepcb_version": "2.428",
+    "project_units": "MM",
+    "schemator_version": "1.429"
+  },
+  "schema_version": 1,
+  "settings": {
+    "allow_missing_models": false,
+    "aperture_defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "strict": false,
+    "symbol_fill_tolerance_mm": 0.01
+  },
+  "summary": {
+    "complete_chains": 2,
+    "generated_components": 2,
+    "generated_with_loss": 2,
+    "models": 2,
+    "total": 2
+  }
+}

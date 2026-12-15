@@ -1,0 +1,1769 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_Header6_edd519247221ce9a/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "3",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "4",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "5",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "6",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 0,
+      "source_pads": 6,
+      "source_texts": 4,
+      "written_pins": 6,
+      "written_polylines": 11,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_rect on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'PinHeader_1x06_P2.54mm_Vertical' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.8 x 1.8 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1.8 x 1.8 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '3' mask, size 1.8 x 1.8 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '4' mask, size 1.8 x 1.8 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '5' mask, size 1.8 x 1.8 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '6' mask, size 1.8 x 1.8 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 0,
+      "written_scanline_polylines": 0
+    },
+    "footprint": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e",
+    "models": [
+      {
+        "bytes": 258184,
+        "canonical_path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+        "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -2.38
+      },
+      {
+        "content": "PinHeader_1x06_P2.54mm_Vertical",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 15.08
+      },
+      {
+        "content": "connector/pin_header_socket",
+        "hidden": true,
+        "keep_upright": true,
+        "kind": "kilib_generator",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "KiLib_Generator",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 90.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 6.35
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "Header6",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 258184,
+      "canonical_path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "P1",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "P2",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "P3",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "3",
+        "pin": "3"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "P4",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "4",
+        "pin": "4"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "P5",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "5",
+        "pin": "5"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "P6",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "6",
+        "pin": "6"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_Header6_edd519247221ce9a/report.json",
+  "source": {
+    "footprint_identifier": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "footprint_sha256": "5f2993c50dbd5024384bf6fa972fcd10d40d0837039e1e371b326a27d9f5b8b7",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "CONN_01X06",
+    "symbol_library": "../../../KiCad/Pickit-cache.lib",
+    "symbol_library_sha256": "2392caa9775ccf212837314970deee07105228d5070917c31d757d39af459b3d"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_Header6_edd519247221ce9a/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "6e327684282ee0c7a95658a3d62ce6ead8aa69dbf5169e08ef9c1cf1a1c241db",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "footprint_name": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "P1"
+    },
+    "counts": {
+      "assumptions": 8,
+      "components": 1,
+      "losses": 4,
+      "pins": 6,
+      "polylines": 13
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "ki_fp_filters"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 0,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 1,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 2,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 3,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 4,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 5,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 6,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {},
+        "message": "Physical pin numbers/connectivity records are retained; KiCad passive electrical type is not a native ERC attribute.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_PIN_LABEL_LAYOUT",
+        "context": {},
+        "message": "Pin numbers/names use a declared horizontal placement policy; exact KiCad automatic label layout is not reproduced.",
+        "severity": "loss"
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "schema_version": 1,
+    "source_format": "legacy_lib",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "CONN_01X06",
+      "on_board": true,
+      "pin_name_offset": 1.016,
+      "pin_names_hidden": true,
+      "pin_numbers_hidden": false,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            0.0,
+            0.0,
+            0
+          ],
+          "hidden": false,
+          "name": "Datasheet",
+          "raw": [
+            "F3",
+            "",
+            "0",
+            "0",
+            "60",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Footprint": {
+          "at": [
+            0.0,
+            0.0,
+            0
+          ],
+          "hidden": false,
+          "name": "Footprint",
+          "raw": [
+            "F2",
+            "",
+            "0",
+            "0",
+            "60",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            0.0,
+            8.889999999999999,
+            0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "F0",
+            "P",
+            "0",
+            "350",
+            "50",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": "P"
+        },
+        "Value": {
+          "at": [
+            2.54,
+            0.0,
+            90
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "F1",
+            "CONN_01X06",
+            "100",
+            "0",
+            "50",
+            "V",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": "CONN_01X06"
+        },
+        "ki_fp_filters": {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "hidden": true,
+          "name": "ki_fp_filters",
+          "raw": [
+            "Pin_Header_Straight_1X06",
+            "Pin_Header_Angled_1X06",
+            "Socket_Strip_Straight_1X06",
+            "Socket_Strip_Angled_1X06"
+          ],
+          "value": "Pin_Header_Straight_1X06 Pin_Header_Angled_1X06 Socket_Strip_Straight_1X06 Socket_Strip_Angled_1X06"
+        }
+      },
+      "raw": [
+        "DEF CONN_01X06 P 0 40 Y N 1 F N",
+        "F0 \"P\" 0 350 50 H V C CNN",
+        "F1 \"CONN_01X06\" 100 0 50 V V C CNN",
+        "F2 \"\" 0 0 60 H V C CNN",
+        "F3 \"\" 0 0 60 H V C CNN",
+        "$FPLIST",
+        "Pin_Header_Straight_1X06",
+        "Pin_Header_Angled_1X06",
+        "Socket_Strip_Straight_1X06",
+        "Socket_Strip_Angled_1X06",
+        "$ENDFPLIST",
+        "DRAW",
+        "S -50 -245 10 -255 0 1 0 N",
+        "S -50 -145 10 -155 0 1 0 N",
+        "S -50 -45 10 -55 0 1 0 N",
+        "S -50 55 10 45 0 1 0 N",
+        "S -50 155 10 145 0 1 0 N",
+        "S -50 255 10 245 0 1 0 N",
+        "S -50 300 50 -300 0 1 0 N",
+        "X P1 1 -200 250 150 R 50 50 1 1 P",
+        "X P2 2 -200 150 150 R 50 50 1 1 P",
+        "X P3 3 -200 50 150 R 50 50 1 1 P",
+        "X P4 4 -200 -50 150 R 50 50 1 1 P",
+        "X P5 5 -200 -150 150 R 50 50 1 1 P",
+        "X P6 6 -200 -250 150 R 50 50 1 1 P",
+        "ENDDRAW",
+        "ENDDEF"
+      ],
+      "unit_count": 1,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  0.254,
+                  -6.476999999999999
+                ],
+                "start": [
+                  -1.27,
+                  -6.223
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-50",
+                "-245",
+                "10",
+                "-255",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  0.254,
+                  -3.937
+                ],
+                "start": [
+                  -1.27,
+                  -3.683
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-50",
+                "-145",
+                "10",
+                "-155",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  0.254,
+                  -1.397
+                ],
+                "start": [
+                  -1.27,
+                  -1.143
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-50",
+                "-45",
+                "10",
+                "-55",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  0.254,
+                  1.143
+                ],
+                "start": [
+                  -1.27,
+                  1.397
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-50",
+                "55",
+                "10",
+                "45",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  0.254,
+                  3.683
+                ],
+                "start": [
+                  -1.27,
+                  3.937
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-50",
+                "155",
+                "10",
+                "145",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  0.254,
+                  6.223
+                ],
+                "start": [
+                  -1.27,
+                  6.476999999999999
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-50",
+                "255",
+                "10",
+                "245",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  1.27,
+                  -7.62
+                ],
+                "start": [
+                  -1.27,
+                  7.62
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-50",
+                "300",
+                "50",
+                "-300",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "CONN_01X06_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                -5.08,
+                6.35,
+                0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 3.81,
+              "name": "P1",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "1",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "P1",
+                "1",
+                "-200",
+                "250",
+                "150",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "P"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -5.08,
+                3.81,
+                0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 3.81,
+              "name": "P2",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "2",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "P2",
+                "2",
+                "-200",
+                "150",
+                "150",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "P"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -5.08,
+                1.27,
+                0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 3.81,
+              "name": "P3",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "3",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "P3",
+                "3",
+                "-200",
+                "50",
+                "150",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "P"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -5.08,
+                -1.27,
+                0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 3.81,
+              "name": "P4",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "4",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "P4",
+                "4",
+                "-200",
+                "-50",
+                "150",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "P"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -5.08,
+                -3.81,
+                0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 3.81,
+              "name": "P5",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "5",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "P5",
+                "5",
+                "-200",
+                "-150",
+                "150",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "P"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -5.08,
+                -6.35,
+                0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 3.81,
+              "name": "P6",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "6",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "P6",
+                "6",
+                "-200",
+                "-250",
+                "150",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "P"
+              ]
+            }
+          ],
+          "source_id": "CONN_01X06_1_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "2.3",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; source library coordinates preserved",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -5232400,
+        -7772400,
+        1422400,
+        7772400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 6,
+      "polylines": [
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -6223000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": -6223000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": -6477000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -6477000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -3683000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": -3683000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": -3937000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -3937000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -1143000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": -1143000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": -1397000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -1397000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 1397000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": 1397000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": 1143000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 1143000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 3937000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": 3937000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": 3683000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 3683000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 6477000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": 6477000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 254000,
+              "y": 6223000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 6223000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -7620000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 6350000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -5080000,
+              "y": 6350000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "1",
+            "width": 127000,
+            "x": -3175000,
+            "y": 6985000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 3810000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -5080000,
+              "y": 3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "2",
+            "width": 127000,
+            "x": -3175000,
+            "y": 4445000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 1270000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -5080000,
+              "y": 1270000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "3",
+            "width": 127000,
+            "x": -3175000,
+            "y": 1905000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -1270000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -5080000,
+              "y": -1270000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "4",
+            "width": 127000,
+            "x": -3175000,
+            "y": -635000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -3810000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -5080000,
+              "y": -3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "5",
+            "width": 127000,
+            "x": -3175000,
+            "y": -3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -6350000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -5080000,
+              "y": -6350000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "6",
+            "width": 127000,
+            "x": -3175000,
+            "y": -5715000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 0,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "P1",
+        "width": 127000,
+        "x": 0,
+        "y": 8890000
+      },
+      "value": {
+        "angle": 270,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "CONN_01X06",
+        "width": 127000,
+        "x": 2540000,
+        "y": 0
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true
+  },
+  "target_footprint": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e"
+}

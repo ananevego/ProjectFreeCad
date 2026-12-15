@@ -1,0 +1,385 @@
+{
+  "artifact_hashes_verified": true,
+  "components": [
+    {
+      "chain_complete": true,
+      "footprint": "components/c_SCR_AGK_aea457d3cec5fc68/footprint.fpl",
+      "gui_validated": false,
+      "id": "SCR_AGK",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 36684,
+          "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+          "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "A",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "G",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "K",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_SCR_AGK_aea457d3cec5fc68/report.json",
+      "source": {
+        "footprint_identifier": "Package_TO_SOT_SMD:SOT-23",
+        "footprint_sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "Q_SCR_AGK",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_SCR_AGK_aea457d3cec5fc68/symbol.cds",
+      "target_footprint": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_Speaker_a9e0c70585121f5f/footprint.fpl",
+      "gui_validated": false,
+      "id": "Speaker",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 226584,
+          "canonical_path": "models/Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+          "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_Speaker_a9e0c70585121f5f/report.json",
+      "source": {
+        "footprint_identifier": "Buzzer_Beeper:Speaker_CUI_CMR-1206S-67",
+        "footprint_sha256": "147b68c1962d67c3908892fb4611adfb272c48ffe6969c44b156eed6a6b487cd",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "Speaker",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_Speaker_a9e0c70585121f5f/symbol.cds",
+      "target_footprint": "fp_Buzzer_Beeper_Speaker_CUI_CMR-1206S-67_2f7dd506407e1e19"
+    }
+  ],
+  "config_sha256": "9037277c68413b2cd05bbc11ca77b9747d9c2df5b1edef15e2ef1809906755f1",
+  "files": [
+    {
+      "bytes": 768,
+      "path": "README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 3066,
+      "path": "components/c_SCR_AGK_aea457d3cec5fc68/footprint.fpl",
+      "sha256": "1c2300da7dd381fab9d1d246618247d55db98266b53fb38ad7e8aa8ad01191ff"
+    },
+    {
+      "bytes": 47162,
+      "path": "components/c_SCR_AGK_aea457d3cec5fc68/report.json",
+      "sha256": "d9858b1d706331ab81a91b71f17212674f7983fa607206c3f9e60a7eec657ba6"
+    },
+    {
+      "bytes": 1476,
+      "path": "components/c_SCR_AGK_aea457d3cec5fc68/symbol.cds",
+      "sha256": "b150df233aec73e23ede4be9223d2139525d3a7ef0e54a8b8364ce65e45f9592"
+    },
+    {
+      "bytes": 2423,
+      "path": "components/c_Speaker_a9e0c70585121f5f/footprint.fpl",
+      "sha256": "ef3b9ec18dce70ac18028c978a2485eebd677a1d67c987589ee852775c487c9d"
+    },
+    {
+      "bytes": 36763,
+      "path": "components/c_Speaker_a9e0c70585121f5f/report.json",
+      "sha256": "835d221429bec5479530bec0d15a07b5c6d3c418b1c15ee6c0be8f07a02a6c8f"
+    },
+    {
+      "bytes": 1245,
+      "path": "components/c_Speaker_a9e0c70585121f5f/symbol.cds",
+      "sha256": "ab4d6cd93b3795200ea8519dd9fe728b58e2c535ab9e9e83d9e75f8bb8736239"
+    },
+    {
+      "bytes": 226584,
+      "path": "models/Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.stl",
+      "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67"
+    },
+    {
+      "bytes": 36684,
+      "path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338"
+    },
+    {
+      "bytes": 226584,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+      "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67"
+    },
+    {
+      "bytes": 36684,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338"
+    }
+  ],
+  "gui_validated": false,
+  "kind": "component_bundle",
+  "model_geometry_validated": false,
+  "models": [
+    {
+      "bytes": 226584,
+      "canonical_path": "models/Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+      "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67",
+      "source_relative": "Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.stl"
+    },
+    {
+      "bytes": 36684,
+      "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338",
+      "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23.stl"
+    }
+  ],
+  "native_import_verified": false,
+  "native_setup": {
+    "3d_folder": "openscad_models/Bundle.3dshapes",
+    "freepcb_version": "2.428",
+    "project_units": "MM",
+    "schemator_version": "1.429"
+  },
+  "schema_version": 1,
+  "settings": {
+    "allow_missing_models": false,
+    "aperture_defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "strict": false
+  },
+  "summary": {
+    "complete_chains": 2,
+    "generated_components": 2,
+    "generated_with_loss": 2,
+    "models": 2,
+    "total": 2
+  }
+}

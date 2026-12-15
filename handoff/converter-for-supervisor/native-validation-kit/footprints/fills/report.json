@@ -1,0 +1,203 @@
+{
+  "apertures": {
+    "defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "footprint_settings": {
+      "mask_margin": null,
+      "paste_margin": null,
+      "paste_ratio": null
+    },
+    "pads": [
+      {
+        "name": "1",
+        "resolved": {
+          "mask_margin": 0.05,
+          "paste_margin": 0,
+          "paste_ratio": 0
+        },
+        "source": {
+          "mask_margin": null,
+          "paste_margin": null,
+          "paste_ratio": null
+        }
+      }
+    ]
+  },
+  "coordinates": {
+    "centroid": "computed_by_target_reader",
+    "origin_translation_mm": [
+      0,
+      0
+    ],
+    "units": "NM",
+    "y_inverted": true
+  },
+  "counts": {
+    "matched_models": 0,
+    "source_filled_circles": 2,
+    "source_filled_polygons": 0,
+    "source_pads": 1,
+    "source_texts": 2,
+    "written_pins": 1,
+    "written_polylines": 92,
+    "written_user_texts": 0
+  },
+  "curve_tolerance_mm": 0.01,
+  "diagnostics": [
+    {
+      "code": "TEXT_UPRIGHT_UNVERIFIED",
+      "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+      "severity": "assumption"
+    },
+    {
+      "code": "TEXT_DYNAMIC",
+      "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+      "severity": "info"
+    },
+    {
+      "code": "TEXT_DYNAMIC",
+      "message": "value content 'FilledCircle_Control' belongs to the placed component, not .fpl",
+      "severity": "info"
+    },
+    {
+      "code": "TEXT_ANCHOR",
+      "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+      "severity": "assumption"
+    },
+    {
+      "code": "CURVE_APPROXIMATED",
+      "message": "filled fp_circle on F.SilkS, chord error <= 0.00499 mm; nominal disk covered by boundary strokes",
+      "severity": "approximation"
+    },
+    {
+      "code": "FILL_APPROXIMATED",
+      "message": "circle 1 on F.SilkS; boundary + 60 overlapping strokes, encoded expansion <= 0.01 mm",
+      "severity": "approximation"
+    },
+    {
+      "code": "CURVE_APPROXIMATED",
+      "message": "filled fp_circle on B.SilkS, chord error <= 0.01 mm; nominal disk covered by boundary strokes",
+      "severity": "approximation"
+    },
+    {
+      "code": "FILL_APPROXIMATED",
+      "message": "circle 2 on B.SilkS; boundary + 30 overlapping strokes, encoded expansion <= 0.01 mm",
+      "severity": "approximation"
+    },
+    {
+      "code": "FILL_STROKE_MODEL",
+      "message": "fill bound assumes ideal round-ended target strokes; GUI rasterization not validated",
+      "severity": "assumption"
+    },
+    {
+      "code": "FILL_EXPORT_UNVERIFIED",
+      "message": "FreePCB Gerber minimum stroke settings can widen lines or suppress very thin lines; manufacturing validation pending",
+      "severity": "assumption"
+    },
+    {
+      "code": "MODEL_MISSING",
+      "message": "no KiCad model reference; no basename guessing",
+      "severity": "loss"
+    },
+    {
+      "code": "APERTURE_EXPLICIT",
+      "message": "pad '1' mask, size 1.125 x 1.5 mm",
+      "severity": "info"
+    },
+    {
+      "code": "APERTURE_EXPLICIT",
+      "message": "pad '1' paste, size 1.025 x 1.4 mm",
+      "severity": "info"
+    }
+  ],
+  "fills": {
+    "circle_bounds": {
+      "max_boundary_error_mm": 0.01,
+      "max_inward_boundary_error_mm": 0.01,
+      "max_outward_boundary_error_mm": 0.01,
+      "model": "ideal_round_ended",
+      "nominal_disks_covered": true
+    },
+    "gui_validated": false,
+    "manufacturing_validated": false,
+    "policy": "overlapping_strokes",
+    "source_circles": [
+      {
+        "center": [
+          1.8,
+          -0.8
+        ],
+        "end": [
+          2.1,
+          -0.8
+        ],
+        "layer": "F.SilkS",
+        "width": 0.0
+      },
+      {
+        "center": [
+          -1.8,
+          0.8
+        ],
+        "end": [
+          -1.8,
+          1.1
+        ],
+        "layer": "B.SilkS",
+        "width": 0.04
+      }
+    ],
+    "source_polygons": [],
+    "stroke_model": "ideal_round_ended",
+    "tolerance_mm": 0.01,
+    "written_boundary_polylines": 2,
+    "written_scanline_polylines": 90
+  },
+  "footprint": "FilledCircle_Control",
+  "models": [],
+  "schema_version": 1,
+  "source_texts": [
+    {
+      "content": "REF**",
+      "hidden": false,
+      "keep_upright": true,
+      "kind": "reference",
+      "layer": "F.SilkS",
+      "mirror": false,
+      "property_name": null,
+      "rotation": 0,
+      "size_x": 1.0,
+      "size_y": 1.0,
+      "thickness": 0.15,
+      "x": 0.0,
+      "y": -2.0
+    },
+    {
+      "content": "FilledCircle_Control",
+      "hidden": false,
+      "keep_upright": true,
+      "kind": "value",
+      "layer": "F.SilkS",
+      "mirror": false,
+      "property_name": null,
+      "rotation": 0,
+      "size_x": 1.0,
+      "size_y": 1.0,
+      "thickness": 0.15,
+      "x": 0.0,
+      "y": 2.0
+    }
+  ],
+  "status": "generated_with_loss",
+  "target": {
+    "application": "FreePCB2",
+    "format": "fpl",
+    "gui_validated": false,
+    "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+    "version": "2.428"
+  },
+  "text_variable_bindings": {}
+}

@@ -1,0 +1,199 @@
+{
+  "apertures": {
+    "defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "footprint_settings": {
+      "mask_margin": null,
+      "paste_margin": null,
+      "paste_ratio": null
+    },
+    "pads": [
+      {
+        "name": "",
+        "resolved": {
+          "mask_margin": 0.05,
+          "paste_margin": 0,
+          "paste_ratio": 0
+        },
+        "source": {
+          "mask_margin": null,
+          "paste_margin": null,
+          "paste_ratio": null
+        }
+      }
+    ]
+  },
+  "coordinates": {
+    "centroid": "computed_by_target_reader",
+    "origin_translation_mm": [
+      0,
+      0
+    ],
+    "units": "NM",
+    "y_inverted": true
+  },
+  "counts": {
+    "matched_models": 0,
+    "source_filled_polygons": 0,
+    "source_pads": 1,
+    "source_texts": 4,
+    "written_pins": 1,
+    "written_polylines": 1,
+    "written_user_texts": 0
+  },
+  "curve_tolerance_mm": 0.01,
+  "diagnostics": [
+    {
+      "code": "CURVE_APPROXIMATED",
+      "message": "fp_circle on Cmts.User, chord error <= 0.01 mm",
+      "severity": "approximation"
+    },
+    {
+      "code": "USER_LAYER_APPROXIMATED",
+      "message": "Cmts.User exported to FreePCB top notes; source layer distinction lost",
+      "severity": "loss"
+    },
+    {
+      "code": "GRAPHIC_LAYER_SKIPPED",
+      "message": "fp_circle on F.CrtYd",
+      "severity": "loss"
+    },
+    {
+      "code": "NPTH_LIMIT",
+      "message": "hole with no copper; .fpl has no explicit plating flag",
+      "severity": "assumption"
+    },
+    {
+      "code": "TEXT_UPRIGHT_UNVERIFIED",
+      "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+      "severity": "assumption"
+    },
+    {
+      "code": "TEXT_DYNAMIC",
+      "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+      "severity": "info"
+    },
+    {
+      "code": "TEXT_FIELD_LAYER",
+      "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+      "severity": "loss"
+    },
+    {
+      "code": "TEXT_DYNAMIC",
+      "message": "value content 'MountingHole_3.2mm_M3' belongs to the placed component, not .fpl",
+      "severity": "info"
+    },
+    {
+      "code": "TEXT_ANCHOR",
+      "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+      "severity": "assumption"
+    },
+    {
+      "code": "MODEL_MISSING",
+      "message": "no KiCad model reference; no basename guessing",
+      "severity": "loss"
+    },
+    {
+      "code": "APERTURE_EXPLICIT",
+      "message": "pad '' mask, size 3.3 x 3.3 mm",
+      "severity": "info"
+    },
+    {
+      "code": "TEXT_VARIABLE_UNRESOLVED",
+      "message": "skipped '${REFERENCE}'; explicit binding required",
+      "severity": "loss"
+    },
+    {
+      "code": "NPTH_NAME",
+      "message": "unnamed hole assigned __NPTH_1",
+      "severity": "info"
+    }
+  ],
+  "fills": {
+    "gui_validated": false,
+    "manufacturing_validated": false,
+    "policy": "overlapping_strokes",
+    "source_polygons": [],
+    "stroke_model": "ideal_round_ended",
+    "tolerance_mm": 0.01,
+    "written_boundary_polylines": 0,
+    "written_scanline_polylines": 0
+  },
+  "footprint": "MountingHole_3.2mm_M3",
+  "models": [],
+  "schema_version": 1,
+  "source_texts": [
+    {
+      "content": "REF**",
+      "hidden": false,
+      "keep_upright": true,
+      "kind": "reference",
+      "layer": "F.SilkS",
+      "mirror": false,
+      "property_name": "Reference",
+      "rotation": 0.0,
+      "size_x": 1.0,
+      "size_y": 1.0,
+      "thickness": 0.15,
+      "x": 0.0,
+      "y": -4.15
+    },
+    {
+      "content": "MountingHole_3.2mm_M3",
+      "hidden": false,
+      "keep_upright": true,
+      "kind": "value",
+      "layer": "F.Fab",
+      "mirror": false,
+      "property_name": "Value",
+      "rotation": 0.0,
+      "size_x": 1.0,
+      "size_y": 1.0,
+      "thickness": 0.15,
+      "x": 0.0,
+      "y": 4.15
+    },
+    {
+      "content": "mounting_hardware/mounting_hole",
+      "hidden": true,
+      "keep_upright": true,
+      "kind": "kilib_generator",
+      "layer": "F.SilkS",
+      "mirror": false,
+      "property_name": "KiLib_Generator",
+      "rotation": 0.0,
+      "size_x": 1.0,
+      "size_y": 1.0,
+      "thickness": 0.15,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "content": "${REFERENCE}",
+      "hidden": false,
+      "keep_upright": true,
+      "kind": "user",
+      "layer": "F.Fab",
+      "mirror": false,
+      "property_name": null,
+      "rotation": 0.0,
+      "size_x": 1.0,
+      "size_y": 1.0,
+      "thickness": 0.15,
+      "x": 0.0,
+      "y": 0.0
+    }
+  ],
+  "status": "generated_with_loss",
+  "target": {
+    "application": "FreePCB2",
+    "format": "fpl",
+    "gui_validated": false,
+    "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+    "version": "2.428"
+  },
+  "text_variable_bindings": {}
+}

@@ -1,0 +1,938 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_C0805_492de31517d31f79/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 0,
+      "source_pads": 2,
+      "source_texts": 4,
+      "written_pins": 2,
+      "written_polylines": 3,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_rect on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'C_0805_2012Metric' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.1 x 1.55 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' paste, size 1 x 1.45 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1.1 x 1.55 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' paste, size 1 x 1.45 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 0,
+      "written_scanline_polylines": 0
+    },
+    "footprint": "fp_Capacitor_SMD_C_0805_2012Metric_9a78116e32b1fd6a",
+    "models": [
+      {
+        "bytes": 21384,
+        "canonical_path": "models/Capacitor_SMD.3dshapes/C_0805_2012Metric.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+        "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -1.68
+      },
+      {
+        "content": "C_0805_2012Metric",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 1.68
+      },
+      {
+        "content": "SMD_2terminal_chip_molded",
+        "hidden": true,
+        "keep_upright": true,
+        "kind": "kilib_generator",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "KiLib_Generator",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 0.0,
+        "size_x": 0.5,
+        "size_y": 0.5,
+        "thickness": 0.08,
+        "x": 0.0,
+        "y": 0.0
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "C0805",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 21384,
+      "canonical_path": "models/Capacitor_SMD.3dshapes/C_0805_2012Metric.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "~",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "~",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_C0805_492de31517d31f79/report.json",
+  "source": {
+    "footprint_identifier": "Capacitor_SMD:C_0805_2012Metric",
+    "footprint_sha256": "62775a51fe74ba7f1b572de327bdbd3fc92582721b2abcaa47787865590d89cb",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "C",
+    "symbol_library": "../../../KiCad/Pickit-cache.lib",
+    "symbol_library_sha256": "2392caa9775ccf212837314970deee07105228d5070917c31d757d39af459b3d"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_C0805_492de31517d31f79/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "7c4a4b6c5f8879125c71dfca5eb0fad274b18ef3e5207be81a618c6d3ea722de",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "footprint_name": "fp_Capacitor_SMD_C_0805_2012Metric_9a78116e32b1fd6a",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "C1"
+    },
+    "counts": {
+      "assumptions": 1,
+      "components": 1,
+      "losses": 3,
+      "pins": 2,
+      "polylines": 4
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Capacitor_SMD_C_0805_2012Metric_9a78116e32b1fd6a"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "ki_fp_filters"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {},
+        "message": "Physical pin numbers/connectivity records are retained; KiCad passive electrical type is not a native ERC attribute.",
+        "severity": "loss"
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "schema_version": 1,
+    "source_format": "legacy_lib",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "C",
+      "on_board": true,
+      "pin_name_offset": 0.254,
+      "pin_names_hidden": false,
+      "pin_numbers_hidden": true,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            0.0,
+            0.0,
+            0
+          ],
+          "hidden": false,
+          "name": "Datasheet",
+          "raw": [
+            "F3",
+            "",
+            "0",
+            "0",
+            "60",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Footprint": {
+          "at": [
+            0.9652,
+            -3.81,
+            0
+          ],
+          "hidden": false,
+          "name": "Footprint",
+          "raw": [
+            "F2",
+            "",
+            "38",
+            "-150",
+            "30",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            0.635,
+            2.54,
+            0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "F0",
+            "C",
+            "25",
+            "100",
+            "50",
+            "H",
+            "V",
+            "L",
+            "CNN"
+          ],
+          "value": "C"
+        },
+        "Value": {
+          "at": [
+            0.635,
+            -2.54,
+            0
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "F1",
+            "C",
+            "25",
+            "-100",
+            "50",
+            "H",
+            "V",
+            "L",
+            "CNN"
+          ],
+          "value": "C"
+        },
+        "ki_fp_filters": {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "hidden": true,
+          "name": "ki_fp_filters",
+          "raw": [
+            "C?",
+            "C_????_*",
+            "C_????",
+            "SMD*_c",
+            "Capacitor*"
+          ],
+          "value": "C? C_????_* C_???? SMD*_c Capacitor*"
+        }
+      },
+      "raw": [
+        "DEF C C 0 10 N Y 1 F N",
+        "F0 \"C\" 25 100 50 H V L CNN",
+        "F1 \"C\" 25 -100 50 H V L CNN",
+        "F2 \"\" 38 -150 30 H V C CNN",
+        "F3 \"\" 0 0 60 H V C CNN",
+        "$FPLIST",
+        "C?",
+        "C_????_*",
+        "C_????",
+        "SMD*_c",
+        "Capacitor*",
+        "$ENDFPLIST",
+        "DRAW",
+        "P 2 0 1 20  -80 -30  80 -30 N",
+        "P 2 0 1 20  -80 30  80 30 N",
+        "X ~ 1 0 150 110 D 40 40 1 1 P",
+        "X ~ 2 0 -150 110 U 40 40 1 1 P",
+        "ENDDRAW",
+        "ENDDEF"
+      ],
+      "unit_count": 1,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    -2.032,
+                    -0.762
+                  ],
+                  [
+                    2.032,
+                    -0.762
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "P",
+                "2",
+                "0",
+                "1",
+                "20",
+                "-80",
+                "-30",
+                "80",
+                "-30",
+                "N"
+              ],
+              "width": 0.508
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    -2.032,
+                    0.762
+                  ],
+                  [
+                    2.032,
+                    0.762
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "P",
+                "2",
+                "0",
+                "1",
+                "20",
+                "-80",
+                "30",
+                "80",
+                "30",
+                "N"
+              ],
+              "width": 0.508
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "C_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                3.81,
+                270
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.794,
+              "name": "~",
+              "name_size": [
+                1.016,
+                1.016
+              ],
+              "number": "1",
+              "number_size": [
+                1.016,
+                1.016
+              ],
+              "raw": [
+                "X",
+                "~",
+                "1",
+                "0",
+                "150",
+                "110",
+                "D",
+                "40",
+                "40",
+                "1",
+                "1",
+                "P"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                -3.81,
+                90
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.794,
+              "name": "~",
+              "name_size": [
+                1.016,
+                1.016
+              ],
+              "number": "2",
+              "number_size": [
+                1.016,
+                1.016
+              ],
+              "raw": [
+                "X",
+                "~",
+                "2",
+                "0",
+                "-150",
+                "110",
+                "U",
+                "40",
+                "40",
+                "1",
+                "1",
+                "P"
+              ]
+            }
+          ],
+          "source_id": "C_1_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "2.3",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; source library coordinates preserved",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -2311400,
+        -4089400,
+        2311400,
+        4089400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Capacitor_SMD_C_0805_2012Metric_9a78116e32b1fd6a",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 2,
+      "polylines": [
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -2032000,
+              "y": -762000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 2032000,
+              "y": -762000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 508000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -2032000,
+              "y": 762000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 2032000,
+              "y": 762000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 508000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 1016000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": 3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 0,
+            "submerge": -1,
+            "value": "1",
+            "width": 0,
+            "x": 508000,
+            "y": 2413000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": -1016000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": -3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 0,
+            "submerge": -1,
+            "value": "2",
+            "width": 0,
+            "x": -508000,
+            "y": -2413000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 0,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "C1",
+        "width": 127000,
+        "x": 635000,
+        "y": 2540000
+      },
+      "value": {
+        "angle": 0,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "C",
+        "width": 127000,
+        "x": 635000,
+        "y": -2540000
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true
+  },
+  "target_footprint": "fp_Capacitor_SMD_C_0805_2012Metric_9a78116e32b1fd6a"
+}

@@ -1,0 +1,55 @@
+name: "fp_Buzzer_Beeper_Speaker_CUI_CMR-1206S-67_2f7dd506407e1e19"
+author: "KiCad to FreePCB converter"
+package: "fp_Buzzer_Beeper_Speaker_CUI_CMR-1206S-67_2f7dd506407e1e19"
+  units: NM
+description: "Speaker, 30mW, 300-7000Hz, IP67 face, 12x6x2,25mm, https://www.cuidevices.com/product/resource/cmr-12062s-67.pdf"
+  sel_rect: -6510000 -3660000 6200000 3160000
+  ref_text: 1000000 0 4000000 0 150000
+  value_text: 1000000 0 -4500000 0 150000
+  outline_polyline: 120000 -6450000 -2600000 1 0 4
+    next_corner: -6450000 -3600000 0
+  outline_polyline: 120000 -6450000 -3600000 1 0 4
+    next_corner: -5450000 -3600000 0
+  outline_polyline: 120000 -6100000 3100000 1 0 4
+    next_corner: 6100000 3100000 0
+  outline_polyline: 120000 -6100000 -1050000 1 0 4
+    next_corner: -6100000 3100000 0
+  outline_polyline: 120000 4400000 -3100000 1 0 4
+    next_corner: -4400000 -3100000 0
+  outline_polyline: 120000 6100000 3100000 1 0 4
+    next_corner: 6100000 -1050000 0
+  outline_polyline: 100000 -6000000 3000000 1 0 7
+    next_corner: -6000000 -3000000 0
+  outline_polyline: 100000 -6000000 -3000000 1 0 7
+    next_corner: 6000000 -3000000 0
+  outline_polyline: 100000 -4000000 -2250000 1 0 7
+    next_corner: -3000000 -2250000 0
+  outline_polyline: 100000 -3500000 -2750000 1 0 7
+    next_corner: -3500000 -1750000 0
+  outline_polyline: 100000 6000000 3000000 1 0 7
+    next_corner: -6000000 3000000 0
+  outline_polyline: 100000 6000000 -3000000 1 0 7
+    next_corner: 6000000 3000000 0
+  n_pins: 2
+    pin: "1" 0 -5400000 -2300000 180 ""
+      top_pad: 3 2000000 750000 750000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 2100000 800000 800000 50000
+      top_paste: 0 0 0 0 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "2" 0 5400000 -2300000 180 ""
+      top_pad: 3 2000000 750000 750000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 2100000 800000 800000 50000
+      top_paste: 0 0 0 0 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+  openscad_code: "translate([0,0,0]) // (automatic adjustment when moving the footprint origin)"
+  openscad_code: "scale([1,1,1]) // (automatic adjustment when changing the project units)"
+  openscad_code: "{"
+  openscad_code: "  translate([0,0,0])"
+  openscad_code: "  rotate([0,0,0])"
+  openscad_code: "  scale([1,1,1])"
+  openscad_code: "  import(`mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl`);"
+  openscad_code: "}"

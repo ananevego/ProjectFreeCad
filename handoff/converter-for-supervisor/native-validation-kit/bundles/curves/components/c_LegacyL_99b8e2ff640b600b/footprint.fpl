@@ -1,0 +1,40 @@
+name: "fp_Inductor_SMD_L_0805_2012Metric_c7dd2a4c4e09a3aa"
+author: "KiCad to FreePCB converter"
+package: "fp_Inductor_SMD_L_0805_2012Metric_c7dd2a4c4e09a3aa"
+  units: NM
+description: "Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+  sel_rect: -1550000 -650000 1550000 650000
+  ref_text: 1000000 0 1550000 0 150000
+  value_text: 1000000 0 -1550000 0 150000
+  outline_polyline: 120000 -399620 560000 1 0 4
+    next_corner: 399620 560000 0
+  outline_polyline: 120000 -399620 -560000 1 0 4
+    next_corner: 399620 -560000 0
+  outline_polyline: 100000 -1000000 450000 1 0 7
+    next_corner: 1000000 450000 0
+    next_corner: 1000000 -450000 0
+    next_corner: -1000000 -450000 0
+    close_polyline: 0
+  n_pins: 2
+    pin: "1" 0 -1062500 0 0 ""
+      top_pad: 4 1200000 437500 437500 218750
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 1300000 487500 487500 268750
+      top_paste: 4 1200000 437500 437500 218750
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "2" 0 1062500 0 0 ""
+      top_pad: 4 1200000 437500 437500 218750
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 1300000 487500 487500 268750
+      top_paste: 4 1200000 437500 437500 218750
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+  openscad_code: "translate([0,0,0]) // (automatic adjustment when moving the footprint origin)"
+  openscad_code: "scale([1,1,1]) // (automatic adjustment when changing the project units)"
+  openscad_code: "{"
+  openscad_code: "  translate([0,0,0])"
+  openscad_code: "  rotate([0,0,0])"
+  openscad_code: "  scale([1,1,1])"
+  openscad_code: "  import(`mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl`);"
+  openscad_code: "}"

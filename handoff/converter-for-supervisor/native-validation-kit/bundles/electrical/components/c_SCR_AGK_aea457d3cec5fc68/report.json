@@ -1,0 +1,2039 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_SCR_AGK_aea457d3cec5fc68/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "3",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 1,
+      "source_pads": 3,
+      "source_texts": 4,
+      "written_pins": 3,
+      "written_polylines": 15,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_line on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'SOT-23' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "FILL_APPROXIMATED",
+        "message": "polygon 1 on F.SilkS; boundary + 6 overlapping strokes, encoded expansion <= 0.01 mm",
+        "severity": "approximation"
+      },
+      {
+        "code": "FILL_STROKE_MODEL",
+        "message": "fill bound assumes ideal round-ended target strokes; GUI rasterization not validated",
+        "severity": "assumption"
+      },
+      {
+        "code": "FILL_EXPORT_UNVERIFIED",
+        "message": "FreePCB Gerber minimum stroke settings can widen lines or suppress very thin lines; manufacturing validation pending",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.575 x 0.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' paste, size 1.475 x 0.6 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1.575 x 0.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' paste, size 1.475 x 0.6 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '3' mask, size 1.575 x 0.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '3' paste, size 1.475 x 0.6 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [
+        {
+          "layer": "F.SilkS",
+          "points": [
+            [
+              -1.3,
+              -0.38
+            ],
+            [
+              -1.06,
+              -0.05
+            ],
+            [
+              -1.54,
+              -0.05
+            ]
+          ],
+          "width": 0.12
+        }
+      ],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 1,
+      "written_scanline_polylines": 6
+    },
+    "footprint": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5",
+    "models": [
+      {
+        "bytes": 36684,
+        "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+        "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -2.4
+      },
+      {
+        "content": "SOT-23",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 2.4
+      },
+      {
+        "content": "package/gullwing",
+        "hidden": true,
+        "keep_upright": true,
+        "kind": "kilib_generator",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "KiLib_Generator",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 90.0,
+        "size_x": 0.72,
+        "size_y": 0.72,
+        "thickness": 0.11,
+        "x": 0.0,
+        "y": 0.0
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "SCR_AGK",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 36684,
+      "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "A",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "G",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "K",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "3",
+        "pin": "3"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_SCR_AGK_aea457d3cec5fc68/report.json",
+  "source": {
+    "footprint_identifier": "Package_TO_SOT_SMD:SOT-23",
+    "footprint_sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "Q_SCR_AGK",
+    "symbol_library": "../symbols/Device.kicad_sym",
+    "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_SCR_AGK_aea457d3cec5fc68/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "b150df233aec73e23ede4be9223d2139525d3a7ef0e54a8b8364ce65e45f9592",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "footprint_name": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "D1"
+    },
+    "counts": {
+      "assumptions": 3,
+      "components": 1,
+      "losses": 4,
+      "pins": 3,
+      "polylines": 7
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "Description",
+            "ki_keywords"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 2,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 3,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {
+          "source_electrical_types": {
+            "input": 1,
+            "passive": 2
+          }
+        },
+        "message": "Source electrical types are retained in JSON only. The confirmed CDS profile stores a numbered connection endpoint and optional name, without KiCad electrical rules; input/output direction, drive constraints and ERC semantics are not transferred.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_PIN_LABEL_LAYOUT",
+        "context": {},
+        "message": "Pin numbers/names use a declared horizontal placement policy; exact KiCad automatic label layout is not reproduced.",
+        "severity": "loss"
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "pin_semantics": {
+      "electrical_rules_transferred": false,
+      "native_representation": "numbered layer-8 segment; body Node=0, external Node=1; optional layer-14 name",
+      "pins": [
+        {
+          "connection_point_nm": [
+            -3810000,
+            -2540000
+          ],
+          "source_electrical_type": "input",
+          "source_pin_name": "G",
+          "source_pin_number": "2",
+          "target_pin_number": "2",
+          "target_polyline_index": 4
+        },
+        {
+          "connection_point_nm": [
+            0,
+            3810000
+          ],
+          "source_electrical_type": "passive",
+          "source_pin_name": "A",
+          "source_pin_number": "1",
+          "target_pin_number": "1",
+          "target_polyline_index": 5
+        },
+        {
+          "connection_point_nm": [
+            0,
+            -3810000
+          ],
+          "source_electrical_type": "passive",
+          "source_pin_name": "K",
+          "source_pin_number": "3",
+          "target_pin_number": "3",
+          "target_polyline_index": 6
+        }
+      ]
+    },
+    "schema_version": 1,
+    "source_format": "kicad_sym",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "Q_SCR_AGK",
+      "on_board": true,
+      "pin_name_offset": 0.0,
+      "pin_names_hidden": true,
+      "pin_numbers_hidden": false,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "hidden": true,
+          "name": "Datasheet",
+          "raw": [
+            "property",
+            "Datasheet",
+            "~",
+            [
+              "at",
+              "0",
+              "0",
+              "90"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "~"
+        },
+        "Description": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Description",
+          "raw": [
+            "property",
+            "Description",
+            "Silicon controlled rectifier, anode/gate/cathode",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "Silicon controlled rectifier, anode/gate/cathode"
+        },
+        "Footprint": {
+          "at": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "hidden": true,
+          "name": "Footprint",
+          "raw": [
+            "property",
+            "Footprint",
+            "",
+            [
+              "at",
+              "0",
+              "0",
+              "90"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            1.905,
+            0.635,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "property",
+            "Reference",
+            "D",
+            [
+              "at",
+              "1.905",
+              "0.635",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "justify",
+                "left"
+              ]
+            ]
+          ],
+          "value": "D"
+        },
+        "Value": {
+          "at": [
+            1.905,
+            -1.27,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "property",
+            "Value",
+            "Q_SCR_AGK",
+            [
+              "at",
+              "1.905",
+              "-1.27",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "justify",
+                "left"
+              ]
+            ]
+          ],
+          "value": "Q_SCR_AGK"
+        },
+        "ki_keywords": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_keywords",
+          "raw": [
+            "property",
+            "ki_keywords",
+            "SCR thyristor",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "SCR thyristor"
+        }
+      },
+      "raw": [
+        "symbol",
+        "Q_SCR_AGK",
+        [
+          "pin_names",
+          [
+            "offset",
+            "0"
+          ],
+          [
+            "hide",
+            "yes"
+          ]
+        ],
+        [
+          "exclude_from_sim",
+          "no"
+        ],
+        [
+          "in_bom",
+          "yes"
+        ],
+        [
+          "on_board",
+          "yes"
+        ],
+        [
+          "property",
+          "Reference",
+          "D",
+          [
+            "at",
+            "1.905",
+            "0.635",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "justify",
+              "left"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Value",
+          "Q_SCR_AGK",
+          [
+            "at",
+            "1.905",
+            "-1.27",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "justify",
+              "left"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Footprint",
+          "",
+          [
+            "at",
+            "0",
+            "0",
+            "90"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Datasheet",
+          "~",
+          [
+            "at",
+            "0",
+            "0",
+            "90"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Description",
+          "Silicon controlled rectifier, anode/gate/cathode",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_keywords",
+          "SCR thyristor",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "Q_SCR_AGK_0_1",
+          [
+            "polyline",
+            [
+              "pts",
+              [
+                "xy",
+                "-1.27",
+                "1.27"
+              ],
+              [
+                "xy",
+                "1.27",
+                "1.27"
+              ],
+              [
+                "xy",
+                "0",
+                "-1.27"
+              ],
+              [
+                "xy",
+                "-1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.2032"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ],
+          [
+            "polyline",
+            [
+              "pts",
+              [
+                "xy",
+                "-1.27",
+                "-1.27"
+              ],
+              [
+                "xy",
+                "1.27",
+                "-1.27"
+              ]
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.2032"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ],
+          [
+            "polyline",
+            [
+              "pts",
+              [
+                "xy",
+                "-1.27",
+                "-2.54"
+              ],
+              [
+                "xy",
+                "-0.635",
+                "-1.27"
+              ]
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ],
+          [
+            "polyline",
+            [
+              "pts",
+              [
+                "xy",
+                "0",
+                "-2.54"
+              ],
+              [
+                "xy",
+                "0",
+                "2.54"
+              ]
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "Q_SCR_AGK_1_1",
+          [
+            "pin",
+            "input",
+            "line",
+            [
+              "at",
+              "-3.81",
+              "-2.54",
+              "0"
+            ],
+            [
+              "length",
+              "2.54"
+            ],
+            [
+              "name",
+              "G",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "2",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "0",
+              "3.81",
+              "270"
+            ],
+            [
+              "length",
+              "2.54"
+            ],
+            [
+              "name",
+              "A",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "0",
+              "-3.81",
+              "90"
+            ],
+            [
+              "length",
+              "2.54"
+            ],
+            [
+              "name",
+              "K",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "3",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "embedded_fonts",
+          "no"
+        ]
+      ],
+      "unit_count": 1,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    -1.27,
+                    1.27
+                  ],
+                  [
+                    1.27,
+                    1.27
+                  ],
+                  [
+                    0.0,
+                    -1.27
+                  ],
+                  [
+                    -1.27,
+                    1.27
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "polyline",
+                [
+                  "pts",
+                  [
+                    "xy",
+                    "-1.27",
+                    "1.27"
+                  ],
+                  [
+                    "xy",
+                    "1.27",
+                    "1.27"
+                  ],
+                  [
+                    "xy",
+                    "0",
+                    "-1.27"
+                  ],
+                  [
+                    "xy",
+                    "-1.27",
+                    "1.27"
+                  ]
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.2032"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.2032
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    -1.27,
+                    -1.27
+                  ],
+                  [
+                    1.27,
+                    -1.27
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "polyline",
+                [
+                  "pts",
+                  [
+                    "xy",
+                    "-1.27",
+                    "-1.27"
+                  ],
+                  [
+                    "xy",
+                    "1.27",
+                    "-1.27"
+                  ]
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.2032"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.2032
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    -1.27,
+                    -2.54
+                  ],
+                  [
+                    -0.635,
+                    -1.27
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "polyline",
+                [
+                  "pts",
+                  [
+                    "xy",
+                    "-1.27",
+                    "-2.54"
+                  ],
+                  [
+                    "xy",
+                    "-0.635",
+                    "-1.27"
+                  ]
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.0
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    0.0,
+                    -2.54
+                  ],
+                  [
+                    0.0,
+                    2.54
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "polyline",
+                [
+                  "pts",
+                  [
+                    "xy",
+                    "0",
+                    "-2.54"
+                  ],
+                  [
+                    "xy",
+                    "0",
+                    "2.54"
+                  ]
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.0
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "Q_SCR_AGK_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                -3.81,
+                -2.54,
+                0.0
+              ],
+              "electrical_type": "input",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.54,
+              "name": "G",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "2",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "input",
+                "line",
+                [
+                  "at",
+                  "-3.81",
+                  "-2.54",
+                  "0"
+                ],
+                [
+                  "length",
+                  "2.54"
+                ],
+                [
+                  "name",
+                  "G",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "2",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                3.81,
+                270.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.54,
+              "name": "A",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "1",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "3.81",
+                  "270"
+                ],
+                [
+                  "length",
+                  "2.54"
+                ],
+                [
+                  "name",
+                  "A",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                -3.81,
+                90.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.54,
+              "name": "K",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "3",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "-3.81",
+                  "90"
+                ],
+                [
+                  "length",
+                  "2.54"
+                ],
+                [
+                  "name",
+                  "K",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "3",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "Q_SCR_AGK_1_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "20241209",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; source library coordinates preserved",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "source_pin_profile": "visible-line-electrical-v1",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -3962400,
+        -3962400,
+        1422400,
+        3962400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 3,
+      "polylines": [
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 1270000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 1270000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": -1270000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 203200
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -1270000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -1270000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 203200
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -635000,
+              "y": -1270000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": -2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 2540000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -3810000,
+              "y": -2540000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "2",
+            "width": 127000,
+            "x": -2540000,
+            "y": -1905000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 1270000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": 3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "1",
+            "width": 127000,
+            "x": 635000,
+            "y": 2540000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": -1270000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": -3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "3",
+            "width": 127000,
+            "x": -635000,
+            "y": -2540000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 0,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "D1",
+        "width": 127000,
+        "x": 1905000,
+        "y": 635000
+      },
+      "value": {
+        "angle": 0,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "Q_SCR_AGK",
+        "width": 127000,
+        "x": 1905000,
+        "y": -1270000
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true
+  },
+  "target_footprint": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5"
+}

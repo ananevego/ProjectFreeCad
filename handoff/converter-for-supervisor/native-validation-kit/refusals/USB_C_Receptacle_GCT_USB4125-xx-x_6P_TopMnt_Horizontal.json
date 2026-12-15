@@ -1,0 +1,64 @@
+{
+  "diagnostics": [
+    {
+      "code": "DRILL_SLOT_UNSUPPORTED",
+      "message": "Pad SH: oval/offset drill: slot drill is not representable by one native hole_size",
+      "severity": "error"
+    }
+  ],
+  "pad_geometry": {
+    "drill_size_mm": [
+      0.6,
+      1.2
+    ],
+    "manufacturing_validated": false,
+    "native_gui_validated": false,
+    "native_limitation": "one_circular_hole_diameter",
+    "shape_offset_mm": [
+      0.0,
+      0.0
+    ],
+    "source_pad": [
+      "pad",
+      "SH",
+      "thru_hole",
+      "oval",
+      [
+        "at",
+        "-4.32",
+        "-3"
+      ],
+      [
+        "size",
+        "1.1",
+        "1.7"
+      ],
+      [
+        "drill",
+        "oval",
+        "0.6",
+        "1.2"
+      ],
+      [
+        "property",
+        "pad_prop_mechanical"
+      ],
+      [
+        "layers",
+        "*.Cu",
+        "*.Mask",
+        "F.Paste"
+      ],
+      [
+        "remove_unused_layers",
+        "no"
+      ],
+      [
+        "uuid",
+        "2142354a-7bd0-4423-8a1c-558a1d965a1c"
+      ]
+    ]
+  },
+  "schema_version": 1,
+  "status": "failed"
+}

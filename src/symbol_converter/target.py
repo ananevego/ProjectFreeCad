@@ -20,7 +20,8 @@ from .body_graphics import (
     render_fill, render_graphic_text,
 )
 from .multiunit import DEFAULT_UNIT_GAP, validate_unit_gap, compose_units, validate_common_pin_policy
-from .pin_policy import POWER_TYPES, validate_no_connect_policy, add_power_semantics
+from .pin_policy import (POWER_TYPES, POWER_SYMBOL_STUB_MM, validate_no_connect_policy,
+                         validate_power_symbol_policy, add_power_semantics)
 from .pin_graphics import validate_hidden_policy, render_markers, add_presentation_semantics
 from .pin_labels import validate_pin_name_policy, validate_alternate_pin_policy, plain_pin_name
 
@@ -94,6 +95,7 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
                    fill_tolerance: float = DEFAULT_FILL_TOLERANCE,
                    unit_gap: float = DEFAULT_UNIT_GAP,
                    no_connect_policy: str = 'reject',
+                   power_symbol_policy: str = 'reject',
                    hidden_pin_policy: str = 'reject',
                    common_pin_policy: str = 'reject',
                    pin_name_policy: str = 'reject', alternate_pin_policy: str = 'reject',
@@ -114,8 +116,11 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
         raise SymbolParseError(f'{name}: unresolved source diagnostics (including pin duplicates/extensions)')
     if any(u.style not in (0,1) for u in symbol.units):
         raise SymbolParseError('CDS profile supports standard body style only')
-    if symbol.power or not symbol.in_bom or not symbol.on_board:
-        raise SymbolParseError('Power/virtual/BOM-excluded symbols are outside the CDS profile')
+    validate_power_symbol_policy(power_symbol_policy)
+    if symbol.power and power_symbol_policy == 'reject':
+        raise SymbolParseError('Global Power symbols require explicit visible-terminal-with-loss policy')
+    if not symbol.in_bom or not symbol.on_board:
+        raise SymbolParseError('Virtual/BOM-excluded symbols are outside the CDS profile')
     validate_tolerance(curve_tolerance)
     validate_fill_tolerance(fill_tolerance)
     validate_unit_gap(unit_gap)
@@ -128,7 +133,8 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
         cds,report,document=compose_units(library,symbol,converter=convert_symbol,unit_gap=unit_gap,
             conversion_settings=dict(footprint_name=footprint_name,reference=reference,project_name=project_name,
                 default_line_width=default_line_width,pin_width=pin_width,curve_tolerance=curve_tolerance,
-                fill_tolerance=fill_tolerance,no_connect_policy=no_connect_policy,hidden_pin_policy=hidden_pin_policy,
+                fill_tolerance=fill_tolerance,no_connect_policy=no_connect_policy,
+                power_symbol_policy=power_symbol_policy,hidden_pin_policy=hidden_pin_policy,
                 common_pin_policy=common_pin_policy, pin_name_policy=pin_name_policy,
                 alternate_pin_policy=alternate_pin_policy))
         if strict:
@@ -144,9 +150,12 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
         raise SymbolParseError('Symbol requires Reference and Value properties')
     if reference is None:
         prefix = props['Reference'].value
-        if not re.fullmatch(r'[A-Za-z_]+',prefix):
+        if symbol.power and power_symbol_policy == 'visible-terminal-with-loss':
+            reference = 'PWR1'
+        elif not re.fullmatch(r'[A-Za-z_]+',prefix):
             raise SymbolParseError('CDS profile requires an ASCII reference prefix or explicit reference')
-        reference = prefix+'1'
+        else:
+            reference = prefix+'1'
     if not REFERENCE.fullmatch(reference):
         raise SymbolParseError('CDS reference must have an ASCII prefix and positive numeric suffix')
     _display(footprint_name or 'PART')
@@ -156,6 +165,16 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
 
     def diagnostic(code, severity, message, **context):
         diagnostics.append(dict(code=code,severity=severity,message=message,context=context))
+
+    if symbol.power:
+        diagnostic('SYMBOL_GLOBAL_POWER_NET_NOT_TRANSFERRED','loss',
+            'The symbol is rendered with a numbered terminal, but KiCad implicit global-net connection by name '
+            'is not represented in CDS; connect the terminal explicitly in the target application.',
+            source_value=props['Value'].value,source_reference_prefix=props['Reference'].value,
+            target_reference=reference,power_symbol_policy=power_symbol_policy)
+        diagnostic('SYMBOL_POWER_REFERENCE_PLACEHOLDER','loss',
+            'KiCad #PWR reference is replaced by the valid numbered CDS reference PWR1.',
+            source_reference_prefix=props['Reference'].value,target_reference=reference)
 
     diagnostic('SYMBOL_TEXT_RENDERING','loss',
         'SIMPLEX replaces source fonts; source property anchors are used as native baselines. '
@@ -297,12 +316,23 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
         if not PIN_IDENTIFIER.fullmatch(pin.number) or pin.number in seen:
             raise SymbolParseError(f'Pin {pin.number!r}: ambiguous/unsupported native number')
         seen.add(pin.number)
-        _positive(pin.length,'Pin length')
+        if pin.length == 0:
+            if not symbol.power or power_symbol_policy != 'visible-terminal-with-loss':
+                raise SymbolParseError(f'Pin {pin.number}: zero-length pins are outside the CDS profile')
+            target_length = POWER_SYMBOL_STUB_MM
+            diagnostic('SYMBOL_ZERO_LENGTH_POWER_STUB','loss',
+                'CDS requires a nonzero pin segment. A short numbered segment follows the KiCad pin direction; '
+                'its external Node=1 remains exactly at the source connection point and overlays the source symbol stem.',
+                pin_number=pin.number,source_pin_length_mm=0,target_stub_length_mm=target_length,
+                connection_point_mm=pin.at[:2],native_power_role_transferred=False)
+        else:
+            _positive(pin.length,'Pin length')
+            target_length = pin.length
         if pin.at[2] not in (0,90,180,270):
             raise SymbolParseError('Pin angle outside quarter-turn profile')
         dx,dy={0:(1,0),90:(0,1),180:(-1,0),270:(0,-1)}[pin.at[2]]
         external=(_nm(pin.at[0]),_nm(pin.at[1]))
-        body=(_nm(pin.at[0]+dx*pin.length),_nm(pin.at[1]+dy*pin.length))
+        body=(_nm(pin.at[0]+dx*target_length),_nm(pin.at[1]+dy*target_length))
         num_size=_positive(pin.number_size[1],'Pin number text height')
         name_size=_nm(pin.name_size[1]) if pin.graphic_style!='line' else num_size
         if name_size<0:raise SymbolParseError('Negative pin marker text size')
@@ -412,6 +442,14 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
             pins=pin_semantics)
         add_power_semantics(report,electrical_counts,no_connect_policy)
         add_presentation_semantics(report,pins,hidden_pin_policy)
+    if symbol.power:
+        report['target']['source_symbol_profile']='global-power-symbol-visible-terminal-v1'
+        report['conversion_settings']['power_symbol_policy']=power_symbol_policy
+        report['pin_semantics'].update(global_power_symbol=True,
+            global_net_connection_transferred=False,
+            source_global_net_name=props['Value'].value,
+            target_reference_placeholder=reference,
+            zero_length_stub_mm=POWER_SYMBOL_STUB_MM)
     if curves:
         diagnostic('SYMBOL_CURVE_STROKE_UNVERIFIED','assumption',
             'Curve tolerance covers centerlines; native stroke caps/joins and rasterization are not GUI-verified.')

@@ -1,0 +1,111 @@
+{
+  "diagnostics": [
+    {
+      "code": "CUSTOM_PAD_NONRECTANGULAR",
+      "message": "Pad 2: custom pad shape union is nonrectangular; bounding-box replacement refused",
+      "severity": "error"
+    }
+  ],
+  "pad_geometry": {
+    "manufacturing_validated": false,
+    "native_gui_validated": false,
+    "proof": {
+      "algorithm": "exact_rational_vertical_slabs",
+      "bounding_area_mm2": 7.9718,
+      "bounds_mm": [
+        -0.7375,
+        -0.8665,
+        3.8625,
+        0.8665
+      ],
+      "rectangles": 2,
+      "uncovered_area_mm2": 1.228675,
+      "union_area_mm2": 6.743125,
+      "vertical_slabs": 2
+    },
+    "source_pad": [
+      "pad",
+      "2",
+      "smd",
+      "custom",
+      [
+        "at",
+        "-1.8625",
+        "0"
+      ],
+      [
+        "size",
+        "1.475",
+        "0.9"
+      ],
+      [
+        "layers",
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+      ],
+      [
+        "zone_connect",
+        "2"
+      ],
+      [
+        "thermal_bridge_angle",
+        "45"
+      ],
+      [
+        "options",
+        [
+          "clearance",
+          "outline"
+        ],
+        [
+          "anchor",
+          "rect"
+        ]
+      ],
+      [
+        "primitives",
+        [
+          "gr_poly",
+          [
+            "pts",
+            [
+              "xy",
+              "3.8625",
+              "0.8665"
+            ],
+            [
+              "xy",
+              "0.7375",
+              "0.8665"
+            ],
+            [
+              "xy",
+              "0.7375",
+              "-0.8665"
+            ],
+            [
+              "xy",
+              "3.8625",
+              "-0.8665"
+            ]
+          ],
+          [
+            "width",
+            "0"
+          ],
+          [
+            "fill",
+            "yes"
+          ]
+        ]
+      ],
+      [
+        "uuid",
+        "f7565102-cb31-4481-a68c-8141056268b7"
+      ]
+    ]
+  },
+  "schema_version": 1,
+  "status": "failed"
+}

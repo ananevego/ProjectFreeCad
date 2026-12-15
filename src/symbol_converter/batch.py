@@ -19,7 +19,7 @@ from .body_graphics import validate_fill_tolerance
 from .curves import validate_tolerance
 from .model import SymbolParseError
 from .multiunit import validate_unit_gap, validate_common_pin_policy
-from .pin_policy import validate_no_connect_policy
+from .pin_policy import validate_no_connect_policy, validate_power_symbol_policy
 from .pin_graphics import validate_hidden_policy
 from .target import convert_symbol, LossySymbolConversionError
 from .pin_labels import validate_pin_name_policy, validate_alternate_pin_policy
@@ -75,6 +75,8 @@ def inventory(source):
 
 def failure_category(message):
     for part, category in [('source diagnostics', 'SOURCE_DIAGNOSTICS'),
+                           ('Global Power symbols require', 'GLOBAL_POWER_SYMBOL_POLICY_REQUIRED'),
+                           ('zero-length pins are outside', 'ZERO_LENGTH_PIN_OUTSIDE_PROFILE'),
                            ('standard body style', 'ALTERNATE_BODY_STYLE'),
                            ('Power/virtual/BOM-excluded', 'VIRTUAL_OR_EXCLUDED_SYMBOL'),
                            ('disjoint; repeated', 'REPEATED_PHYSICAL_PIN_NUMBERS'),
@@ -131,7 +133,7 @@ def valid_cache(value):
 def run_batch(input_dir, output_dir, *, resume=False, limit=None, strict=False,
               default_line_width=.254, pin_width=.254, curve_tolerance=.01, fill_tolerance=.01,
               unit_gap=2.54, no_connect_policy='reject', hidden_pin_policy='reject', common_pin_policy='reject',
-              pin_name_policy='reject', alternate_pin_policy='reject'):
+              pin_name_policy='reject', alternate_pin_policy='reject', power_symbol_policy='reject'):
     source, output = Path(input_dir).resolve(), Path(output_dir).resolve()
     if not source.is_dir() or output.is_relative_to(source) or source.is_relative_to(output):
         raise SymbolParseError('Existing source and output directories must be disjoint')
@@ -142,6 +144,7 @@ def run_batch(input_dir, output_dir, *, resume=False, limit=None, strict=False,
     validate_fill_tolerance(fill_tolerance)
     validate_unit_gap(unit_gap)
     validate_no_connect_policy(no_connect_policy)
+    validate_power_symbol_policy(power_symbol_policy)
     validate_hidden_policy(hidden_pin_policy)
     validate_common_pin_policy(common_pin_policy)
     validate_pin_name_policy(pin_name_policy)
@@ -152,6 +155,7 @@ def run_batch(input_dir, output_dir, *, resume=False, limit=None, strict=False,
     options = dict(strict=strict, default_line_width=default_line_width, pin_width=pin_width,
                    curve_tolerance=curve_tolerance, fill_tolerance=fill_tolerance, unit_gap=unit_gap,
                    no_connect_policy=no_connect_policy, hidden_pin_policy=hidden_pin_policy,
+                   power_symbol_policy=power_symbol_policy,
                    common_pin_policy=common_pin_policy, pin_name_policy=pin_name_policy,
                    alternate_pin_policy=alternate_pin_policy)
     fingerprint = digest(json_bytes(dict(options=options, engine=engine_fingerprint())))
@@ -280,6 +284,8 @@ def main(argv=None):
     parser.add_argument('--fill-tolerance', type=float, default=.01)
     parser.add_argument('--unit-gap', type=float, default=2.54)
     parser.add_argument('--no-connect-policy', choices=('reject', 'connectable-with-loss'), default='reject')
+    parser.add_argument('--power-symbol-policy', choices=('reject', 'visible-terminal-with-loss'), default='reject',
+                        help='Global Power symbols reject by default; explicit mode emits visible numbered terminals with global-net loss')
     parser.add_argument('--hidden-pin-policy', choices=('reject', 'reveal-with-loss'), default='reject')
     parser.add_argument('--common-pin-policy', choices=('reject', 'common-view-with-loss'), default='reject')
     parser.add_argument('--pin-name-policy', choices=('reject', 'plain-overbar-with-loss'), default='reject')
@@ -289,6 +295,7 @@ def main(argv=None):
         result = run_batch(args.input, args.output, resume=args.resume, limit=args.limit, strict=args.strict,
                            curve_tolerance=args.curve_tolerance, fill_tolerance=args.fill_tolerance, unit_gap=args.unit_gap,
                            no_connect_policy=args.no_connect_policy, hidden_pin_policy=args.hidden_pin_policy,
+                           power_symbol_policy=args.power_symbol_policy,
                            common_pin_policy=args.common_pin_policy, pin_name_policy=args.pin_name_policy,
                            alternate_pin_policy=args.alternate_pin_policy)
     except (ValueError, OSError) as error:

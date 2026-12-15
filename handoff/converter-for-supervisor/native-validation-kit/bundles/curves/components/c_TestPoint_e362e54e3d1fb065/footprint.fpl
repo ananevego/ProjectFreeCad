@@ -1,0 +1,36 @@
+name: "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603"
+author: "KiCad to FreePCB converter"
+package: "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603"
+  units: NM
+description: "SMD pad as test Point, diameter 1.0mm"
+  sel_rect: -757610 -760000 757610 750450
+  ref_text: 1000000 0 1448000 0 150000
+  value_text: 1000000 0 -1550000 0 150000
+  outline_polyline: 120000 0 -700000 1 0 4
+    next_corner: -227290 -662070 0
+    next_corner: -429950 -552400 0
+    next_corner: -586020 -382860 0
+    next_corner: -678580 -171840 0
+    next_corner: -697610 57810 0
+    next_corner: -641040 281190 0
+    next_corner: -515010 474100 0
+    next_corner: -333160 615630 0
+    next_corner: -115220 690450 0
+    next_corner: 115220 690450 0
+    next_corner: 333160 615630 0
+    next_corner: 515010 474100 0
+    next_corner: 641040 281190 0
+    next_corner: 697610 57810 0
+    next_corner: 678580 -171840 0
+    next_corner: 586020 -382860 0
+    next_corner: 429950 -552400 0
+    next_corner: 227290 -662070 0
+    close_polyline: 0
+  n_pins: 1
+    pin: "1" 0 0 0 0 ""
+      top_pad: 1 1000000 500000 500000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 1 1100000 550000 550000 0
+      top_paste: 0 0 0 0 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0

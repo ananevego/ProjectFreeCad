@@ -1,0 +1,1308 @@
+{
+  "chain_complete": false,
+  "footprint": "components/c_TestPoint_e362e54e3d1fb065/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 0,
+      "source_filled_polygons": 0,
+      "source_pads": 1,
+      "source_texts": 5,
+      "written_pins": 1,
+      "written_polylines": 1,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "CURVE_APPROXIMATED",
+        "message": "fp_circle on F.SilkS, chord error <= 0.01 mm",
+        "severity": "approximation"
+      },
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_circle on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'TestPoint_Pad_D1.0mm' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_MISSING",
+        "message": "no KiCad model reference; no basename guessing",
+        "severity": "loss"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.1 x 1.1 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 0,
+      "written_scanline_polylines": 0
+    },
+    "footprint": "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603",
+    "models": [],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -1.448
+      },
+      {
+        "content": "TestPoint_Pad_D1.0mm",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 1.55
+      },
+      {
+        "content": "",
+        "hidden": true,
+        "keep_upright": false,
+        "kind": "datasheet",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Datasheet",
+        "rotation": 0.0,
+        "size_x": 1.27,
+        "size_y": 1.27,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "",
+        "hidden": true,
+        "keep_upright": false,
+        "kind": "description",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Description",
+        "rotation": 0.0,
+        "size_x": 1.27,
+        "size_y": 1.27,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -1.45
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "TestPoint",
+  "model_resolution_diagnostics": [
+    "MODEL_MISSING: no visible source model reference"
+  ],
+  "models": [],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "1",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_TestPoint_e362e54e3d1fb065/report.json",
+  "source": {
+    "footprint_identifier": "TestPoint:TestPoint_Pad_D1.0mm",
+    "footprint_sha256": "6d602c576b4ab0de29fa4cc096f419a62e828ba45ceee30c1263d86b420b2b12",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "TestPoint",
+    "symbol_library": "../symbols/Connector.kicad_sym",
+    "symbol_library_sha256": "f3820e341582909b9489769c3b32dcf613e205057a8b2b66f889cdb0b1b0473a"
+  },
+  "source_model_references": [],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_TestPoint_e362e54e3d1fb065/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "a4cbd47042ac78dfe9923d921290133e2284e59afc53e3b8ccd16b96be5d3ab5",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "curve_tolerance_mm": 0.01,
+      "default_line_width_mm": 0.254,
+      "footprint_name": "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "TP1"
+    },
+    "counts": {
+      "approximations": 1,
+      "assumptions": 3,
+      "components": 1,
+      "losses": 3,
+      "pins": 1,
+      "polylines": 2
+    },
+    "curves": [
+      {
+        "center_mm": [
+          0.0,
+          3.302
+        ],
+        "closed": true,
+        "corners": 20,
+        "error_scope": "Resolved curve centerline -> straight native NM segments; source-resolution changes are separate",
+        "graphic": 0,
+        "max_centerline_error_mm": 0.01,
+        "quantization_budget_mm": 1e-05,
+        "radius_mm": 0.762,
+        "segments": 20,
+        "source_kind": "circle",
+        "start_angle_radians": 0,
+        "sweep_radians": 6.283185307179586,
+        "target_polyline_index": 0,
+        "tolerance_mm": 0.01,
+        "unit": 0
+      }
+    ],
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "Description",
+            "ki_keywords",
+            "ki_fp_filters"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 0,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_CURVE_APPROXIMATED",
+        "context": {
+          "center_mm": [
+            0.0,
+            3.302
+          ],
+          "closed": true,
+          "corners": 20,
+          "error_scope": "Resolved curve centerline -> straight native NM segments; source-resolution changes are separate",
+          "graphic": 0,
+          "max_centerline_error_mm": 0.01,
+          "quantization_budget_mm": 1e-05,
+          "radius_mm": 0.762,
+          "segments": 20,
+          "source_kind": "circle",
+          "start_angle_radians": 0,
+          "sweep_radians": 6.283185307179586,
+          "target_polyline_index": 0,
+          "tolerance_mm": 0.01,
+          "unit": 0
+        },
+        "message": "Unfilled curve converted to straight segments; tolerance includes NM quantization.",
+        "severity": "approximation"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {},
+        "message": "Physical pin numbers/connectivity records are retained; KiCad passive electrical type is not a native ERC attribute.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_CURVE_STROKE_UNVERIFIED",
+        "context": {},
+        "message": "Curve tolerance covers centerlines; native stroke caps/joins and rasterization are not GUI-verified.",
+        "severity": "assumption"
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "schema_version": 1,
+    "source_format": "kicad_sym",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "TestPoint",
+      "on_board": true,
+      "pin_name_offset": 0.762,
+      "pin_names_hidden": true,
+      "pin_numbers_hidden": true,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            5.08,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Datasheet",
+          "raw": [
+            "property",
+            "Datasheet",
+            "~",
+            [
+              "at",
+              "5.08",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "~"
+        },
+        "Description": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Description",
+          "raw": [
+            "property",
+            "Description",
+            "test point",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "test point"
+        },
+        "Footprint": {
+          "at": [
+            5.08,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Footprint",
+          "raw": [
+            "property",
+            "Footprint",
+            "",
+            [
+              "at",
+              "5.08",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            0.0,
+            6.858,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "property",
+            "Reference",
+            "TP",
+            [
+              "at",
+              "0",
+              "6.858",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "TP"
+        },
+        "Value": {
+          "at": [
+            0.0,
+            5.08,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "property",
+            "Value",
+            "TestPoint",
+            [
+              "at",
+              "0",
+              "5.08",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "TestPoint"
+        },
+        "ki_fp_filters": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_fp_filters",
+          "raw": [
+            "property",
+            "ki_fp_filters",
+            "Pin* Test*",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "Pin* Test*"
+        },
+        "ki_keywords": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_keywords",
+          "raw": [
+            "property",
+            "ki_keywords",
+            "test point tp",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "test point tp"
+        }
+      },
+      "raw": [
+        "symbol",
+        "TestPoint",
+        [
+          "pin_numbers",
+          [
+            "hide",
+            "yes"
+          ]
+        ],
+        [
+          "pin_names",
+          [
+            "offset",
+            "0.762"
+          ],
+          [
+            "hide",
+            "yes"
+          ]
+        ],
+        [
+          "exclude_from_sim",
+          "no"
+        ],
+        [
+          "in_bom",
+          "yes"
+        ],
+        [
+          "on_board",
+          "yes"
+        ],
+        [
+          "property",
+          "Reference",
+          "TP",
+          [
+            "at",
+            "0",
+            "6.858",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Value",
+          "TestPoint",
+          [
+            "at",
+            "0",
+            "5.08",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Footprint",
+          "",
+          [
+            "at",
+            "5.08",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Datasheet",
+          "~",
+          [
+            "at",
+            "5.08",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Description",
+          "test point",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_keywords",
+          "test point tp",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_fp_filters",
+          "Pin* Test*",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "TestPoint_0_1",
+          [
+            "circle",
+            [
+              "center",
+              "0",
+              "3.302"
+            ],
+            [
+              "radius",
+              "0.762"
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "TestPoint_1_1",
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "0",
+              "0",
+              "90"
+            ],
+            [
+              "length",
+              "2.54"
+            ],
+            [
+              "name",
+              "1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "embedded_fonts",
+          "no"
+        ]
+      ],
+      "unit_count": 1,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "center": [
+                  0.0,
+                  3.302
+                ],
+                "radius": 0.762
+              },
+              "kind": "circle",
+              "raw": [
+                "circle",
+                [
+                  "center",
+                  "0",
+                  "3.302"
+                ],
+                [
+                  "radius",
+                  "0.762"
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.0
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "TestPoint_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                0.0,
+                90.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.54,
+              "name": "1",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "1",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "0",
+                  "90"
+                ],
+                [
+                  "length",
+                  "2.54"
+                ],
+                [
+                  "name",
+                  "1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "TestPoint_1_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "20241209",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; source library coordinates preserved",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "source_graphics_profile": "unfilled-curves-v1",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -914400,
+        -152400,
+        914400,
+        4216400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 1,
+      "polylines": [
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 762000,
+              "y": 3302000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 724705,
+              "y": 3537471
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 616471,
+              "y": 3749892
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 447892,
+              "y": 3918471
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 235471,
+              "y": 4026705
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 4064000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -235471,
+              "y": 4026705
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -447892,
+              "y": 3918471
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -616471,
+              "y": 3749892
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -724705,
+              "y": 3537471
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -762000,
+              "y": 3302000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -724705,
+              "y": 3066529
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -616471,
+              "y": 2854108
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -447892,
+              "y": 2685529
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -235471,
+              "y": 2577295
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 235471,
+              "y": 2577295
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 447892,
+              "y": 2685529
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 616471,
+              "y": 2854108
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 724705,
+              "y": 3066529
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 0,
+            "submerge": -1,
+            "value": "1",
+            "width": 0,
+            "x": -635000,
+            "y": 1270000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 0,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "TP1",
+        "width": 127000,
+        "x": 0,
+        "y": 6858000
+      },
+      "value": {
+        "angle": 0,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "TestPoint",
+        "width": 127000,
+        "x": 0,
+        "y": 5080000
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true
+  },
+  "target_footprint": "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603"
+}

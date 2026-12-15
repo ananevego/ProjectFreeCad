@@ -23,8 +23,12 @@ Native marker/ERC interpretation и GUI ещё не подтверждены.
 явно раскрывают numbered terminals с loss visibility/global-name connections.
 Такие выводы требуют явного подключения; скрытые надписи регулируются отдельно.
 Hidden NC требует также explicit `no_connect_policy='connectable-with-loss'`.
-Stacked/coincident terminals, zero-length pins, alternate modes и styled NC
-по-прежнему отклоняются; source power/virtual/BOM flags не обходятся.
+Stacked/coincident terminals, zero-length pins вне отдельного Power-symbol
+режима, alternate modes и styled NC по-прежнему отклоняются. Для KiCad global
+Power symbols нулевой pin разрешается только явной policy
+`visible-terminal-with-loss`: добавляется короткий native stub, внешний
+connection point сохраняется, global-net semantics остаётся loss. Source
+virtual/BOM flags не обходятся.
 
 Reports добавляют `pin_markers`, global record indices, source/target body
 anchors, sizes/error bounds, `counts.styled_pins/hidden_pins`, source hidden/

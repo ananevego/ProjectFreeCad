@@ -29,6 +29,8 @@ def main(argv=None) -> int:
     parser.add_argument('--unit-gap',type=float,default=2.54,help='Gap between compound unit bounds in mm, default 2.54')
     parser.add_argument('--no-connect-policy',choices=('reject','connectable-with-loss'),default='reject',
         help='NC pins reject by default; explicit lossy mode emits ordinary connectable terminals')
+    parser.add_argument('--power-symbol-policy',choices=('reject','visible-terminal-with-loss'),default='reject',
+        help='Global Power symbols reject by default; explicit mode emits a terminal and records lost global-net semantics')
     parser.add_argument('--strict',action='store_true')
     parser.add_argument('--pin-name-policy',choices=('reject','plain-overbar-with-loss'),default='reject')
     parser.add_argument('--alternate-pin-policy',choices=('reject','primary-with-loss'),default='reject')
@@ -57,7 +59,8 @@ def main(argv=None) -> int:
                 reference=args.reference,project_name=args.output.name,
                 default_line_width=args.default_line_width,pin_width=args.pin_width,
                 curve_tolerance=args.curve_tolerance,fill_tolerance=args.fill_tolerance,unit_gap=args.unit_gap,
-                no_connect_policy=args.no_connect_policy,hidden_pin_policy=args.hidden_pin_policy,
+                no_connect_policy=args.no_connect_policy,power_symbol_policy=args.power_symbol_policy,
+                hidden_pin_policy=args.hidden_pin_policy,
                 common_pin_policy=args.common_pin_policy,pin_name_policy=args.pin_name_policy,
                 alternate_pin_policy=args.alternate_pin_policy,strict=args.strict)
             report=result.report

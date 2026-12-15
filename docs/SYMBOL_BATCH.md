@@ -90,6 +90,13 @@ hash matches, failed symbols повторяются. `--limit N` выбирае�
 library/name identities; полный inventory при этом всё равно выполняется.
 Конвертация не читает и не пересоздаёт STL/STEP.
 
+Для отдельной KiCad Power library можно включить lossy export глобальных
+символов и их zero-length pins:
+`--power-symbol-policy visible-terminal-with-loss`. Глобальное объединение
+одноимённых сетей в `.cds` не представлено; каждый terminal требует явной
+проверки/подключения в целевом приложении. По умолчанию Power symbols остаются
+явным отказом.
+
 ## Два расширения профиля
 
 KiCad определяет надчёркивание имени вывода синтаксисом `~{text}`; альтернативная

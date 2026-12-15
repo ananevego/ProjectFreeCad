@@ -1,0 +1,88 @@
+name: "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+author: "KiCad to FreePCB converter"
+package: "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+  units: NM
+description: "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)"
+  sel_rect: -1850000 -1620000 1850000 1900000
+  ref_text: 1000000 0 2400000 0 150000
+  value_text: 1000000 0 -2400000 0 150000
+  outline_polyline: 120000 -910000 1560000 1 0 4
+    next_corner: 910000 1560000 0
+  outline_polyline: 120000 -910000 1510000 1 0 4
+    next_corner: -910000 1560000 0
+  outline_polyline: 120000 -910000 -1560000 1 0 4
+    next_corner: -910000 -1510000 0
+  outline_polyline: 120000 910000 1560000 1 0 4
+    next_corner: 910000 1510000 0
+  outline_polyline: 120000 910000 390000 1 0 4
+    next_corner: 910000 -390000 0
+  outline_polyline: 120000 910000 -1510000 1 0 4
+    next_corner: 910000 -1560000 0
+  outline_polyline: 120000 910000 -1560000 1 0 4
+    next_corner: -910000 -1560000 0
+  outline_polyline: 100000 -400000 1450000 1 0 7
+    next_corner: 800000 1450000 0
+    next_corner: 800000 -1450000 0
+    next_corner: -800000 -1450000 0
+    next_corner: -800000 1050000 0
+    close_polyline: 0
+  outline_polyline: 120000 -1450000 1510000 1 0 4
+    next_corner: -1690000 1840000 0
+    next_corner: -1210000 1840000 0
+    close_polyline: 0
+  outline_polyline: 120000 -1670000 1812500 1 0 4
+    next_corner: -1230000 1812500 0
+  outline_polyline: 120000 -1630000 1757500 1 0 4
+    next_corner: -1270000 1757500 0
+  outline_polyline: 120000 -1590000 1702500 1 0 4
+    next_corner: -1310000 1702500 0
+  outline_polyline: 120000 -1550000 1647500 1 0 4
+    next_corner: -1350000 1647500 0
+  outline_polyline: 120000 -1510000 1592500 1 0 4
+    next_corner: -1390000 1592500 0
+  outline_polyline: 120000 -1470000 1537500 1 0 4
+    next_corner: -1430000 1537500 0
+  n_pins: 5
+    pin: "1" 0 -1137500 950000 0 ""
+      top_pad: 4 600000 662500 662500 150000
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 700000 712500 712500 200000
+      top_paste: 4 600000 662500 662500 150000
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "2" 0 -1137500 0 0 ""
+      top_pad: 4 600000 662500 662500 150000
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 700000 712500 712500 200000
+      top_paste: 4 600000 662500 662500 150000
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "3" 0 -1137500 -950000 0 ""
+      top_pad: 4 600000 662500 662500 150000
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 700000 712500 712500 200000
+      top_paste: 4 600000 662500 662500 150000
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "4" 0 1137500 -950000 0 ""
+      top_pad: 4 600000 662500 662500 150000
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 700000 712500 712500 200000
+      top_paste: 4 600000 662500 662500 150000
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "5" 0 1137500 950000 0 ""
+      top_pad: 4 600000 662500 662500 150000
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 700000 712500 712500 200000
+      top_paste: 4 600000 662500 662500 150000
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+  openscad_code: "translate([0,0,0]) // (automatic adjustment when moving the footprint origin)"
+  openscad_code: "scale([1,1,1]) // (automatic adjustment when changing the project units)"
+  openscad_code: "{"
+  openscad_code: "  translate([0,0,0])"
+  openscad_code: "  rotate([0,0,0])"
+  openscad_code: "  scale([1,1,1])"
+  openscad_code: "  import(`mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl`);"
+  openscad_code: "}"

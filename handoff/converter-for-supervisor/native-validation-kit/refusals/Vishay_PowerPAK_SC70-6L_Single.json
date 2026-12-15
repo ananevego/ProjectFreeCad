@@ -1,0 +1,144 @@
+{
+  "diagnostics": [
+    {
+      "code": "CUSTOM_PAD_NONRECTANGULAR",
+      "message": "Pad 1: custom pad shape union is nonrectangular; bounding-box replacement refused",
+      "severity": "error"
+    }
+  ],
+  "pad_geometry": {
+    "manufacturing_validated": false,
+    "native_gui_validated": false,
+    "proof": {
+      "algorithm": "exact_rational_vertical_slabs",
+      "bounding_area_mm2": 2.09,
+      "bounds_mm": [
+        -1.1,
+        -0.475,
+        1.1,
+        0.475
+      ],
+      "rectangles": 3,
+      "uncovered_area_mm2": 0.245,
+      "union_area_mm2": 1.845,
+      "vertical_slabs": 3
+    },
+    "source_pad": [
+      "pad",
+      "1",
+      "smd",
+      "custom",
+      [
+        "at",
+        "0",
+        "-0.325"
+      ],
+      [
+        "size",
+        "1.5",
+        "0.95"
+      ],
+      [
+        "layers",
+        "F.Cu",
+        "F.Mask"
+      ],
+      [
+        "zone_connect",
+        "2"
+      ],
+      [
+        "thermal_bridge_angle",
+        "45"
+      ],
+      [
+        "options",
+        [
+          "clearance",
+          "outline"
+        ],
+        [
+          "anchor",
+          "rect"
+        ]
+      ],
+      [
+        "primitives",
+        [
+          "gr_poly",
+          [
+            "pts",
+            [
+              "xy",
+              "1.1",
+              "-0.175"
+            ],
+            [
+              "xy",
+              "-1.1",
+              "-0.175"
+            ],
+            [
+              "xy",
+              "-1.1",
+              "-0.475"
+            ],
+            [
+              "xy",
+              "1.1",
+              "-0.475"
+            ]
+          ],
+          [
+            "width",
+            "0"
+          ],
+          [
+            "fill",
+            "yes"
+          ]
+        ],
+        [
+          "gr_poly",
+          [
+            "pts",
+            [
+              "xy",
+              "1.1",
+              "0.475"
+            ],
+            [
+              "xy",
+              "-1.1",
+              "0.475"
+            ],
+            [
+              "xy",
+              "-1.1",
+              "0.175"
+            ],
+            [
+              "xy",
+              "1.1",
+              "0.175"
+            ]
+          ],
+          [
+            "width",
+            "0"
+          ],
+          [
+            "fill",
+            "yes"
+          ]
+        ]
+      ],
+      [
+        "uuid",
+        "24fcb235-9a6d-44c1-ae90-cfda5daa93af"
+      ]
+    ]
+  },
+  "schema_version": 1,
+  "status": "failed"
+}

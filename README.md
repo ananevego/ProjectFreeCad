@@ -97,7 +97,11 @@ power/ERC rules. No-connect по умолчанию отклоняется; яв
 `--no-connect-policy connectable-with-loss` сохраняет NC как подключаемый pin
 с отдельной диагностикой. Power sections LM393 и шесть real controls проверены;
 три chains DIP-8/SOT-23 используют два существующих STL. Native запрет NC
-не реализован. [Политика и источники](docs/SYMBOL_POWER.md).
+не реализован. Отдельные KiCad global Power symbols (`+5V`, `GND`) и их
+zero-length pins экспортируются только с
+`--power-symbol-policy visible-terminal-with-loss`: точка вывода сохраняется,
+но объединение сетей по имени не переносится и требует явной проверки в
+Схематоре. [Политика и источники](docs/SYMBOL_POWER.md).
 
 Inverted/clock и другие pin markers переносятся отдельной body graphics.
 Hidden pins default reject; `--hidden-pin-policy reveal-with-loss` раскрывает

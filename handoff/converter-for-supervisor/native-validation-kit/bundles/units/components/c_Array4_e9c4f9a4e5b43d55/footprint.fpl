@@ -1,0 +1,85 @@
+name: "fp_Resistor_SMD_R_Array_Concave_4x0603_e417d5948ae7fceb"
+author: "KiCad to FreePCB converter"
+package: "fp_Resistor_SMD_R_Array_Concave_4x0603_e417d5948ae7fceb"
+  units: NM
+description: "Thick Film Chip Resistor Array, Wave soldering, Vishay CRA06P (see cra06p.pdf)"
+  sel_rect: -1350000 -1780000 1350000 1780000
+  ref_text: 1000000 0 2600000 0 150000
+  value_text: 1000000 0 -2600000 0 150000
+  outline_polyline: 120000 400000 1720000 1 0 4
+    next_corner: -400000 1720000 0
+  outline_polyline: 120000 400000 -1720000 1 0 4
+    next_corner: -400000 -1720000 0
+  outline_polyline: 100000 -800000 1600000 1 0 7
+    next_corner: 800000 1600000 0
+  outline_polyline: 100000 -800000 -1600000 1 0 7
+    next_corner: -800000 1600000 0
+  outline_polyline: 100000 800000 1600000 1 0 7
+    next_corner: 800000 -1600000 0
+  outline_polyline: 100000 800000 -1600000 1 0 7
+    next_corner: -800000 -1600000 0
+  n_pins: 8
+    pin: "1" 0 -850000 1200000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "2" 0 -850000 400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "3" 0 -850000 -400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "4" 0 -850000 -1200000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "5" 0 850000 -1200000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "6" 0 850000 -400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "7" 0 850000 400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "8" 0 850000 1200000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+  openscad_code: "translate([0,0,0]) // (automatic adjustment when moving the footprint origin)"
+  openscad_code: "scale([1,1,1]) // (automatic adjustment when changing the project units)"
+  openscad_code: "{"
+  openscad_code: "  translate([0,0,0])"
+  openscad_code: "  rotate([0,0,0])"
+  openscad_code: "  scale([1,1,1])"
+  openscad_code: "  import(`mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl`);"
+  openscad_code: "}"

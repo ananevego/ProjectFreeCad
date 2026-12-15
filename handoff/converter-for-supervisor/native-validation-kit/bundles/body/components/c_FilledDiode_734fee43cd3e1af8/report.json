@@ -1,0 +1,2454 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_FilledDiode_734fee43cd3e1af8/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 0,
+      "source_pads": 2,
+      "source_texts": 5,
+      "written_pins": 2,
+      "written_polylines": 14,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_line on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'D_SOD-123' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1 x 1.3 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' paste, size 0.9 x 1.2 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1 x 1.3 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' paste, size 0.9 x 1.2 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 0,
+      "written_scanline_polylines": 0
+    },
+    "footprint": "fp_Diode_SMD_D_SOD-123_5cf3c48f62b532fb",
+    "models": [
+      {
+        "bytes": 36384,
+        "canonical_path": "models/Diode_SMD.3dshapes/D_SOD-123.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+        "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Diode_SMD.3dshapes/D_SOD-123.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -2.0
+      },
+      {
+        "content": "D_SOD-123",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 2.1
+      },
+      {
+        "content": "",
+        "hidden": true,
+        "keep_upright": false,
+        "kind": "datasheet",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Datasheet",
+        "rotation": 0.0,
+        "size_x": 1.27,
+        "size_y": 1.27,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "",
+        "hidden": true,
+        "keep_upright": false,
+        "kind": "description",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Description",
+        "rotation": 0.0,
+        "size_x": 1.27,
+        "size_y": 1.27,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -2.0
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "FilledDiode",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 36384,
+      "canonical_path": "models/Diode_SMD.3dshapes/D_SOD-123.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Diode_SMD.3dshapes/D_SOD-123.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "K",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "A",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_FilledDiode_734fee43cd3e1af8/report.json",
+  "source": {
+    "footprint_identifier": "Diode_SMD:D_SOD-123",
+    "footprint_sha256": "fd16785935b01254e1076f490e12f0f096da73cf087adefce51225585c62557a",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "D_Filled",
+    "symbol_library": "../symbols/Device.kicad_sym",
+    "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_FilledDiode_734fee43cd3e1af8/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "9e977ea015d2f569d3b84e87c6a48b5b8fb3500bd92e6845e8ea32412dbdbf4f",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "fill_tolerance_mm": 0.01,
+      "footprint_name": "fp_Diode_SMD_D_SOD-123_5cf3c48f62b532fb",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "D1"
+    },
+    "counts": {
+      "approximations": 1,
+      "assumptions": 3,
+      "components": 1,
+      "fill_polylines": 21,
+      "filled_graphics": 1,
+      "losses": 3,
+      "pins": 2,
+      "polylines": 25
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Diode_SMD_D_SOD-123_5cf3c48f62b532fb"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "Description",
+            "Sim.Device",
+            "Sim.Pins",
+            "ki_keywords",
+            "ki_fp_filters"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_FILL_APPROXIMATED",
+        "context": {
+          "bound_scope": "ideal round-ended strokes relative to source fill plus resolved source stroke; native caps/rasterization unverified",
+          "collapsed_spans_skipped": 0,
+          "coordinates": "source Y up; foreground fills use 10nm grid; background curves use 1nm grid",
+          "emitted_polylines": 21,
+          "encoded_expansion_bound_mm": 0.01,
+          "graphic": 1,
+          "native_policy": "boundary_and_overlapping_strokes",
+          "nominal_interior_covered": true,
+          "source_fill": "outline",
+          "source_kind": "polyline",
+          "stroke_width_nm": 254000,
+          "target_polyline_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "unit": 0
+        },
+        "message": "Foreground fill covered by boundary and overlapping straight strokes; tolerance includes quantization.",
+        "severity": "approximation"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 2,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {},
+        "message": "Physical pin numbers/connectivity records are retained; KiCad passive electrical type is not a native ERC attribute.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_FILL_STROKE_UNVERIFIED",
+        "context": {},
+        "message": "Fill coverage/expansion bounds assume ideal round-ended strokes; native caps/joins, draw order and rasterization are not GUI-verified.",
+        "severity": "assumption"
+      }
+    ],
+    "filled_graphics": [
+      {
+        "bound_scope": "ideal round-ended strokes relative to source fill plus resolved source stroke; native caps/rasterization unverified",
+        "collapsed_spans_skipped": 0,
+        "coordinates": "source Y up; foreground fills use 10nm grid; background curves use 1nm grid",
+        "emitted_polylines": 21,
+        "encoded_expansion_bound_mm": 0.01,
+        "graphic": 1,
+        "native_policy": "boundary_and_overlapping_strokes",
+        "nominal_interior_covered": true,
+        "source_fill": "outline",
+        "source_kind": "polyline",
+        "stroke_width_nm": 254000,
+        "target_polyline_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "unit": 0
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "schema_version": 1,
+    "source_format": "kicad_sym",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "D_Filled",
+      "on_board": true,
+      "pin_name_offset": 1.016,
+      "pin_names_hidden": true,
+      "pin_numbers_hidden": true,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Datasheet",
+          "raw": [
+            "property",
+            "Datasheet",
+            "~",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "~"
+        },
+        "Description": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Description",
+          "raw": [
+            "property",
+            "Description",
+            "Diode, filled shape",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "Diode, filled shape"
+        },
+        "Footprint": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Footprint",
+          "raw": [
+            "property",
+            "Footprint",
+            "",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            0.0,
+            2.54,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "property",
+            "Reference",
+            "D",
+            [
+              "at",
+              "0",
+              "2.54",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "D"
+        },
+        "Sim.Device": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Sim.Device",
+          "raw": [
+            "property",
+            "Sim.Device",
+            "D",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "D"
+        },
+        "Sim.Pins": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Sim.Pins",
+          "raw": [
+            "property",
+            "Sim.Pins",
+            "1=K 2=A",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "1=K 2=A"
+        },
+        "Value": {
+          "at": [
+            0.0,
+            -2.54,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "property",
+            "Value",
+            "D_Filled",
+            [
+              "at",
+              "0",
+              "-2.54",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "D_Filled"
+        },
+        "ki_fp_filters": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_fp_filters",
+          "raw": [
+            "property",
+            "ki_fp_filters",
+            "TO-???* *_Diode_* *SingleDiode* D_*",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "TO-???* *_Diode_* *SingleDiode* D_*"
+        },
+        "ki_keywords": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_keywords",
+          "raw": [
+            "property",
+            "ki_keywords",
+            "diode",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "diode"
+        }
+      },
+      "raw": [
+        "symbol",
+        "D_Filled",
+        [
+          "pin_numbers",
+          [
+            "hide",
+            "yes"
+          ]
+        ],
+        [
+          "pin_names",
+          [
+            "offset",
+            "1.016"
+          ],
+          [
+            "hide",
+            "yes"
+          ]
+        ],
+        [
+          "exclude_from_sim",
+          "no"
+        ],
+        [
+          "in_bom",
+          "yes"
+        ],
+        [
+          "on_board",
+          "yes"
+        ],
+        [
+          "property",
+          "Reference",
+          "D",
+          [
+            "at",
+            "0",
+            "2.54",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Value",
+          "D_Filled",
+          [
+            "at",
+            "0",
+            "-2.54",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Footprint",
+          "",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Datasheet",
+          "~",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Description",
+          "Diode, filled shape",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Sim.Device",
+          "D",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Sim.Pins",
+          "1=K 2=A",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_keywords",
+          "diode",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_fp_filters",
+          "TO-???* *_Diode_* *SingleDiode* D_*",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "D_Filled_0_1",
+          [
+            "polyline",
+            [
+              "pts",
+              [
+                "xy",
+                "-1.27",
+                "1.27"
+              ],
+              [
+                "xy",
+                "-1.27",
+                "-1.27"
+              ]
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.254"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ],
+          [
+            "polyline",
+            [
+              "pts",
+              [
+                "xy",
+                "1.27",
+                "1.27"
+              ],
+              [
+                "xy",
+                "1.27",
+                "-1.27"
+              ],
+              [
+                "xy",
+                "-1.27",
+                "0"
+              ],
+              [
+                "xy",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.254"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "outline"
+              ]
+            ]
+          ],
+          [
+            "polyline",
+            [
+              "pts",
+              [
+                "xy",
+                "1.27",
+                "0"
+              ],
+              [
+                "xy",
+                "-1.27",
+                "0"
+              ]
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "D_Filled_1_1",
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "-3.81",
+              "0",
+              "0"
+            ],
+            [
+              "length",
+              "2.54"
+            ],
+            [
+              "name",
+              "K",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "3.81",
+              "0",
+              "180"
+            ],
+            [
+              "length",
+              "2.54"
+            ],
+            [
+              "name",
+              "A",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "2",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "embedded_fonts",
+          "no"
+        ]
+      ],
+      "unit_count": 1,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    -1.27,
+                    1.27
+                  ],
+                  [
+                    -1.27,
+                    -1.27
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "polyline",
+                [
+                  "pts",
+                  [
+                    "xy",
+                    "-1.27",
+                    "1.27"
+                  ],
+                  [
+                    "xy",
+                    "-1.27",
+                    "-1.27"
+                  ]
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.254"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.254
+            },
+            {
+              "fill": "outline",
+              "geometry": {
+                "points": [
+                  [
+                    1.27,
+                    1.27
+                  ],
+                  [
+                    1.27,
+                    -1.27
+                  ],
+                  [
+                    -1.27,
+                    0.0
+                  ],
+                  [
+                    1.27,
+                    1.27
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "polyline",
+                [
+                  "pts",
+                  [
+                    "xy",
+                    "1.27",
+                    "1.27"
+                  ],
+                  [
+                    "xy",
+                    "1.27",
+                    "-1.27"
+                  ],
+                  [
+                    "xy",
+                    "-1.27",
+                    "0"
+                  ],
+                  [
+                    "xy",
+                    "1.27",
+                    "1.27"
+                  ]
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.254"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "outline"
+                  ]
+                ]
+              ],
+              "width": 0.254
+            },
+            {
+              "fill": "none",
+              "geometry": {
+                "points": [
+                  [
+                    1.27,
+                    0.0
+                  ],
+                  [
+                    -1.27,
+                    0.0
+                  ]
+                ]
+              },
+              "kind": "polyline",
+              "raw": [
+                "polyline",
+                [
+                  "pts",
+                  [
+                    "xy",
+                    "1.27",
+                    "0"
+                  ],
+                  [
+                    "xy",
+                    "-1.27",
+                    "0"
+                  ]
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.0
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "D_Filled_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                -3.81,
+                0.0,
+                0.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.54,
+              "name": "K",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "1",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "-3.81",
+                  "0",
+                  "0"
+                ],
+                [
+                  "length",
+                  "2.54"
+                ],
+                [
+                  "name",
+                  "K",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                3.81,
+                0.0,
+                180.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 2.54,
+              "name": "A",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "2",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "3.81",
+                  "0",
+                  "180"
+                ],
+                [
+                  "length",
+                  "2.54"
+                ],
+                [
+                  "name",
+                  "A",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "2",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "D_Filled_1_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "20241209",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; source library coordinates preserved",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "source_body_profile": "bounded-fills-body-text-v1",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -3962400,
+        -1422400,
+        3962400,
+        1422400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Diode_SMD_D_SOD-123_5cf3c48f62b532fb",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 2,
+      "polylines": [
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 1270000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": -1270000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 1270000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -1270000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 0
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1143000,
+              "y": -1206500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -1206500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 889000,
+              "y": -1079500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -1079500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 635000,
+              "y": -952500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -952500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 381000,
+              "y": -825500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -825500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 127000,
+              "y": -698500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -698500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -127000,
+              "y": -571500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -571500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -381000,
+              "y": -444500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -444500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -635000,
+              "y": -317500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -317500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -889000,
+              "y": -190500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -190500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1143000,
+              "y": -63500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": -63500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1143000,
+              "y": 63500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 63500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -889000,
+              "y": 190500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 190500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -635000,
+              "y": 317500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 317500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -381000,
+              "y": 444500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 444500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -127000,
+              "y": 571500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 571500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 127000,
+              "y": 698500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 698500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 381000,
+              "y": 825500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 825500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 635000,
+              "y": 952500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 952500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 889000,
+              "y": 1079500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 1079500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1143000,
+              "y": 1206500
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 1206500
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 0
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 0
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1270000,
+              "y": 0
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -3810000,
+              "y": 0
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 0,
+            "submerge": -1,
+            "value": "1",
+            "width": 0,
+            "x": -2540000,
+            "y": 635000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1270000,
+              "y": 0
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 3810000,
+              "y": 0
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 0,
+            "submerge": -1,
+            "value": "2",
+            "width": 0,
+            "x": 2540000,
+            "y": -635000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 0,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "D1",
+        "width": 127000,
+        "x": 0,
+        "y": 2540000
+      },
+      "value": {
+        "angle": 0,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "D_Filled",
+        "width": 127000,
+        "x": 0,
+        "y": -2540000
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true
+  },
+  "target_footprint": "fp_Diode_SMD_D_SOD-123_5cf3c48f62b532fb"
+}

@@ -1,0 +1,126 @@
+{
+  "checks": [
+    {
+      "action": "В FreePCB2 2.428 импортировать standalone FPL и 24 component FPL. Сохранить в results, закрыть и открыть сохранённые библиотеки.",
+      "application": "freepcb",
+      "evidence_expected": [
+        "saved FPL",
+        "version/import screenshots"
+      ],
+      "id": "FPL_ROUNDTRIP",
+      "pass_criteria": "Имена, число/номера pin records, hole/shape sizes, origin и углы совпадают с expected-catalog.json; любые изменения записать.",
+      "title": "Импорт и сохранение FPL"
+    },
+    {
+      "action": "Проверить top/bottom silk, notes, reference/value/user text, fills и четыре dash/dot patterns; сравнить с source и conversion reports.",
+      "application": "freepcb",
+      "evidence_expected": [
+        "layer/text screenshots",
+        "measurements"
+      ],
+      "id": "FPL_LAYERS_TEXT",
+      "pass_criteria": "Нет дополнительных потерь сверх объявленных; различия font/baseline/caps/joins измерены и записаны, а не признаны точными автоматически.",
+      "title": "Слои, тексты и рисунок"
+    },
+    {
+      "action": "На тестовой плате в MM разместить controls. Проверить mask/paste, NPTH 3.2mm без copper/paste и PTH padstacks; сопоставить native records с catalog.",
+      "application": "freepcb",
+      "evidence_expected": [
+        "saved board",
+        "aperture/drill measurements"
+      ],
+      "id": "APERTURES_NPTH",
+      "pass_criteria": "Размеры/слои/holes сохранены; отсутствие plating flag не считается доказательством NPTH manufacturing semantics.",
+      "title": "Mask/paste, PTH и NPTH"
+    },
+    {
+      "action": "Импортировать TechnicalContact_Control. Проверить отсутствие copper/hole у __TECH_1, наличие только его F.Paste; у contact1 только B.Cu/B.Mask без paste.",
+      "application": "freepcb",
+      "evidence_expected": [
+        "pad properties screenshot",
+        "netlist/connection observation"
+      ],
+      "id": "TECH_CARRIER_CONTACT",
+      "pass_criteria": "Geometry/layers совпадают с catalog; дополнительный electrical exposure carrier или неожиданные net connections записать как finding/failure.",
+      "title": "Технический carrier и contact"
+    },
+    {
+      "action": "Экспортировать Gerber и drill тестовой платы в results; независимо открыть эти файлы и измерить copper/mask/paste/holes.",
+      "application": "freepcb",
+      "evidence_expected": [
+        "Gerber/drill files",
+        "independent viewer measurements"
+      ],
+      "id": "GERBER_DRILL",
+      "pass_criteria": "Файлы соответствуют измерениям catalog; NPTH/plating/tool separation проверены по фактическому drill output, не по 3D.",
+      "title": "Gerber и drill"
+    },
+    {
+      "action": "В Схематоре 1.429 импортировать 24 symbol.cds, сохранить и повторно открыть. Проверить тело, тексты, pin markers и номера.",
+      "application": "schemator",
+      "evidence_expected": [
+        "saved CDS/schematic",
+        "version/pin screenshots"
+      ],
+      "id": "CDS_ROUNDTRIP",
+      "pass_criteria": "Количество физических pin numbers и connection endpoints совпадает с catalog; font/render differences и native failures записаны.",
+      "title": "Импорт и сохранение CDS"
+    },
+    {
+      "action": "Создать R/C/header и multi-unit/common компоненты, соединить выводы, выгрузить netlist и загрузить её в тестовую плату FreePCB2.",
+      "application": "schemator",
+      "evidence_expected": [
+        "schematic",
+        "netlist",
+        "board connection report"
+      ],
+      "id": "PIN_MAPPING_NETLIST",
+      "pass_criteria": "Physical numbers/net connections соответствуют source mapping; source ERC/power/NC semantics не объявляются перенесёнными только по совпадению номера.",
+      "required_versions": {
+        "freepcb": "2.428",
+        "schemator": "1.429"
+      },
+      "title": "Связи УГО → footprint"
+    },
+    {
+      "action": "Проверить bundles units/common/power/pins: disjoint/common views, revealed hidden pins, connectable NC и numbered power pins.",
+      "application": "schemator",
+      "evidence_expected": [
+        "unit/pin screenshots",
+        "behavior notes"
+      ],
+      "id": "UNIT_PIN_POLICIES",
+      "pass_criteria": "Фактическое поведение соответствует explicit loss policies; independent placement, hierarchy и implicit nets отдельно описаны, не считаются перенесёнными.",
+      "title": "Секции и pin policies"
+    },
+    {
+      "action": "В FreePCB2 выбрать общую openscad_models/Bundle.3dshapes, единицы MM. Разместить R0805/C0805/Header6 с разными поворотами и flip, экспортировать board SCAD и открыть в OpenSCAD.",
+      "application": "openscad",
+      "evidence_expected": [
+        "native board SCAD",
+        "3D screenshots with measured references"
+      ],
+      "id": "OPENSCAD_BOARD_FRAME",
+      "pass_criteria": "Масштаб, origin, pin1, высота и ориентация STL совпадают с платой. scenes/*.scad и CSG compilation сами по себе этого не доказывают.",
+      "required_versions": {
+        "freepcb": "2.428",
+        "openscad": null
+      },
+      "title": "Native board export и 3D frame"
+    },
+    {
+      "action": "Перенести весь kit на другую машину/в новый каталог. Проверить verify_kit.py, выбрать новый полный путь 3D folder и повторить импорт и board export без доступа к старым путям.",
+      "application": "freepcb",
+      "evidence_expected": [
+        "relocated setup screenshot",
+        "saved native export"
+      ],
+      "id": "RELOCATE_NATIVE",
+      "pass_criteria": "Нужны только файлы kit и целевые приложения; существующие исходники/модели не удалять ради этой проверки.",
+      "title": "Перенос комплекта"
+    }
+  ],
+  "kind": "native_validation_protocol",
+  "schema_version": 1,
+  "scope": "Manual observations with evidence; file/record checks do not attest GUI actions."
+}

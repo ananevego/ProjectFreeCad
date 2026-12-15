@@ -1,0 +1,1122 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_Regulator3_a7e9f5c3e787657e/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "3",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 1,
+      "source_pads": 3,
+      "source_texts": 4,
+      "written_pins": 3,
+      "written_polylines": 15,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_line on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'SOT-23' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "FILL_APPROXIMATED",
+        "message": "polygon 1 on F.SilkS; boundary + 6 overlapping strokes, encoded expansion <= 0.01 mm",
+        "severity": "approximation"
+      },
+      {
+        "code": "FILL_STROKE_MODEL",
+        "message": "fill bound assumes ideal round-ended target strokes; GUI rasterization not validated",
+        "severity": "assumption"
+      },
+      {
+        "code": "FILL_EXPORT_UNVERIFIED",
+        "message": "FreePCB Gerber minimum stroke settings can widen lines or suppress very thin lines; manufacturing validation pending",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.575 x 0.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' paste, size 1.475 x 0.6 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1.575 x 0.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' paste, size 1.475 x 0.6 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '3' mask, size 1.575 x 0.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '3' paste, size 1.475 x 0.6 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [
+        {
+          "layer": "F.SilkS",
+          "points": [
+            [
+              -1.3,
+              -0.38
+            ],
+            [
+              -1.06,
+              -0.05
+            ],
+            [
+              -1.54,
+              -0.05
+            ]
+          ],
+          "width": 0.12
+        }
+      ],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 1,
+      "written_scanline_polylines": 6
+    },
+    "footprint": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5",
+    "models": [
+      {
+        "bytes": 36684,
+        "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+        "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": -2.4
+      },
+      {
+        "content": "SOT-23",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 2.4
+      },
+      {
+        "content": "package/gullwing",
+        "hidden": true,
+        "keep_upright": true,
+        "kind": "kilib_generator",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "KiLib_Generator",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 90.0,
+        "size_x": 0.72,
+        "size_y": 0.72,
+        "thickness": 0.11,
+        "x": 0.0,
+        "y": 0.0
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "Regulator3",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 36684,
+      "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "Vin",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "Vout",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "GND",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "3",
+        "pin": "3"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_Regulator3_a7e9f5c3e787657e/report.json",
+  "source": {
+    "footprint_identifier": "Package_TO_SOT_SMD:SOT-23",
+    "footprint_sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "MCP1525",
+    "symbol_library": "../../../KiCad/Pickit-cache.lib",
+    "symbol_library_sha256": "2392caa9775ccf212837314970deee07105228d5070917c31d757d39af459b3d"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_Regulator3_a7e9f5c3e787657e/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "3efc2ff55f837e635b9645af1312aebcfbe16b6ef8e25faf2b93f6ddef1aba5b",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "footprint_name": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "U2"
+    },
+    "counts": {
+      "assumptions": 2,
+      "components": 1,
+      "losses": 3,
+      "no_connect_pins": 0,
+      "pins": 3,
+      "polylines": 4,
+      "power_pins": 3
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SOURCE_LINE_WIDTH_DEFAULT",
+        "context": {
+          "graphic": 0,
+          "unit": 0,
+          "width_mm": 0.254
+        },
+        "message": "Zero source stroke resolves to declared default width.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {
+          "source_electrical_types": {
+            "power_in": 2,
+            "power_out": 1
+          }
+        },
+        "message": "Source electrical types are retained in JSON only. The confirmed CDS profile stores a numbered connection endpoint and optional name, without KiCad electrical rules; input/output direction, drive constraints and ERC semantics are not transferred.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_PIN_LABEL_LAYOUT",
+        "context": {},
+        "message": "Pin numbers/names use a declared horizontal placement policy; exact KiCad automatic label layout is not reproduced.",
+        "severity": "loss"
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "pin_semantics": {
+      "electrical_rules_transferred": false,
+      "native_no_connect_enforced": false,
+      "native_representation": "numbered layer-8 segment; body Node=0, external Node=1; optional layer-14 name",
+      "pins": [
+        {
+          "connection_point_nm": [
+            -12065000,
+            2540000
+          ],
+          "native_connectable": true,
+          "native_power_role_transferred": false,
+          "source_electrical_type": "power_in",
+          "source_pin_name": "Vin",
+          "source_pin_number": "1",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "1",
+          "target_polyline_index": 1
+        },
+        {
+          "connection_point_nm": [
+            12065000,
+            0
+          ],
+          "native_connectable": true,
+          "native_power_role_transferred": false,
+          "source_electrical_type": "power_out",
+          "source_pin_name": "Vout",
+          "source_pin_number": "2",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "2",
+          "target_polyline_index": 2
+        },
+        {
+          "connection_point_nm": [
+            -12065000,
+            -2540000
+          ],
+          "native_connectable": true,
+          "native_power_role_transferred": false,
+          "source_electrical_type": "power_in",
+          "source_pin_name": "GND",
+          "source_pin_number": "3",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "3",
+          "target_polyline_index": 3
+        }
+      ],
+      "power_pin_policy": "visible numbered terminal; source power role in JSON only",
+      "power_roles_transferred": false
+    },
+    "schema_version": 1,
+    "source_format": "legacy_lib",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "MCP1525",
+      "on_board": true,
+      "pin_name_offset": 1.016,
+      "pin_names_hidden": false,
+      "pin_numbers_hidden": false,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            -0.635,
+            0.0,
+            0
+          ],
+          "hidden": false,
+          "name": "Datasheet",
+          "raw": [
+            "F3",
+            "",
+            "-25",
+            "0",
+            "60",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Footprint": {
+          "at": [
+            -0.635,
+            0.0,
+            0
+          ],
+          "hidden": false,
+          "name": "Footprint",
+          "raw": [
+            "F2",
+            "",
+            "-25",
+            "0",
+            "60",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            0.0,
+            5.08,
+            0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "F0",
+            "U",
+            "0",
+            "200",
+            "60",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": "U"
+        },
+        "Value": {
+          "at": [
+            0.0,
+            -5.08,
+            0
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "F1",
+            "MCP1525",
+            "0",
+            "-200",
+            "60",
+            "H",
+            "V",
+            "C",
+            "CNN"
+          ],
+          "value": "MCP1525"
+        }
+      },
+      "raw": [
+        "DEF MCP1525 U 0 40 Y Y 1 F N",
+        "F0 \"U\" 0 200 60 H V C CNN",
+        "F1 \"MCP1525\" 0 -200 60 H V C CNN",
+        "F2 \"\" -25 0 60 H V C CNN",
+        "F3 \"\" -25 0 60 H V C CNN",
+        "DRAW",
+        "S -275 150 275 -150 0 1 0 N",
+        "X Vin 1 -475 100 200 R 50 50 1 1 W",
+        "X Vout 2 475 0 200 L 50 50 1 1 w",
+        "X GND 3 -475 -100 200 R 50 50 1 1 W",
+        "ENDDRAW",
+        "ENDDEF"
+      ],
+      "unit_count": 1,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  6.984999999999999,
+                  -3.81
+                ],
+                "start": [
+                  -6.984999999999999,
+                  3.81
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "S",
+                "-275",
+                "150",
+                "275",
+                "-150",
+                "0",
+                "1",
+                "0",
+                "N"
+              ],
+              "width": 0.0
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "MCP1525_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                -12.065,
+                2.54,
+                0
+              ],
+              "electrical_type": "power_in",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "Vin",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "1",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "Vin",
+                "1",
+                "-475",
+                "100",
+                "200",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "W"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                12.065,
+                0.0,
+                180
+              ],
+              "electrical_type": "power_out",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "Vout",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "2",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "Vout",
+                "2",
+                "475",
+                "0",
+                "200",
+                "L",
+                "50",
+                "50",
+                "1",
+                "1",
+                "w"
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -12.065,
+                -2.54,
+                0
+              ],
+              "electrical_type": "power_in",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "GND",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "3",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "X",
+                "GND",
+                "3",
+                "-475",
+                "-100",
+                "200",
+                "R",
+                "50",
+                "50",
+                "1",
+                "1",
+                "W"
+              ]
+            }
+          ],
+          "source_id": "MCP1525_1_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "2.3",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; source library coordinates preserved",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "source_pin_profile": "visible-line-power-v1",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -12217400,
+        -3962400,
+        12217400,
+        3962400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 3,
+      "polylines": [
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -6985000,
+              "y": 3810000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 6985000,
+              "y": 3810000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 6985000,
+              "y": -3810000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -6985000,
+              "y": -3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -6985000,
+              "y": 2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -12065000,
+              "y": 2540000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "Vin",
+            "width": 127000,
+            "x": -5969000,
+            "y": 2540000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "1",
+            "width": 127000,
+            "x": -9525000,
+            "y": 3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 6985000,
+              "y": 0
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 12065000,
+              "y": 0
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "Vout",
+            "width": 127000,
+            "x": 5969000,
+            "y": 0
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "2",
+            "width": 127000,
+            "x": 9525000,
+            "y": -635000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -6985000,
+              "y": -2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -12065000,
+              "y": -2540000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "GND",
+            "width": 127000,
+            "x": -5969000,
+            "y": -2540000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "3",
+            "width": 127000,
+            "x": -9525000,
+            "y": -1905000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 0,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1524000,
+        "submerge": -1,
+        "value": "U2",
+        "width": 152400,
+        "x": 0,
+        "y": 5080000
+      },
+      "value": {
+        "angle": 0,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1524000,
+        "submerge": -1,
+        "value": "MCP1525",
+        "width": 152400,
+        "x": 0,
+        "y": -5080000
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true
+  },
+  "target_footprint": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5"
+}

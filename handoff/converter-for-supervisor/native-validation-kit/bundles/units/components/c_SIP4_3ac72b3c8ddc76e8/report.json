@@ -1,0 +1,2018 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_SIP4_3ac72b3c8ddc76e8/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "3",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "4",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 0,
+      "source_pads": 4,
+      "source_texts": 4,
+      "written_pins": 4,
+      "written_polylines": 4,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_rect on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'R_Array_SIP4' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '3' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '4' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 0,
+      "written_scanline_polylines": 0
+    },
+    "footprint": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835",
+    "models": [
+      {
+        "bytes": 112384,
+        "canonical_path": "models/Resistor_THT.3dshapes/R_Array_SIP4.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+        "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Array_SIP4.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Resistor_THT.3dshapes/R_Array_SIP4.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 5.08,
+        "y": -2.31
+      },
+      {
+        "content": "R_Array_SIP4",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 5.08,
+        "y": 2.31
+      },
+      {
+        "content": "resistor/array_SIP_THT",
+        "hidden": true,
+        "keep_upright": true,
+        "kind": "kilib_generator",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "KiLib_Generator",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 5.08,
+        "y": 0.0
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "SIP4",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 112384,
+      "canonical_path": "models/Resistor_THT.3dshapes/R_Array_SIP4.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Array_SIP4.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Resistor_THT.3dshapes/R_Array_SIP4.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "R1.1",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "R1.2",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "R2.1",
+            "style": 1,
+            "unit": 2
+          }
+        ],
+        "pad": "3",
+        "pin": "3"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "R2.2",
+            "style": 1,
+            "unit": 2
+          }
+        ],
+        "pad": "4",
+        "pin": "4"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_SIP4_3ac72b3c8ddc76e8/report.json",
+  "source": {
+    "footprint_identifier": "Resistor_THT:R_Array_SIP4",
+    "footprint_sha256": "f6735b1a668caffbac184cd2d74b796ba88d2e6d77976292b86abb00dacaac5b",
+    "selection": "source_property",
+    "source_footprint_property": "Resistor_THT:R_Array_SIP4",
+    "symbol": "R_Pack02_SIP_Split",
+    "symbol_library": "../symbols/Device.kicad_sym",
+    "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Array_SIP4.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_SIP4_3ac72b3c8ddc76e8/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "9f1a04b6dff3a6f9f3ddb21c490652362e4ed0198017ebc1176caa6a58dfd8e4",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "footprint_name": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "RN3",
+      "unit_gap_mm": 2.54
+    },
+    "counts": {
+      "assumptions": 1,
+      "components": 1,
+      "losses": 6,
+      "pins": 4,
+      "polylines": 6,
+      "source_units": 2
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "Datasheet",
+            "Description",
+            "ki_keywords",
+            "ki_fp_filters"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_REPLACED",
+        "context": {
+          "source": "Resistor_THT:R_Array_SIP4",
+          "target": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+        },
+        "message": "Source KiCad identifier replaced with the explicitly assigned native footprint name.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_PIN_LABEL_LAYOUT",
+        "context": {},
+        "message": "Pin numbers/names use a declared horizontal placement policy; exact KiCad automatic label layout is not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {
+          "source_electrical_types": {
+            "passive": 4
+          }
+        },
+        "message": "Source electrical types remain in JSON; numbered native endpoints do not transfer KiCad ERC rules.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_UNITS_FLATTENED",
+        "context": {
+          "source_units": 2,
+          "unit_gap_mm": 2.54
+        },
+        "message": "Logical units are laid out side by side in one physical component. Independent unit placement, unit suffixes, per-unit reference/value labels and native hierarchical merge semantics are not transferred.",
+        "severity": "loss"
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "schema_version": 1,
+    "source_format": "kicad_sym",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "R_Pack02_SIP_Split",
+      "on_board": true,
+      "pin_name_offset": 0.0,
+      "pin_names_hidden": true,
+      "pin_numbers_hidden": false,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Datasheet",
+          "raw": [
+            "property",
+            "Datasheet",
+            "http://www.vishay.com/docs/31509/csc.pdf",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "http://www.vishay.com/docs/31509/csc.pdf"
+        },
+        "Description": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Description",
+          "raw": [
+            "property",
+            "Description",
+            "2 resistor network, parallel topology, SIP package, split",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "2 resistor network, parallel topology, SIP package, split"
+        },
+        "Footprint": {
+          "at": [
+            -2.032,
+            0.0,
+            90.0
+          ],
+          "hidden": true,
+          "name": "Footprint",
+          "raw": [
+            "property",
+            "Footprint",
+            "Resistor_THT:R_Array_SIP4",
+            [
+              "at",
+              "-2.032",
+              "0",
+              "90"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "Resistor_THT:R_Array_SIP4"
+        },
+        "Reference": {
+          "at": [
+            2.032,
+            0.0,
+            90.0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "property",
+            "Reference",
+            "RN",
+            [
+              "at",
+              "2.032",
+              "0",
+              "90"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "RN"
+        },
+        "Value": {
+          "at": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "property",
+            "Value",
+            "R_Pack02_SIP_Split",
+            [
+              "at",
+              "0",
+              "0",
+              "90"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "R_Pack02_SIP_Split"
+        },
+        "ki_fp_filters": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_fp_filters",
+          "raw": [
+            "property",
+            "ki_fp_filters",
+            "R?Array?SIP*",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "R?Array?SIP*"
+        },
+        "ki_keywords": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_keywords",
+          "raw": [
+            "property",
+            "ki_keywords",
+            "R network parallel topology isolated",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "R network parallel topology isolated"
+        }
+      },
+      "raw": [
+        "symbol",
+        "R_Pack02_SIP_Split",
+        [
+          "pin_names",
+          [
+            "offset",
+            "0"
+          ],
+          [
+            "hide",
+            "yes"
+          ]
+        ],
+        [
+          "exclude_from_sim",
+          "no"
+        ],
+        [
+          "in_bom",
+          "yes"
+        ],
+        [
+          "on_board",
+          "yes"
+        ],
+        [
+          "property",
+          "Reference",
+          "RN",
+          [
+            "at",
+            "2.032",
+            "0",
+            "90"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Value",
+          "R_Pack02_SIP_Split",
+          [
+            "at",
+            "0",
+            "0",
+            "90"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Footprint",
+          "Resistor_THT:R_Array_SIP4",
+          [
+            "at",
+            "-2.032",
+            "0",
+            "90"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Datasheet",
+          "http://www.vishay.com/docs/31509/csc.pdf",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Description",
+          "2 resistor network, parallel topology, SIP package, split",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_keywords",
+          "R network parallel topology isolated",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_fp_filters",
+          "R?Array?SIP*",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "R_Pack02_SIP_Split_0_1",
+          [
+            "rectangle",
+            [
+              "start",
+              "1.016",
+              "2.54"
+            ],
+            [
+              "end",
+              "-1.016",
+              "-2.54"
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.254"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "none"
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "R_Pack02_SIP_Split_1_1",
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "0",
+              "3.81",
+              "270"
+            ],
+            [
+              "length",
+              "1.27"
+            ],
+            [
+              "name",
+              "R1.2",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "2",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "0",
+              "-3.81",
+              "90"
+            ],
+            [
+              "length",
+              "1.27"
+            ],
+            [
+              "name",
+              "R1.1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "R_Pack02_SIP_Split_2_1",
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "0",
+              "3.81",
+              "270"
+            ],
+            [
+              "length",
+              "1.27"
+            ],
+            [
+              "name",
+              "R2.2",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "4",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "passive",
+            "line",
+            [
+              "at",
+              "0",
+              "-3.81",
+              "90"
+            ],
+            [
+              "length",
+              "1.27"
+            ],
+            [
+              "name",
+              "R2.1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "3",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "embedded_fonts",
+          "no"
+        ]
+      ],
+      "unit_count": 2,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "none",
+              "geometry": {
+                "end": [
+                  -1.016,
+                  -2.54
+                ],
+                "start": [
+                  1.016,
+                  2.54
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "rectangle",
+                [
+                  "start",
+                  "1.016",
+                  "2.54"
+                ],
+                [
+                  "end",
+                  "-1.016",
+                  "-2.54"
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.254"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "none"
+                  ]
+                ]
+              ],
+              "width": 0.254
+            }
+          ],
+          "number": 0,
+          "pins": [],
+          "source_id": "R_Pack02_SIP_Split_0_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                3.81,
+                270.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 1.27,
+              "name": "R1.2",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "2",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "3.81",
+                  "270"
+                ],
+                [
+                  "length",
+                  "1.27"
+                ],
+                [
+                  "name",
+                  "R1.2",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "2",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                -3.81,
+                90.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 1.27,
+              "name": "R1.1",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "1",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "-3.81",
+                  "90"
+                ],
+                [
+                  "length",
+                  "1.27"
+                ],
+                [
+                  "name",
+                  "R1.1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "R_Pack02_SIP_Split_1_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 2,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                3.81,
+                270.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 1.27,
+              "name": "R2.2",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "4",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "3.81",
+                  "270"
+                ],
+                [
+                  "length",
+                  "1.27"
+                ],
+                [
+                  "name",
+                  "R2.2",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "4",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                -3.81,
+                90.0
+              ],
+              "electrical_type": "passive",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 1.27,
+              "name": "R2.1",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "3",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "passive",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "-3.81",
+                  "90"
+                ],
+                [
+                  "length",
+                  "1.27"
+                ],
+                [
+                  "name",
+                  "R2.1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "3",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "R_Pack02_SIP_Split_2_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "20241209",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; each source unit translated by its declared integer-NM offset",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "source_units_profile": "disjoint-units-layout-v1",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -1168400,
+        -3962400,
+        6045200,
+        3962400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 4,
+      "polylines": [
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1016000,
+              "y": 2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1016000,
+              "y": 2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -1016000,
+              "y": -2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 1016000,
+              "y": -2540000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": 2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": 3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "2",
+            "width": 127000,
+            "x": 635000,
+            "y": 3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 0,
+              "y": -2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 0,
+              "y": -3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "1",
+            "width": 127000,
+            "x": -635000,
+            "y": -3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 5892800,
+              "y": 2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 3860800,
+              "y": 2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 3860800,
+              "y": -2540000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 5892800,
+              "y": -2540000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 4876800,
+              "y": 2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 4876800,
+              "y": 3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "4",
+            "width": 127000,
+            "x": 5511800,
+            "y": 3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 4876800,
+              "y": -2540000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 4876800,
+              "y": -3810000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "3",
+            "width": 127000,
+            "x": 4241800,
+            "y": -3175000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 270,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "RN3",
+        "width": 127000,
+        "x": 2032000,
+        "y": 0
+      },
+      "value": {
+        "angle": 270,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "R_Pack02_SIP_Split",
+        "width": 127000,
+        "x": 0,
+        "y": 0
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true,
+    "unit_layout": {
+      "bounds_scope": "geometry, source body-text anchors and stroke margin; glyph bounds unverified",
+      "common_pin_policy": "reject",
+      "independent_unit_placement_transferred": false,
+      "native_components": 1,
+      "native_hierarchical_merge_generated": false,
+      "source_units": 2,
+      "unit_order": "ascending source unit; X layout from validated geometry/anchor bounds",
+      "units": [
+        {
+          "common_graphics_copied": [
+            {
+              "count": 1,
+              "source_id": "R_Pack02_SIP_Split_0_1",
+              "source_unit": 0,
+              "style": 1
+            }
+          ],
+          "pins": [
+            {
+              "electrical_type": "passive",
+              "name": "R1.2",
+              "number": "2",
+              "source_connection_mm": [
+                0.0,
+                3.81
+              ],
+              "target_body_nm": [
+                0,
+                2540000
+              ],
+              "target_connection_nm": [
+                0,
+                3810000
+              ],
+              "target_polyline_index": 1
+            },
+            {
+              "electrical_type": "passive",
+              "name": "R1.1",
+              "number": "1",
+              "source_connection_mm": [
+                0.0,
+                -3.81
+              ],
+              "target_body_nm": [
+                0,
+                -2540000
+              ],
+              "target_connection_nm": [
+                0,
+                -3810000
+              ],
+              "target_polyline_index": 2
+            }
+          ],
+          "source_unit": 1,
+          "source_view_bounds_nm": [
+            -1168400,
+            -3962400,
+            1168400,
+            3962400
+          ],
+          "target_bounds_nm": [
+            -1168400,
+            -3962400,
+            1168400,
+            3962400
+          ],
+          "target_polyline_indices": [
+            0,
+            1,
+            2
+          ],
+          "translation_nm": [
+            0,
+            0
+          ]
+        },
+        {
+          "common_graphics_copied": [
+            {
+              "count": 1,
+              "source_id": "R_Pack02_SIP_Split_0_1",
+              "source_unit": 0,
+              "style": 1
+            }
+          ],
+          "pins": [
+            {
+              "electrical_type": "passive",
+              "name": "R2.2",
+              "number": "4",
+              "source_connection_mm": [
+                0.0,
+                3.81
+              ],
+              "target_body_nm": [
+                4876800,
+                2540000
+              ],
+              "target_connection_nm": [
+                4876800,
+                3810000
+              ],
+              "target_polyline_index": 4
+            },
+            {
+              "electrical_type": "passive",
+              "name": "R2.1",
+              "number": "3",
+              "source_connection_mm": [
+                0.0,
+                -3.81
+              ],
+              "target_body_nm": [
+                4876800,
+                -2540000
+              ],
+              "target_connection_nm": [
+                4876800,
+                -3810000
+              ],
+              "target_polyline_index": 5
+            }
+          ],
+          "source_unit": 2,
+          "source_view_bounds_nm": [
+            -1168400,
+            -3962400,
+            1168400,
+            3962400
+          ],
+          "target_bounds_nm": [
+            3708400,
+            -3962400,
+            6045200,
+            3962400
+          ],
+          "target_polyline_indices": [
+            3,
+            4,
+            5
+          ],
+          "translation_nm": [
+            4876800,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "target_footprint": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+}

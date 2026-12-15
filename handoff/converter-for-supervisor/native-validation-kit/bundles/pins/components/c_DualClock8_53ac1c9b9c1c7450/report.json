@@ -1,0 +1,3648 @@
+{
+  "chain_complete": true,
+  "footprint": "components/c_DualClock8_53ac1c9b9c1c7450/footprint.fpl",
+  "footprint_conversion": {
+    "apertures": {
+      "defaults": {
+        "mask_margin": 0.05,
+        "paste_margin": 0,
+        "paste_ratio": 0
+      },
+      "footprint_settings": {
+        "mask_margin": null,
+        "paste_margin": null,
+        "paste_ratio": null
+      },
+      "pads": [
+        {
+          "name": "1",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "2",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "3",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "4",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "5",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "6",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "7",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        },
+        {
+          "name": "8",
+          "resolved": {
+            "mask_margin": 0.05,
+            "paste_margin": 0,
+            "paste_ratio": 0
+          },
+          "source": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          }
+        }
+      ]
+    },
+    "coordinates": {
+      "centroid": "computed_by_target_reader",
+      "origin_translation_mm": [
+        0,
+        0
+      ],
+      "units": "NM",
+      "y_inverted": true
+    },
+    "counts": {
+      "matched_models": 1,
+      "source_filled_polygons": 0,
+      "source_pads": 8,
+      "source_texts": 4,
+      "written_pins": 8,
+      "written_polylines": 11,
+      "written_user_texts": 0
+    },
+    "curve_tolerance_mm": 0.01,
+    "diagnostics": [
+      {
+        "code": "CURVE_APPROXIMATED",
+        "message": "fp_arc on F.SilkS, chord error <= 0.01 mm",
+        "severity": "approximation"
+      },
+      {
+        "code": "GRAPHIC_LAYER_SKIPPED",
+        "message": "fp_rect on F.CrtYd",
+        "severity": "loss"
+      },
+      {
+        "code": "FAB_LAYER_APPROXIMATED",
+        "message": "F.Fab exported to FreePCB notes layer",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_UPRIGHT_UNVERIFIED",
+        "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+        "severity": "assumption"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_FIELD_LAYER",
+        "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+        "severity": "loss"
+      },
+      {
+        "code": "TEXT_DYNAMIC",
+        "message": "value content 'DIP-8_W7.62mm' belongs to the placed component, not .fpl",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_ANCHOR",
+        "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+        "severity": "assumption"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '1' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '2' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '3' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '4' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '5' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '6' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '7' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "APERTURE_EXPLICIT",
+        "message": "pad '8' mask, size 1.7 x 1.7 mm",
+        "severity": "info"
+      },
+      {
+        "code": "TEXT_VARIABLE_UNRESOLVED",
+        "message": "skipped '${REFERENCE}'; explicit binding required",
+        "severity": "loss"
+      },
+      {
+        "code": "MODEL_FRAME_UNVERIFIED",
+        "message": "identity assumes STL coordinates/units match KiCad 3D (mm)",
+        "severity": "assumption"
+      },
+      {
+        "code": "MODEL_FOLDER",
+        "message": "Set FreePCB2 3d_folder to <bundle>/openscad_models/Bundle.3dshapes; project units MM",
+        "severity": "info"
+      }
+    ],
+    "fills": {
+      "gui_validated": false,
+      "manufacturing_validated": false,
+      "policy": "overlapping_strokes",
+      "source_polygons": [],
+      "stroke_model": "ideal_round_ended",
+      "tolerance_mm": 0.01,
+      "written_boundary_polylines": 0,
+      "written_scanline_polylines": 0
+    },
+    "footprint": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090",
+    "models": [
+      {
+        "bytes": 250484,
+        "canonical_path": "models/Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+        "frame_validated": false,
+        "import_basename": "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+        "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+        "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8",
+        "source_reference": {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "source_relative": "Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+        "transform": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "schema_version": 1,
+    "source_texts": [
+      {
+        "content": "REF**",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "reference",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "Reference",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 3.81,
+        "y": -2.33
+      },
+      {
+        "content": "DIP-8_W7.62mm",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "value",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": "Value",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 3.81,
+        "y": 9.95
+      },
+      {
+        "content": "package/DIP/legacy",
+        "hidden": true,
+        "keep_upright": true,
+        "kind": "kilib_generator",
+        "layer": "F.SilkS",
+        "mirror": false,
+        "property_name": "KiLib_Generator",
+        "rotation": 0.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "content": "${REFERENCE}",
+        "hidden": false,
+        "keep_upright": true,
+        "kind": "user",
+        "layer": "F.Fab",
+        "mirror": false,
+        "property_name": null,
+        "rotation": 90.0,
+        "size_x": 1.0,
+        "size_y": 1.0,
+        "thickness": 0.15,
+        "x": 3.81,
+        "y": 3.81
+      }
+    ],
+    "status": "generated_with_loss",
+    "target": {
+      "application": "FreePCB2",
+      "format": "fpl",
+      "gui_validated": false,
+      "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+      "version": "2.428"
+    },
+    "text_variable_bindings": {}
+  },
+  "gui_validated": false,
+  "id": "DualClock8",
+  "model_resolution_diagnostics": [],
+  "models": [
+    {
+      "bytes": 250484,
+      "canonical_path": "models/Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8",
+      "source_reference": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "path": "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step",
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "source_relative": "Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+      "transform": {
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "native_import_verified": false,
+  "pin_mapping": {
+    "alternate_style_mismatch": false,
+    "duplicate_pad_numbers": [],
+    "duplicate_pin_numbers": [],
+    "extra_pads": [],
+    "mechanical_pads": 0,
+    "missing_pads": [],
+    "pad_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "pairs": [
+      {
+        "occurrences": [
+          {
+            "name": "C",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "1",
+        "pin": "1"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "D",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "2",
+        "pin": "2"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "Q",
+            "style": 1,
+            "unit": 2
+          }
+        ],
+        "pad": "3",
+        "pin": "3"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "GND",
+            "style": 1,
+            "unit": 3
+          }
+        ],
+        "pad": "4",
+        "pin": "4"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "C",
+            "style": 1,
+            "unit": 2
+          }
+        ],
+        "pad": "5",
+        "pin": "5"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "D",
+            "style": 1,
+            "unit": 2
+          }
+        ],
+        "pad": "6",
+        "pin": "6"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "Q",
+            "style": 1,
+            "unit": 1
+          }
+        ],
+        "pad": "7",
+        "pin": "7"
+      },
+      {
+        "occurrences": [
+          {
+            "name": "VCC",
+            "style": 1,
+            "unit": 3
+          }
+        ],
+        "pad": "8",
+        "pin": "8"
+      }
+    ],
+    "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "source_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "status": "verified",
+    "verified": true
+  },
+  "report": "components/c_DualClock8_53ac1c9b9c1c7450/report.json",
+  "source": {
+    "footprint_identifier": "Package_DIP:DIP-8_W7.62mm",
+    "footprint_sha256": "222fb44370968119abbd978176814cc43a71bc32ac2de275d8a3c418c0830fc6",
+    "selection": "explicit_config",
+    "source_footprint_property": "",
+    "symbol": "74LVC2G79",
+    "symbol_library": "../symbols/74xGxx.kicad_sym",
+    "symbol_library_sha256": "daa0c2b0ed7f39dd63833dac8721d621c97b12179b72d1157e7de7125ac08a8a"
+  },
+  "source_model_references": [
+    {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "path": "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "source_target_mapping_verified": true,
+  "status": "generated_with_loss",
+  "symbol": "components/c_DualClock8_53ac1c9b9c1c7450/symbol.cds",
+  "symbol_conversion": {
+    "artifact_sha256": "18daf8475258b13d03163b9fad9ac4746ba6b55432e60b9ed592c9e0a126eaa9",
+    "contract_verified_against_source": true,
+    "conversion_settings": {
+      "default_line_width_mm": 0.254,
+      "fill_tolerance_mm": 0.01,
+      "footprint_name": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090",
+      "pin_width_mm": 0.254,
+      "project_name": "symbol.cds",
+      "reference": "U3",
+      "unit_gap_mm": 2.54
+    },
+    "counts": {
+      "approximations": 0,
+      "assumptions": 1,
+      "components": 1,
+      "fill_polylines": 3,
+      "filled_graphics": 3,
+      "hidden_pins": 0,
+      "losses": 10,
+      "no_connect_pins": 0,
+      "pins": 8,
+      "polylines": 13,
+      "power_pins": 2,
+      "source_units": 3,
+      "styled_pins": 2
+    },
+    "diagnostics": [
+      {
+        "code": "SYMBOL_TEXT_RENDERING",
+        "context": {},
+        "message": "SIMPLEX replaces source fonts; source property anchors are used as native baselines. Justification, text styling and exact glyph bounds are not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "TARGET_PIN_STROKE",
+        "context": {
+          "width_mm": 0.254
+        },
+        "message": "Pin stroke width is a declared conversion setting; the library has no resolved project pin stroke.",
+        "severity": "assumption"
+      },
+      {
+        "code": "SYMBOL_FOOTPRINT_LINK_VERIFIED",
+        "context": {
+          "footprint": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090"
+        },
+        "message": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "severity": "info"
+      },
+      {
+        "code": "SYMBOL_METADATA_NOT_TRANSFERRED",
+        "context": {
+          "properties": [
+            "Datasheet",
+            "Description",
+            "ki_keywords",
+            "ki_fp_filters"
+          ]
+        },
+        "message": "Source datasheet/custom properties/footprint filters retained only in JSON.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_BACKGROUND_FILL_NOT_TRANSFERRED",
+        "context": {
+          "background_occlusion_transferred": false,
+          "collapsed_spans_skipped": 0,
+          "coordinates": "source Y up; foreground fills use 10nm grid; background curves use 1nm grid",
+          "emitted_polylines": 1,
+          "graphic": 0,
+          "native_policy": "boundary_only",
+          "rendered_unit": 1,
+          "source_fill": "background",
+          "source_kind": "rectangle",
+          "target_polyline_indices": [
+            0
+          ],
+          "translation_nm": [
+            0,
+            0
+          ],
+          "unit": 1
+        },
+        "message": "Only the body boundary is retained; source background color and occlusion are not transferred.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_PIN_MARKER_GRAPHICS",
+        "context": {
+          "electrical_style_transferred": false,
+          "external_radius_nm": 635000,
+          "gui_validated": false,
+          "internal_radius_nm": 635000,
+          "rendered_unit": 1,
+          "sizing_policy": "KiCad9 editor default m_PinSymbolSize=0; integer 100nm text heights / 2",
+          "source_body_nm": [
+            -7620000,
+            -5080000
+          ],
+          "source_geometry_profile": "kicad9-editor-pin-markers-v1",
+          "source_graphic_style": "clock",
+          "source_pin_number": "1",
+          "target_marker_body_nm": [
+            -7620000,
+            -5080000
+          ],
+          "target_pin_polyline_index": 2,
+          "target_polyline_indices": [
+            3
+          ],
+          "translation_nm": [
+            0,
+            0
+          ],
+          "unit": 1
+        },
+        "message": "KiCad9 editor marker is emitted as non-electrical body strokes; native logical style, project sizing override, caps/joins and font layout are not transferred or GUI-verified.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_PIN_LABEL_LAYOUT",
+        "context": {},
+        "message": "Pin numbers/names use a declared horizontal placement policy; exact KiCad automatic label layout is not reproduced.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_BACKGROUND_FILL_NOT_TRANSFERRED",
+        "context": {
+          "background_occlusion_transferred": false,
+          "collapsed_spans_skipped": 0,
+          "coordinates": "source Y up; foreground fills use 10nm grid; background curves use 1nm grid",
+          "emitted_polylines": 1,
+          "graphic": 0,
+          "native_policy": "boundary_only",
+          "rendered_unit": 2,
+          "source_fill": "background",
+          "source_kind": "rectangle",
+          "target_polyline_indices": [
+            5
+          ],
+          "translation_nm": [
+            28244800,
+            0
+          ],
+          "unit": 2
+        },
+        "message": "Only the body boundary is retained; source background color and occlusion are not transferred.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_PIN_MARKER_GRAPHICS",
+        "context": {
+          "electrical_style_transferred": false,
+          "external_radius_nm": 635000,
+          "gui_validated": false,
+          "internal_radius_nm": 635000,
+          "rendered_unit": 2,
+          "sizing_policy": "KiCad9 editor default m_PinSymbolSize=0; integer 100nm text heights / 2",
+          "source_body_nm": [
+            -7620000,
+            -5080000
+          ],
+          "source_geometry_profile": "kicad9-editor-pin-markers-v1",
+          "source_graphic_style": "clock",
+          "source_pin_number": "5",
+          "target_marker_body_nm": [
+            20624800,
+            -5080000
+          ],
+          "target_pin_polyline_index": 7,
+          "target_polyline_indices": [
+            8
+          ],
+          "translation_nm": [
+            28244800,
+            0
+          ],
+          "unit": 2
+        },
+        "message": "KiCad9 editor marker is emitted as non-electrical body strokes; native logical style, project sizing override, caps/joins and font layout are not transferred or GUI-verified.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_BACKGROUND_FILL_NOT_TRANSFERRED",
+        "context": {
+          "background_occlusion_transferred": false,
+          "collapsed_spans_skipped": 0,
+          "coordinates": "source Y up; foreground fills use 10nm grid; background curves use 1nm grid",
+          "emitted_polylines": 1,
+          "graphic": 0,
+          "native_policy": "boundary_only",
+          "rendered_unit": 3,
+          "source_fill": "background",
+          "source_kind": "rectangle",
+          "target_polyline_indices": [
+            10
+          ],
+          "translation_nm": [
+            48869600,
+            0
+          ],
+          "unit": 3
+        },
+        "message": "Only the body boundary is retained; source background color and occlusion are not transferred.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_ELECTRICAL_TYPE_NOT_TRANSFERRED",
+        "context": {
+          "source_electrical_types": {
+            "input": 4,
+            "output": 2,
+            "power_in": 2
+          }
+        },
+        "message": "Source electrical types remain in JSON; numbered native endpoints do not transfer KiCad ERC rules.",
+        "severity": "loss"
+      },
+      {
+        "code": "SYMBOL_UNITS_FLATTENED",
+        "context": {
+          "source_units": 3,
+          "unit_gap_mm": 2.54
+        },
+        "message": "Logical units are laid out side by side in one physical component. Independent unit placement, unit suffixes, per-unit reference/value labels and native hierarchical merge semantics are not transferred.",
+        "severity": "loss"
+      }
+    ],
+    "filled_graphics": [
+      {
+        "background_occlusion_transferred": false,
+        "collapsed_spans_skipped": 0,
+        "coordinates": "source geometry quantized in the unit frame, then translated exactly in integer NM",
+        "emitted_polylines": 1,
+        "graphic": 0,
+        "native_policy": "boundary_only",
+        "rendered_unit": 1,
+        "source_fill": "background",
+        "source_kind": "rectangle",
+        "target_polyline_indices": [
+          0
+        ],
+        "translation_nm": [
+          0,
+          0
+        ],
+        "unit": 1
+      },
+      {
+        "background_occlusion_transferred": false,
+        "collapsed_spans_skipped": 0,
+        "coordinates": "source geometry quantized in the unit frame, then translated exactly in integer NM",
+        "emitted_polylines": 1,
+        "graphic": 0,
+        "native_policy": "boundary_only",
+        "rendered_unit": 2,
+        "source_fill": "background",
+        "source_kind": "rectangle",
+        "target_polyline_indices": [
+          5
+        ],
+        "translation_nm": [
+          28244800,
+          0
+        ],
+        "unit": 2
+      },
+      {
+        "background_occlusion_transferred": false,
+        "collapsed_spans_skipped": 0,
+        "coordinates": "source geometry quantized in the unit frame, then translated exactly in integer NM",
+        "emitted_polylines": 1,
+        "graphic": 0,
+        "native_policy": "boundary_only",
+        "rendered_unit": 3,
+        "source_fill": "background",
+        "source_kind": "rectangle",
+        "target_polyline_indices": [
+          10
+        ],
+        "translation_nm": [
+          48869600,
+          0
+        ],
+        "unit": 3
+      }
+    ],
+    "gui_validated": false,
+    "kind": "schemator_symbol_conversion",
+    "physical_pin_mapping_verified": true,
+    "pin_mapping_verification_scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+    "pin_markers": [
+      {
+        "coordinates": "source geometry quantized in the unit frame, then translated exactly in integer NM",
+        "electrical_style_transferred": false,
+        "external_radius_nm": 635000,
+        "gui_validated": false,
+        "internal_radius_nm": 635000,
+        "rendered_unit": 1,
+        "sizing_policy": "KiCad9 editor default m_PinSymbolSize=0; integer 100nm text heights / 2",
+        "source_body_nm": [
+          -7620000,
+          -5080000
+        ],
+        "source_geometry_profile": "kicad9-editor-pin-markers-v1",
+        "source_graphic_style": "clock",
+        "source_pin_number": "1",
+        "target_marker_body_nm": [
+          -7620000,
+          -5080000
+        ],
+        "target_pin_polyline_index": 2,
+        "target_polyline_indices": [
+          3
+        ],
+        "translation_nm": [
+          0,
+          0
+        ],
+        "unit": 1
+      },
+      {
+        "coordinates": "source geometry quantized in the unit frame, then translated exactly in integer NM",
+        "electrical_style_transferred": false,
+        "external_radius_nm": 635000,
+        "gui_validated": false,
+        "internal_radius_nm": 635000,
+        "rendered_unit": 2,
+        "sizing_policy": "KiCad9 editor default m_PinSymbolSize=0; integer 100nm text heights / 2",
+        "source_body_nm": [
+          -7620000,
+          -5080000
+        ],
+        "source_geometry_profile": "kicad9-editor-pin-markers-v1",
+        "source_graphic_style": "clock",
+        "source_pin_number": "5",
+        "target_marker_body_nm": [
+          20624800,
+          -5080000
+        ],
+        "target_pin_polyline_index": 7,
+        "target_polyline_indices": [
+          8
+        ],
+        "translation_nm": [
+          28244800,
+          0
+        ],
+        "unit": 2
+      }
+    ],
+    "pin_semantics": {
+      "electrical_rules_transferred": false,
+      "implicit_global_power_transferred": false,
+      "native_no_connect_enforced": false,
+      "native_representation": "numbered layer-8 segment; body Node=0, external Node=1; optional layer-14 name",
+      "pins": [
+        {
+          "connection_point_nm": [
+            -12700000,
+            5080000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "rendered_unit": 1,
+          "source_electrical_type": "input",
+          "source_graphic_style": "line",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "D",
+          "source_pin_number": "2",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "2",
+          "target_polyline_index": 1
+        },
+        {
+          "connection_point_nm": [
+            -12700000,
+            -5080000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "rendered_unit": 1,
+          "source_electrical_type": "input",
+          "source_graphic_style": "clock",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "C",
+          "source_pin_number": "1",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "1",
+          "target_polyline_index": 2
+        },
+        {
+          "connection_point_nm": [
+            12700000,
+            5080000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "rendered_unit": 1,
+          "source_electrical_type": "output",
+          "source_graphic_style": "line",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "Q",
+          "source_pin_number": "7",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "7",
+          "target_polyline_index": 4
+        },
+        {
+          "connection_point_nm": [
+            15544800,
+            5080000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "rendered_unit": 2,
+          "source_electrical_type": "input",
+          "source_graphic_style": "line",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "D",
+          "source_pin_number": "6",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "6",
+          "target_polyline_index": 6
+        },
+        {
+          "connection_point_nm": [
+            15544800,
+            -5080000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "rendered_unit": 2,
+          "source_electrical_type": "input",
+          "source_graphic_style": "clock",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "C",
+          "source_pin_number": "5",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "5",
+          "target_polyline_index": 7
+        },
+        {
+          "connection_point_nm": [
+            40944800,
+            5080000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "rendered_unit": 2,
+          "source_electrical_type": "output",
+          "source_graphic_style": "line",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "Q",
+          "source_pin_number": "3",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "3",
+          "target_polyline_index": 9
+        },
+        {
+          "connection_point_nm": [
+            48869600,
+            12700000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "native_power_role_transferred": false,
+          "rendered_unit": 3,
+          "source_electrical_type": "power_in",
+          "source_graphic_style": "line",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "VCC",
+          "source_pin_number": "8",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "8",
+          "target_polyline_index": 11
+        },
+        {
+          "connection_point_nm": [
+            48869600,
+            -12700000
+          ],
+          "native_connectable": true,
+          "native_implicit_global_power_transferred": false,
+          "native_pin_visible": true,
+          "native_power_role_transferred": false,
+          "rendered_unit": 3,
+          "source_electrical_type": "power_in",
+          "source_graphic_style": "line",
+          "source_hidden": false,
+          "source_implicit_global_power": false,
+          "source_pin_name": "GND",
+          "source_pin_number": "4",
+          "target_node_flags": [
+            0,
+            1
+          ],
+          "target_pin_number": "4",
+          "target_polyline_index": 12
+        }
+      ],
+      "power_pin_policy": "visible numbered terminal; source power role in JSON only",
+      "power_roles_transferred": false
+    },
+    "schema_version": 1,
+    "source_format": "kicad_sym",
+    "source_symbol": {
+      "alias_of": null,
+      "aliases": [],
+      "diagnostics": [],
+      "extends": null,
+      "in_bom": true,
+      "inheritance_chain": [],
+      "name": "74LVC2G79",
+      "on_board": true,
+      "pin_name_offset": 1.016,
+      "pin_names_hidden": false,
+      "pin_numbers_hidden": false,
+      "power": false,
+      "properties": {
+        "Datasheet": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Datasheet",
+          "raw": [
+            "property",
+            "Datasheet",
+            "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+        },
+        "Description": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Description",
+          "raw": [
+            "property",
+            "Description",
+            "Dual D Flip-Flop, Low-Voltage CMOS",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "Dual D Flip-Flop, Low-Voltage CMOS"
+        },
+        "Footprint": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "Footprint",
+          "raw": [
+            "property",
+            "Footprint",
+            "",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": ""
+        },
+        "Reference": {
+          "at": [
+            5.08,
+            10.16,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Reference",
+          "raw": [
+            "property",
+            "Reference",
+            "U",
+            [
+              "at",
+              "5.08",
+              "10.16",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "U"
+        },
+        "Value": {
+          "at": [
+            7.62,
+            -10.16,
+            0.0
+          ],
+          "hidden": false,
+          "name": "Value",
+          "raw": [
+            "property",
+            "Value",
+            "74LVC2G79",
+            [
+              "at",
+              "7.62",
+              "-10.16",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ]
+            ]
+          ],
+          "value": "74LVC2G79"
+        },
+        "ki_fp_filters": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_fp_filters",
+          "raw": [
+            "property",
+            "ki_fp_filters",
+            "SSOP* VSSOP*",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "SSOP* VSSOP*"
+        },
+        "ki_keywords": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hidden": true,
+          "name": "ki_keywords",
+          "raw": [
+            "property",
+            "ki_keywords",
+            "Dual D Flip-Flop D CMOS",
+            [
+              "at",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "effects",
+              [
+                "font",
+                [
+                  "size",
+                  "1.27",
+                  "1.27"
+                ]
+              ],
+              [
+                "hide",
+                "yes"
+              ]
+            ]
+          ],
+          "value": "Dual D Flip-Flop D CMOS"
+        }
+      },
+      "raw": [
+        "symbol",
+        "74LVC2G79",
+        [
+          "pin_names",
+          [
+            "offset",
+            "1.016"
+          ]
+        ],
+        [
+          "exclude_from_sim",
+          "no"
+        ],
+        [
+          "in_bom",
+          "yes"
+        ],
+        [
+          "on_board",
+          "yes"
+        ],
+        [
+          "property",
+          "Reference",
+          "U",
+          [
+            "at",
+            "5.08",
+            "10.16",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Value",
+          "74LVC2G79",
+          [
+            "at",
+            "7.62",
+            "-10.16",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Footprint",
+          "",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Datasheet",
+          "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "Description",
+          "Dual D Flip-Flop, Low-Voltage CMOS",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_keywords",
+          "Dual D Flip-Flop D CMOS",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "property",
+          "ki_fp_filters",
+          "SSOP* VSSOP*",
+          [
+            "at",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "effects",
+            [
+              "font",
+              [
+                "size",
+                "1.27",
+                "1.27"
+              ]
+            ],
+            [
+              "hide",
+              "yes"
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "74LVC2G79_1_1",
+          [
+            "rectangle",
+            [
+              "start",
+              "-7.62",
+              "7.62"
+            ],
+            [
+              "end",
+              "7.62",
+              "-7.62"
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.254"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "background"
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "input",
+            "line",
+            [
+              "at",
+              "-12.7",
+              "5.08",
+              "0"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "D",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "2",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "input",
+            "clock",
+            [
+              "at",
+              "-12.7",
+              "-5.08",
+              "0"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "C",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "1",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "output",
+            "line",
+            [
+              "at",
+              "12.7",
+              "5.08",
+              "180"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "Q",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "7",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "74LVC2G79_2_1",
+          [
+            "rectangle",
+            [
+              "start",
+              "-7.62",
+              "7.62"
+            ],
+            [
+              "end",
+              "7.62",
+              "-7.62"
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.254"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "background"
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "input",
+            "line",
+            [
+              "at",
+              "-12.7",
+              "5.08",
+              "0"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "D",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "6",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "input",
+            "clock",
+            [
+              "at",
+              "-12.7",
+              "-5.08",
+              "0"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "C",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "5",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "output",
+            "line",
+            [
+              "at",
+              "12.7",
+              "5.08",
+              "180"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "Q",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "3",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "74LVC2G79_3_0",
+          [
+            "rectangle",
+            [
+              "start",
+              "-5.08",
+              "-7.62"
+            ],
+            [
+              "end",
+              "5.08",
+              "7.62"
+            ],
+            [
+              "stroke",
+              [
+                "width",
+                "0.254"
+              ],
+              [
+                "type",
+                "default"
+              ]
+            ],
+            [
+              "fill",
+              [
+                "type",
+                "background"
+              ]
+            ]
+          ]
+        ],
+        [
+          "symbol",
+          "74LVC2G79_3_1",
+          [
+            "pin",
+            "power_in",
+            "line",
+            [
+              "at",
+              "0",
+              "12.7",
+              "270"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "VCC",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "8",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "pin",
+            "power_in",
+            "line",
+            [
+              "at",
+              "0",
+              "-12.7",
+              "90"
+            ],
+            [
+              "length",
+              "5.08"
+            ],
+            [
+              "name",
+              "GND",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "number",
+              "4",
+              [
+                "effects",
+                [
+                  "font",
+                  [
+                    "size",
+                    "1.27",
+                    "1.27"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "embedded_fonts",
+          "no"
+        ]
+      ],
+      "unit_count": 3,
+      "units": [
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "background",
+              "geometry": {
+                "end": [
+                  7.62,
+                  -7.62
+                ],
+                "start": [
+                  -7.62,
+                  7.62
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "rectangle",
+                [
+                  "start",
+                  "-7.62",
+                  "7.62"
+                ],
+                [
+                  "end",
+                  "7.62",
+                  "-7.62"
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.254"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "background"
+                  ]
+                ]
+              ],
+              "width": 0.254
+            }
+          ],
+          "number": 1,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                -12.7,
+                5.08,
+                0.0
+              ],
+              "electrical_type": "input",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "D",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "2",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "input",
+                "line",
+                [
+                  "at",
+                  "-12.7",
+                  "5.08",
+                  "0"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "D",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "2",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -12.7,
+                -5.08,
+                0.0
+              ],
+              "electrical_type": "input",
+              "graphic_style": "clock",
+              "hidden": false,
+              "length": 5.08,
+              "name": "C",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "1",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "input",
+                "clock",
+                [
+                  "at",
+                  "-12.7",
+                  "-5.08",
+                  "0"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "C",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "1",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                12.7,
+                5.08,
+                180.0
+              ],
+              "electrical_type": "output",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "Q",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "7",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "output",
+                "line",
+                [
+                  "at",
+                  "12.7",
+                  "5.08",
+                  "180"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "Q",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "7",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "74LVC2G79_1_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "background",
+              "geometry": {
+                "end": [
+                  7.62,
+                  -7.62
+                ],
+                "start": [
+                  -7.62,
+                  7.62
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "rectangle",
+                [
+                  "start",
+                  "-7.62",
+                  "7.62"
+                ],
+                [
+                  "end",
+                  "7.62",
+                  "-7.62"
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.254"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "background"
+                  ]
+                ]
+              ],
+              "width": 0.254
+            }
+          ],
+          "number": 2,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                -12.7,
+                5.08,
+                0.0
+              ],
+              "electrical_type": "input",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "D",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "6",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "input",
+                "line",
+                [
+                  "at",
+                  "-12.7",
+                  "5.08",
+                  "0"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "D",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "6",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                -12.7,
+                -5.08,
+                0.0
+              ],
+              "electrical_type": "input",
+              "graphic_style": "clock",
+              "hidden": false,
+              "length": 5.08,
+              "name": "C",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "5",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "input",
+                "clock",
+                [
+                  "at",
+                  "-12.7",
+                  "-5.08",
+                  "0"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "C",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "5",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                12.7,
+                5.08,
+                180.0
+              ],
+              "electrical_type": "output",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "Q",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "3",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "output",
+                "line",
+                [
+                  "at",
+                  "12.7",
+                  "5.08",
+                  "180"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "Q",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "3",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "74LVC2G79_2_1",
+          "style": 1
+        },
+        {
+          "display_name": null,
+          "graphics": [
+            {
+              "fill": "background",
+              "geometry": {
+                "end": [
+                  5.08,
+                  7.62
+                ],
+                "start": [
+                  -5.08,
+                  -7.62
+                ]
+              },
+              "kind": "rectangle",
+              "raw": [
+                "rectangle",
+                [
+                  "start",
+                  "-5.08",
+                  "-7.62"
+                ],
+                [
+                  "end",
+                  "5.08",
+                  "7.62"
+                ],
+                [
+                  "stroke",
+                  [
+                    "width",
+                    "0.254"
+                  ],
+                  [
+                    "type",
+                    "default"
+                  ]
+                ],
+                [
+                  "fill",
+                  [
+                    "type",
+                    "background"
+                  ]
+                ]
+              ],
+              "width": 0.254
+            }
+          ],
+          "number": 3,
+          "pins": [],
+          "source_id": "74LVC2G79_3_0",
+          "style": 0
+        },
+        {
+          "display_name": null,
+          "graphics": [],
+          "number": 3,
+          "pins": [
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                12.7,
+                270.0
+              ],
+              "electrical_type": "power_in",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "VCC",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "8",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "power_in",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "12.7",
+                  "270"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "VCC",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "8",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "alternates": [],
+              "at": [
+                0.0,
+                -12.7,
+                90.0
+              ],
+              "electrical_type": "power_in",
+              "graphic_style": "line",
+              "hidden": false,
+              "length": 5.08,
+              "name": "GND",
+              "name_size": [
+                1.27,
+                1.27
+              ],
+              "number": "4",
+              "number_size": [
+                1.27,
+                1.27
+              ],
+              "raw": [
+                "pin",
+                "power_in",
+                "line",
+                [
+                  "at",
+                  "0",
+                  "-12.7",
+                  "90"
+                ],
+                [
+                  "length",
+                  "5.08"
+                ],
+                [
+                  "name",
+                  "GND",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "number",
+                  "4",
+                  [
+                    "effects",
+                    [
+                      "font",
+                      [
+                        "size",
+                        "1.27",
+                        "1.27"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "source_id": "74LVC2G79_3_1",
+          "style": 1
+        }
+      ]
+    },
+    "source_version": "20241209",
+    "status": "generated_with_loss",
+    "target": {
+      "coordinates": "nanometres, Y up; each source unit translated by its declared integer-NM offset",
+      "encoding": "cp1251",
+      "profile": "schemator-cds-straight-v1",
+      "repository": "niconson/Schematic-Constructor",
+      "revision": "e7443c374f5c8644fb3483f794a50161de60dd01",
+      "source_body_profile": "bounded-fills-body-text-v1",
+      "source_pin_presentation_profile": "kicad9-editor-pin-markers-v1",
+      "source_pin_profile": "visible-line-power-v1",
+      "source_units_profile": "disjoint-units-layout-v1",
+      "text_angle_rule": "negative source angle modulo 360",
+      "version": "1.429"
+    },
+    "target_component": {
+      "bounds": [
+        -12852400,
+        -12852400,
+        54102000,
+        12852400
+      ],
+      "footprint": {
+        "angle": 0,
+        "font": 2,
+        "layer": 12,
+        "merge": -1,
+        "options": 1,
+        "size": 0,
+        "submerge": -1,
+        "value": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090",
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "pin_count": 8,
+      "polylines": [
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -7620000,
+              "y": 7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 7620000,
+              "y": 7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 7620000,
+              "y": -7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -7620000,
+              "y": -7620000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -7620000,
+              "y": 5080000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -12700000,
+              "y": 5080000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "D",
+            "width": 127000,
+            "x": -6604000,
+            "y": 5080000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "2",
+            "width": 127000,
+            "x": -10160000,
+            "y": 5715000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -7620000,
+              "y": -5080000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": -12700000,
+              "y": -5080000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "C",
+            "width": 127000,
+            "x": -6604000,
+            "y": -5080000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "1",
+            "width": 127000,
+            "x": -10160000,
+            "y": -4445000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": -7620000,
+              "y": -4445000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -6985000,
+              "y": -5080000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": -7620000,
+              "y": -5715000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 7620000,
+              "y": 5080000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 12700000,
+              "y": 5080000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "Q",
+            "width": 127000,
+            "x": 6604000,
+            "y": 5080000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "7",
+            "width": 127000,
+            "x": 10160000,
+            "y": 4445000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 20624800,
+              "y": 7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 35864800,
+              "y": 7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 35864800,
+              "y": -7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 20624800,
+              "y": -7620000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 20624800,
+              "y": 5080000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 15544800,
+              "y": 5080000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "D",
+            "width": 127000,
+            "x": 21640800,
+            "y": 5080000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "6",
+            "width": 127000,
+            "x": 18084800,
+            "y": 5715000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 20624800,
+              "y": -5080000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 15544800,
+              "y": -5080000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "C",
+            "width": 127000,
+            "x": 21640800,
+            "y": -5080000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "5",
+            "width": 127000,
+            "x": 18084800,
+            "y": -4445000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 20624800,
+              "y": -4445000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 21259800,
+              "y": -5080000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 20624800,
+              "y": -5715000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 35864800,
+              "y": 5080000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 40944800,
+              "y": 5080000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "Q",
+            "width": 127000,
+            "x": 34848800,
+            "y": 5080000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "3",
+            "width": 127000,
+            "x": 38404800,
+            "y": 4445000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": true,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 43789600,
+              "y": -7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 53949600,
+              "y": -7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 53949600,
+              "y": 7620000
+            },
+            {
+              "node": 0,
+              "style": 0,
+              "x": 43789600,
+              "y": 7620000
+            }
+          ],
+          "description": null,
+          "hatch": 0,
+          "layer": 6,
+          "merge": -1,
+          "pin": null,
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 48869600,
+              "y": 7620000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 48869600,
+              "y": 12700000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "VCC",
+            "width": 127000,
+            "x": 48869600,
+            "y": 6604000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "8",
+            "width": 127000,
+            "x": 49504600,
+            "y": 10160000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        },
+        {
+          "closed": false,
+          "corners": [
+            {
+              "node": 0,
+              "style": 0,
+              "x": 48869600,
+              "y": -7620000
+            },
+            {
+              "node": 1,
+              "style": 0,
+              "x": 48869600,
+              "y": -12700000
+            }
+          ],
+          "description": {
+            "angle": 0,
+            "font": 2,
+            "layer": 14,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "GND",
+            "width": 127000,
+            "x": 48869600,
+            "y": -6604000
+          },
+          "hatch": 0,
+          "layer": 8,
+          "merge": -1,
+          "pin": {
+            "angle": 0,
+            "font": 2,
+            "layer": 9,
+            "merge": -1,
+            "options": 1,
+            "size": 1270000,
+            "submerge": -1,
+            "value": "4",
+            "width": 127000,
+            "x": 48234600,
+            "y": -10160000
+          },
+          "source": -1,
+          "source_invert": 0,
+          "submerge": -1,
+          "width": 254000
+        }
+      ],
+      "reference": {
+        "angle": 0,
+        "font": 2,
+        "layer": 7,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "U3",
+        "width": 127000,
+        "x": 5080000,
+        "y": 10160000
+      },
+      "value": {
+        "angle": 0,
+        "font": 2,
+        "layer": 13,
+        "merge": -1,
+        "options": 1,
+        "size": 1270000,
+        "submerge": -1,
+        "value": "74LVC2G79",
+        "width": 127000,
+        "x": 7620000,
+        "y": -10160000
+      }
+    },
+    "target_import_verified": false,
+    "target_output_generated": true,
+    "target_records_validated": true,
+    "unit_layout": {
+      "bounds_scope": "geometry, source body-text anchors and stroke margin; glyph bounds unverified",
+      "common_pin_policy": "reject",
+      "independent_unit_placement_transferred": false,
+      "native_components": 1,
+      "native_hierarchical_merge_generated": false,
+      "source_units": 3,
+      "unit_order": "ascending source unit; X layout from validated geometry/anchor bounds",
+      "units": [
+        {
+          "common_graphics_copied": [],
+          "pins": [
+            {
+              "electrical_type": "input",
+              "name": "D",
+              "number": "2",
+              "source_connection_mm": [
+                -12.7,
+                5.08
+              ],
+              "target_body_nm": [
+                -7620000,
+                5080000
+              ],
+              "target_connection_nm": [
+                -12700000,
+                5080000
+              ],
+              "target_polyline_index": 1
+            },
+            {
+              "electrical_type": "input",
+              "name": "C",
+              "number": "1",
+              "source_connection_mm": [
+                -12.7,
+                -5.08
+              ],
+              "target_body_nm": [
+                -7620000,
+                -5080000
+              ],
+              "target_connection_nm": [
+                -12700000,
+                -5080000
+              ],
+              "target_polyline_index": 2
+            },
+            {
+              "electrical_type": "output",
+              "name": "Q",
+              "number": "7",
+              "source_connection_mm": [
+                12.7,
+                5.08
+              ],
+              "target_body_nm": [
+                7620000,
+                5080000
+              ],
+              "target_connection_nm": [
+                12700000,
+                5080000
+              ],
+              "target_polyline_index": 4
+            }
+          ],
+          "source_unit": 1,
+          "source_view_bounds_nm": [
+            -12852400,
+            -7772400,
+            12852400,
+            7772400
+          ],
+          "target_bounds_nm": [
+            -12852400,
+            -7772400,
+            12852400,
+            7772400
+          ],
+          "target_polyline_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "translation_nm": [
+            0,
+            0
+          ]
+        },
+        {
+          "common_graphics_copied": [],
+          "pins": [
+            {
+              "electrical_type": "input",
+              "name": "D",
+              "number": "6",
+              "source_connection_mm": [
+                -12.7,
+                5.08
+              ],
+              "target_body_nm": [
+                20624800,
+                5080000
+              ],
+              "target_connection_nm": [
+                15544800,
+                5080000
+              ],
+              "target_polyline_index": 6
+            },
+            {
+              "electrical_type": "input",
+              "name": "C",
+              "number": "5",
+              "source_connection_mm": [
+                -12.7,
+                -5.08
+              ],
+              "target_body_nm": [
+                20624800,
+                -5080000
+              ],
+              "target_connection_nm": [
+                15544800,
+                -5080000
+              ],
+              "target_polyline_index": 7
+            },
+            {
+              "electrical_type": "output",
+              "name": "Q",
+              "number": "3",
+              "source_connection_mm": [
+                12.7,
+                5.08
+              ],
+              "target_body_nm": [
+                35864800,
+                5080000
+              ],
+              "target_connection_nm": [
+                40944800,
+                5080000
+              ],
+              "target_polyline_index": 9
+            }
+          ],
+          "source_unit": 2,
+          "source_view_bounds_nm": [
+            -12852400,
+            -7772400,
+            12852400,
+            7772400
+          ],
+          "target_bounds_nm": [
+            15392400,
+            -7772400,
+            41097200,
+            7772400
+          ],
+          "target_polyline_indices": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "translation_nm": [
+            28244800,
+            0
+          ]
+        },
+        {
+          "common_graphics_copied": [],
+          "pins": [
+            {
+              "electrical_type": "power_in",
+              "name": "VCC",
+              "number": "8",
+              "source_connection_mm": [
+                0.0,
+                12.7
+              ],
+              "target_body_nm": [
+                48869600,
+                7620000
+              ],
+              "target_connection_nm": [
+                48869600,
+                12700000
+              ],
+              "target_polyline_index": 11
+            },
+            {
+              "electrical_type": "power_in",
+              "name": "GND",
+              "number": "4",
+              "source_connection_mm": [
+                0.0,
+                -12.7
+              ],
+              "target_body_nm": [
+                48869600,
+                -7620000
+              ],
+              "target_connection_nm": [
+                48869600,
+                -12700000
+              ],
+              "target_polyline_index": 12
+            }
+          ],
+          "source_unit": 3,
+          "source_view_bounds_nm": [
+            -5232400,
+            -12852400,
+            5232400,
+            12852400
+          ],
+          "target_bounds_nm": [
+            43637200,
+            -12852400,
+            54102000,
+            12852400
+          ],
+          "target_polyline_indices": [
+            10,
+            11,
+            12
+          ],
+          "translation_nm": [
+            48869600,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "target_footprint": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090"
+}

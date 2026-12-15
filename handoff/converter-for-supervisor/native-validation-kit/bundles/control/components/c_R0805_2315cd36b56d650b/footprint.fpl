@@ -1,0 +1,40 @@
+name: "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa"
+author: "KiCad to FreePCB converter"
+package: "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa"
+  units: NM
+description: "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)"
+  sel_rect: -1475000 -795000 1475000 795000
+  ref_text: 1000000 0 1650000 0 150000
+  value_text: 1000000 0 -1650000 0 150000
+  outline_polyline: 120000 -227060 735000 1 0 4
+    next_corner: 227060 735000 0
+  outline_polyline: 120000 -227060 -735000 1 0 4
+    next_corner: 227060 -735000 0
+  outline_polyline: 100000 -1000000 625000 1 0 7
+    next_corner: 1000000 625000 0
+    next_corner: 1000000 -625000 0
+    next_corner: -1000000 -625000 0
+    close_polyline: 0
+  n_pins: 2
+    pin: "1" 0 -912500 0 0 ""
+      top_pad: 4 1400000 512500 512500 250000
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 1500000 562500 562500 300000
+      top_paste: 4 1400000 512500 512500 250000
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "2" 0 912500 0 0 ""
+      top_pad: 4 1400000 512500 512500 250000
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 1500000 562500 562500 300000
+      top_paste: 4 1400000 512500 512500 250000
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+  openscad_code: "translate([0,0,0]) // (automatic adjustment when moving the footprint origin)"
+  openscad_code: "scale([1,1,1]) // (automatic adjustment when changing the project units)"
+  openscad_code: "{"
+  openscad_code: "  translate([0,0,0])"
+  openscad_code: "  rotate([0,0,0])"
+  openscad_code: "  scale([1,1,1])"
+  openscad_code: "  import(`mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl`);"
+  openscad_code: "}"

@@ -1,0 +1,73 @@
+{
+  "checks": [
+    {
+      "evidence": [],
+      "id": "FPL_ROUNDTRIP",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "FPL_LAYERS_TEXT",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "APERTURES_NPTH",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "TECH_CARRIER_CONTACT",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "GERBER_DRILL",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "CDS_ROUNDTRIP",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "PIN_MAPPING_NETLIST",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "UNIT_PIN_POLICIES",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "OPENSCAD_BOARD_FRAME",
+      "notes": "",
+      "status": "not_run"
+    },
+    {
+      "evidence": [],
+      "id": "RELOCATE_NATIVE",
+      "notes": "",
+      "status": "not_run"
+    }
+  ],
+  "kind": "native_validation_results",
+  "kit_manifest_sha256": null,
+  "operator": null,
+  "schema_version": 1,
+  "versions": {
+    "freepcb": null,
+    "openscad": null,
+    "schemator": null
+  }
+}

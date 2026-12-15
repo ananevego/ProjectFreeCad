@@ -1,0 +1,8781 @@
+{
+  "entries": [
+    {
+      "cds": "bundles/control/components/c_C0805_492de31517d31f79/symbol.cds",
+      "fpl": "bundles/control/components/c_C0805_492de31517d31f79/footprint.fpl",
+      "id": "control.C0805",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1550000,
+              550000,
+              550000,
+              300000
+            ],
+            "top_pad": [
+              4,
+              1450000,
+              500000,
+              500000,
+              250000
+            ],
+            "top_paste": [
+              4,
+              1450000,
+              500000,
+              500000,
+              250000
+            ]
+          },
+          "x": -950000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1550000,
+              550000,
+              550000,
+              300000
+            ],
+            "top_pad": [
+              4,
+              1450000,
+              500000,
+              500000,
+              250000
+            ],
+            "top_paste": [
+              4,
+              1450000,
+              500000,
+              500000,
+              250000
+            ]
+          },
+          "x": 950000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2"
+      ],
+      "target_name": "fp_Capacitor_SMD_C_0805_2012Metric_9a78116e32b1fd6a"
+    },
+    {
+      "cds": "bundles/control/components/c_Header6_edd519247221ce9a/symbol.cds",
+      "fpl": "bundles/control/components/c_Header6_edd519247221ce9a/footprint.fpl",
+      "id": "control.Header6",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1800000,
+              900000,
+              900000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1800000,
+              900000,
+              900000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -10160000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "6",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -12700000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "P1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "P2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "P3",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "P4",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "P5",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "P6",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "target_name": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e"
+    },
+    {
+      "cds": "bundles/control/components/c_R0805_2315cd36b56d650b/symbol.cds",
+      "fpl": "bundles/control/components/c_R0805_2315cd36b56d650b/footprint.fpl",
+      "id": "control.R0805",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1500000,
+              562500,
+              562500,
+              300000
+            ],
+            "top_pad": [
+              4,
+              1400000,
+              512500,
+              512500,
+              250000
+            ],
+            "top_paste": [
+              4,
+              1400000,
+              512500,
+              512500,
+              250000
+            ]
+          },
+          "x": -912500,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1500000,
+              562500,
+              562500,
+              300000
+            ],
+            "top_pad": [
+              4,
+              1400000,
+              512500,
+              512500,
+              250000
+            ],
+            "top_paste": [
+              4,
+              1400000,
+              512500,
+              512500,
+              250000
+            ]
+          },
+          "x": 912500,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2"
+      ],
+      "target_name": "fp_Resistor_SMD_R_0805_2012Metric_a4ccfd9b79f160fa"
+    },
+    {
+      "cds": "bundles/curves/components/c_LegacyL_99b8e2ff640b600b/symbol.cds",
+      "fpl": "bundles/curves/components/c_LegacyL_99b8e2ff640b600b/footprint.fpl",
+      "id": "curves.LegacyL",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1300000,
+              487500,
+              487500,
+              268750
+            ],
+            "top_pad": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ],
+            "top_paste": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ]
+          },
+          "x": -1062500,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1300000,
+              487500,
+              487500,
+              268750
+            ],
+            "top_pad": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ],
+            "top_paste": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ]
+          },
+          "x": 1062500,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2"
+      ],
+      "target_name": "fp_Inductor_SMD_L_0805_2012Metric_c7dd2a4c4e09a3aa"
+    },
+    {
+      "cds": "bundles/curves/components/c_ModernL_9f217d6457c05cc0/symbol.cds",
+      "fpl": "bundles/curves/components/c_ModernL_9f217d6457c05cc0/footprint.fpl",
+      "id": "curves.ModernL",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1300000,
+              487500,
+              487500,
+              268750
+            ],
+            "top_pad": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ],
+            "top_paste": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ]
+          },
+          "x": -1062500,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1300000,
+              487500,
+              487500,
+              268750
+            ],
+            "top_pad": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ],
+            "top_paste": [
+              4,
+              1200000,
+              437500,
+              437500,
+              218750
+            ]
+          },
+          "x": 1062500,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2"
+      ],
+      "target_name": "fp_Inductor_SMD_L_0805_2012Metric_c7dd2a4c4e09a3aa"
+    },
+    {
+      "cds": "bundles/curves/components/c_TestPoint_e362e54e3d1fb065/symbol.cds",
+      "fpl": "bundles/curves/components/c_TestPoint_e362e54e3d1fb065/footprint.fpl",
+      "id": "curves.TestPoint",
+      "kind": "component",
+      "model_chain_available": false,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1100000,
+              550000,
+              550000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1000000,
+              500000,
+              500000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1"
+      ],
+      "target_name": "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603"
+    },
+    {
+      "cds": "bundles/electrical/components/c_SCR_AGK_aea457d3cec5fc68/symbol.cds",
+      "fpl": "bundles/electrical/components/c_SCR_AGK_aea457d3cec5fc68/footprint.fpl",
+      "id": "electrical.SCR_AGK",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              787500,
+              787500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ]
+          },
+          "x": -937500,
+          "y": 950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              787500,
+              787500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ]
+          },
+          "x": -937500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              787500,
+              787500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ]
+          },
+          "x": 937500,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "A",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "G",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "K",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "target_name": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5"
+    },
+    {
+      "cds": "bundles/electrical/components/c_Speaker_a9e0c70585121f5f/symbol.cds",
+      "fpl": "bundles/electrical/components/c_Speaker_a9e0c70585121f5f/footprint.fpl",
+      "id": "electrical.Speaker",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 180,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              2100000,
+              800000,
+              800000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              2000000,
+              750000,
+              750000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": -5400000,
+          "y": -2300000
+        },
+        {
+          "angle": 180,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              2100000,
+              800000,
+              800000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              2000000,
+              750000,
+              750000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 5400000,
+          "y": -2300000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2"
+      ],
+      "target_name": "fp_Buzzer_Beeper_Speaker_CUI_CMR-1206S-67_2f7dd506407e1e19"
+    },
+    {
+      "cds": "bundles/body/components/c_FilledDiode_734fee43cd3e1af8/symbol.cds",
+      "fpl": "bundles/body/components/c_FilledDiode_734fee43cd3e1af8/footprint.fpl",
+      "id": "body.FilledDiode",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1300000,
+              500000,
+              500000,
+              275000
+            ],
+            "top_pad": [
+              4,
+              1200000,
+              450000,
+              450000,
+              225000
+            ],
+            "top_paste": [
+              4,
+              1200000,
+              450000,
+              450000,
+              225000
+            ]
+          },
+          "x": -1650000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1300000,
+              500000,
+              500000,
+              275000
+            ],
+            "top_pad": [
+              4,
+              1200000,
+              450000,
+              450000,
+              225000
+            ],
+            "top_paste": [
+              4,
+              1200000,
+              450000,
+              450000,
+              225000
+            ]
+          },
+          "x": 1650000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "K",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "A",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2"
+      ],
+      "target_name": "fp_Diode_SMD_D_SOD-123_5cf3c48f62b532fb"
+    },
+    {
+      "cds": "bundles/body/components/c_MeterText_ac5edd0f7d9662ab/symbol.cds",
+      "fpl": "bundles/body/components/c_MeterText_ac5edd0f7d9662ab/footprint.fpl",
+      "id": "body.MeterText",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1800000,
+              900000,
+              900000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1800000,
+              900000,
+              900000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -2540000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "-",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2"
+      ],
+      "target_name": "fp_Connector_PinHeader_2.54mm_PinHeader_1x02_P2.54mm_Vertical_4e7324257e832076"
+    },
+    {
+      "cds": "bundles/units/components/c_Array2_920a8d53d0bee6a2/symbol.cds",
+      "fpl": "bundles/units/components/c_Array2_920a8d53d0bee6a2/footprint.fpl",
+      "id": "units.Array2",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": -850000,
+          "y": 400000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": -850000,
+          "y": -400000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": 850000,
+          "y": -400000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": 850000,
+          "y": 400000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1.1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.1",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "target_name": "fp_Resistor_SMD_R_Array_Concave_2x0603_7f662ff52822a036"
+    },
+    {
+      "cds": "bundles/units/components/c_Array4_e9c4f9a4e5b43d55/symbol.cds",
+      "fpl": "bundles/units/components/c_Array4_e9c4f9a4e5b43d55/footprint.fpl",
+      "id": "units.Array4",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": -850000,
+          "y": 1200000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": -850000,
+          "y": 400000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": -850000,
+          "y": -400000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": -850000,
+          "y": -1200000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": 850000,
+          "y": -1200000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "6",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": 850000,
+          "y": -400000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "7",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": 850000,
+          "y": 400000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "8",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              500000,
+              500000,
+              500000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ],
+            "top_paste": [
+              3,
+              400000,
+              450000,
+              450000,
+              0
+            ]
+          },
+          "x": 850000,
+          "y": 1200000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1.1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.1",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R3.1",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R4.1",
+                "style": 1,
+                "unit": 4
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R4.2",
+                "style": 1,
+                "unit": 4
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R3.2",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "7",
+            "pin": "7"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "8",
+            "pin": "8"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "target_name": "fp_Resistor_SMD_R_Array_Concave_4x0603_e417d5948ae7fceb"
+    },
+    {
+      "cds": "bundles/units/components/c_SIP4_3ac72b3c8ddc76e8/symbol.cds",
+      "fpl": "bundles/units/components/c_SIP4_3ac72b3c8ddc76e8/footprint.fpl",
+      "id": "units.SIP4",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 2540000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 5080000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1.1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.1",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "target_name": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+    },
+    {
+      "cds": "bundles/power/components/c_Amplifier8NC_2dc6b19609a29037/symbol.cds",
+      "fpl": "bundles/power/components/c_Amplifier8NC_2dc6b19609a29037/footprint.fpl",
+      "id": "power.Amplifier8NC",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              300000
+            ],
+            "bottom_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000,
+              0
+            ],
+            "top_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              300000
+            ],
+            "top_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "6",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "7",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "8",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "NC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VIN-",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VIN+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VSS",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "NC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VOUT",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VDD",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "7",
+            "pin": "7"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "NC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "8",
+            "pin": "8"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "target_name": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090"
+    },
+    {
+      "cds": "bundles/power/components/c_Comparator8_0defca3ed6443277/symbol.cds",
+      "fpl": "bundles/power/components/c_Comparator8_0defca3ed6443277/footprint.fpl",
+      "id": "power.Comparator8",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              300000
+            ],
+            "bottom_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000,
+              0
+            ],
+            "top_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              300000
+            ],
+            "top_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "6",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "7",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "8",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "-",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "V-",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "+",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "-",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "7",
+            "pin": "7"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "V+",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "8",
+            "pin": "8"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "target_name": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090"
+    },
+    {
+      "cds": "bundles/power/components/c_Regulator3_a7e9f5c3e787657e/symbol.cds",
+      "fpl": "bundles/power/components/c_Regulator3_a7e9f5c3e787657e/footprint.fpl",
+      "id": "power.Regulator3",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              787500,
+              787500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ]
+          },
+          "x": -937500,
+          "y": 950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              787500,
+              787500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ]
+          },
+          "x": -937500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              787500,
+              787500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              737500,
+              737500,
+              150000
+            ]
+          },
+          "x": 937500,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "Vin",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "Vout",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "target_name": "fp_Package_TO_SOT_SMD_SOT-23_0f307e32ba1090a5"
+    },
+    {
+      "cds": "bundles/pins/components/c_Clock5_5b3e2fd2a363e205/symbol.cds",
+      "fpl": "bundles/pins/components/c_Clock5_5b3e2fd2a363e205/footprint.fpl",
+      "id": "pins.Clock5",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": 950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": 1137500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": 1137500,
+          "y": 950000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "D",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "C",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "Q",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "target_name": "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+    },
+    {
+      "cds": "bundles/pins/components/c_DualClock8_53ac1c9b9c1c7450/symbol.cds",
+      "fpl": "bundles/pins/components/c_DualClock8_53ac1c9b9c1c7450/footprint.fpl",
+      "id": "pins.DualClock8",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              300000
+            ],
+            "bottom_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000,
+              0
+            ],
+            "top_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              300000
+            ],
+            "top_pad": [
+              4,
+              1600000,
+              800000,
+              800000,
+              250000
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "6",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "7",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "8",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "C",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "D",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "Q",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "C",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "D",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "Q",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "7",
+            "pin": "7"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "8",
+            "pin": "8"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "target_name": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090"
+    },
+    {
+      "cds": "bundles/pins/components/c_Hidden5_26b4cc09f9280c8a/symbol.cds",
+      "fpl": "bundles/pins/components/c_Hidden5_26b4cc09f9280c8a/footprint.fpl",
+      "id": "pins.Hidden5",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": 950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": 1137500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": 1137500,
+          "y": 950000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "NIC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "V+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "target_name": "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+    },
+    {
+      "cds": "bundles/pins/components/c_Hidden6_a2290aba12d2b621/symbol.cds",
+      "fpl": "bundles/pins/components/c_Hidden6_a2290aba12d2b621/footprint.fpl",
+      "id": "pins.Hidden6",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1800000,
+              900000,
+              900000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1800000,
+              900000,
+              900000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -2540000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -5080000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -7620000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -10160000
+        },
+        {
+          "angle": 0,
+          "hole": 1000000,
+          "name": "6",
+          "records": {
+            "bottom_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1800000,
+              900000,
+              900000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": -12700000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "DATA",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "NC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "NC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "CLOCK",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "target_name": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e"
+    },
+    {
+      "cds": "bundles/pins/components/c_Inverted5_23d3a089b4c41b8c/symbol.cds",
+      "fpl": "bundles/pins/components/c_Inverted5_23d3a089b4c41b8c/footprint.fpl",
+      "id": "pins.Inverted5",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": 950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": -1137500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": 1137500,
+          "y": -950000
+        },
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              700000,
+              712500,
+              712500,
+              200000
+            ],
+            "top_pad": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ],
+            "top_paste": [
+              4,
+              600000,
+              662500,
+              662500,
+              150000
+            ]
+          },
+          "x": 1137500,
+          "y": 950000
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "target_name": "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+    },
+    {
+      "cds": "bundles/common/components/c_Network3_2aa3e3f68736f14a/symbol.cds",
+      "fpl": "bundles/common/components/c_Network3_2aa3e3f68736f14a/footprint.fpl",
+      "id": "common.Network3",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 2540000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 5080000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 1
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 2
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R3.2",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "target_name": "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+    },
+    {
+      "cds": "bundles/common/components/c_Network4_277300ce697891eb/symbol.cds",
+      "fpl": "bundles/common/components/c_Network4_277300ce697891eb/footprint.fpl",
+      "id": "common.Network4",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 2540000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 5080000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 10160000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 1
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 2
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 3
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 4
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R3.2",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R4.2",
+                "style": 1,
+                "unit": 4
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "target_name": "fp_Resistor_THT_R_Array_SIP5_c7c5d4e54d617665"
+    },
+    {
+      "cds": "bundles/common/components/c_Network7_037ef47c425c2bed/symbol.cds",
+      "fpl": "bundles/common/components/c_Network7_037ef47c425c2bed/footprint.fpl",
+      "id": "common.Network7",
+      "kind": "component",
+      "model_chain_available": true,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1700000,
+              850000,
+              850000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 2540000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 5080000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "4",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 7620000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "5",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 10160000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "6",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 12700000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "7",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 15240000,
+          "y": 0
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "8",
+          "records": {
+            "bottom_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1700000,
+              850000,
+              850000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1600000,
+              800000,
+              800000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 17780000,
+          "y": 0
+        }
+      ],
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 1
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 2
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 3
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 4
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 5
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 6
+              },
+              {
+                "name": "R1",
+                "style": 1,
+                "unit": 7
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R1.2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R2.2",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R3.2",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R4.2",
+                "style": 1,
+                "unit": 4
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R5.2",
+                "style": 1,
+                "unit": 5
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R6.2",
+                "style": 1,
+                "unit": 6
+              }
+            ],
+            "pad": "7",
+            "pin": "7"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "R7.2",
+                "style": 1,
+                "unit": 7
+              }
+            ],
+            "pad": "8",
+            "pin": "8"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "source_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "target_name": "fp_Resistor_THT_R_Array_SIP8_d820f3320ff1654b"
+    },
+    {
+      "diagnostics": [
+        {
+          "code": "CURVE_APPROXIMATED",
+          "message": "fp_circle on Cmts.User, chord error <= 0.01 mm",
+          "severity": "approximation"
+        },
+        {
+          "code": "USER_LAYER_APPROXIMATED",
+          "message": "Cmts.User exported to FreePCB top notes; source layer distinction lost",
+          "severity": "loss"
+        },
+        {
+          "code": "GRAPHIC_LAYER_SKIPPED",
+          "message": "fp_circle on F.CrtYd",
+          "severity": "loss"
+        },
+        {
+          "code": "NPTH_LIMIT",
+          "message": "hole with no copper; .fpl has no explicit plating flag",
+          "severity": "assumption"
+        },
+        {
+          "code": "TEXT_UPRIGHT_UNVERIFIED",
+          "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+          "severity": "assumption"
+        },
+        {
+          "code": "TEXT_DYNAMIC",
+          "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_FIELD_LAYER",
+          "message": "value uses native dynamic field; source F.Fab/mirror cannot be stored",
+          "severity": "loss"
+        },
+        {
+          "code": "TEXT_DYNAMIC",
+          "message": "value content 'MountingHole_3.2mm_M3' belongs to the placed component, not .fpl",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_ANCHOR",
+          "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+          "severity": "assumption"
+        },
+        {
+          "code": "MODEL_MISSING",
+          "message": "no KiCad model reference; no basename guessing",
+          "severity": "loss"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '' mask, size 3.3 x 3.3 mm",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_VARIABLE_UNRESOLVED",
+          "message": "skipped '${REFERENCE}'; explicit binding required",
+          "severity": "loss"
+        },
+        {
+          "code": "NPTH_NAME",
+          "message": "unnamed hole assigned __NPTH_1",
+          "severity": "info"
+        }
+      ],
+      "fpl": "footprints/npth/footprint.fpl",
+      "id": "npth",
+      "kind": "standalone_2d",
+      "model_chain_available": false,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 3200000,
+          "name": "__NPTH_1",
+          "records": {
+            "bottom_mask": [
+              1,
+              3300000,
+              1650000,
+              1650000,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              3300000,
+              1650000,
+              1650000,
+              0
+            ],
+            "top_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "target_name": "MountingHole_3.2mm_M3"
+    },
+    {
+      "diagnostics": [
+        {
+          "code": "TEXT_UPRIGHT_UNVERIFIED",
+          "message": "KiCad keep-upright behavior on placed component rotation is not validated in FreePCB2",
+          "severity": "assumption"
+        },
+        {
+          "code": "TEXT_DYNAMIC",
+          "message": "reference content 'REF**' belongs to the placed component, not .fpl",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_DYNAMIC",
+          "message": "value content 'FilledCircle_Control' belongs to the placed component, not .fpl",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_ANCHOR",
+          "message": "source text positions retained; target font/baseline differs from KiCad centre anchoring",
+          "severity": "assumption"
+        },
+        {
+          "code": "CURVE_APPROXIMATED",
+          "message": "filled fp_circle on F.SilkS, chord error <= 0.00499 mm; nominal disk covered by boundary strokes",
+          "severity": "approximation"
+        },
+        {
+          "code": "FILL_APPROXIMATED",
+          "message": "circle 1 on F.SilkS; boundary + 60 overlapping strokes, encoded expansion <= 0.01 mm",
+          "severity": "approximation"
+        },
+        {
+          "code": "CURVE_APPROXIMATED",
+          "message": "filled fp_circle on B.SilkS, chord error <= 0.01 mm; nominal disk covered by boundary strokes",
+          "severity": "approximation"
+        },
+        {
+          "code": "FILL_APPROXIMATED",
+          "message": "circle 2 on B.SilkS; boundary + 30 overlapping strokes, encoded expansion <= 0.01 mm",
+          "severity": "approximation"
+        },
+        {
+          "code": "FILL_STROKE_MODEL",
+          "message": "fill bound assumes ideal round-ended target strokes; GUI rasterization not validated",
+          "severity": "assumption"
+        },
+        {
+          "code": "FILL_EXPORT_UNVERIFIED",
+          "message": "FreePCB Gerber minimum stroke settings can widen lines or suppress very thin lines; manufacturing validation pending",
+          "severity": "assumption"
+        },
+        {
+          "code": "MODEL_MISSING",
+          "message": "no KiCad model reference; no basename guessing",
+          "severity": "loss"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '1' mask, size 1.125 x 1.5 mm",
+          "severity": "info"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '1' paste, size 1.025 x 1.4 mm",
+          "severity": "info"
+        }
+      ],
+      "fpl": "footprints/fills/footprint.fpl",
+      "id": "fills",
+      "kind": "standalone_2d",
+      "model_chain_available": false,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1500000,
+              562500,
+              562500,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1400000,
+              512500,
+              512500,
+              0
+            ],
+            "top_paste": [
+              3,
+              1400000,
+              512500,
+              512500,
+              0
+            ]
+          },
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "target_name": "FilledCircle_Control"
+    },
+    {
+      "diagnostics": [
+        {
+          "code": "GRAPHIC_STROKE_FLATTENED",
+          "message": "dash/dot style baked into straight records using kicad9-pcb-editor-default-strokes-v1; editable style and renderer/project settings lost; zero-length endpoint marks omitted; native caps/joins unvalidated",
+          "severity": "loss"
+        },
+        {
+          "code": "MODEL_MISSING",
+          "message": "no KiCad model reference; no basename guessing",
+          "severity": "loss"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '1' mask, size 1.1 x 1.1 mm",
+          "severity": "info"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '1' paste, size 1 x 1 mm",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_MISSING",
+          "message": "no reference; native field suppressed",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_MISSING",
+          "message": "no value; native field suppressed",
+          "severity": "info"
+        }
+      ],
+      "fpl": "footprints/strokes/footprint.fpl",
+      "id": "strokes",
+      "kind": "standalone_2d",
+      "model_chain_available": false,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1100000,
+              550000,
+              550000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1000000,
+              500000,
+              500000,
+              0
+            ],
+            "top_paste": [
+              3,
+              1000000,
+              500000,
+              500000,
+              0
+            ]
+          },
+          "x": -1000000,
+          "y": 1000000
+        }
+      ],
+      "target_name": "StrokePatterns_Control"
+    },
+    {
+      "diagnostics": [
+        {
+          "code": "CUSTOM_PAD_RECT_FLATTENED",
+          "message": "exact centred rectangular union uses one native padstack; custom primitive editing and zone/thermal settings are not transferred",
+          "severity": "loss"
+        },
+        {
+          "code": "DRILL_EQUIVALENT_NORMALIZED",
+          "message": "equal oval axes and/or explicit zero offset use the same circular native hole",
+          "severity": "info"
+        },
+        {
+          "code": "MODEL_MISSING",
+          "message": "no KiCad model reference; no basename guessing",
+          "severity": "loss"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '1' mask, size 2.1 x 1.1 mm",
+          "severity": "info"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '1' paste, size 2 x 1 mm",
+          "severity": "info"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '2' mask, size 1.5 x 1.5 mm",
+          "severity": "info"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '3' mask, size 1.9 x 1.3 mm",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_MISSING",
+          "message": "no reference; native field suppressed",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_MISSING",
+          "message": "no value; native field suppressed",
+          "severity": "info"
+        }
+      ],
+      "fpl": "footprints/pad-reductions/footprint.fpl",
+      "id": "pad-reductions",
+      "kind": "standalone_2d",
+      "model_chain_available": false,
+      "pads": [
+        {
+          "angle": 270,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1100000,
+              1050000,
+              1050000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1000000,
+              1000000,
+              1000000,
+              0
+            ],
+            "top_paste": [
+              3,
+              1000000,
+              1000000,
+              1000000,
+              0
+            ]
+          },
+          "x": 1000000,
+          "y": -2000000
+        },
+        {
+          "angle": 0,
+          "hole": 800000,
+          "name": "2",
+          "records": {
+            "bottom_mask": [
+              1,
+              1500000,
+              750000,
+              750000,
+              0
+            ],
+            "bottom_pad": [
+              1,
+              1400000,
+              700000,
+              700000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              1,
+              1400000,
+              700000,
+              700000,
+              0,
+              0
+            ],
+            "top_mask": [
+              1,
+              1500000,
+              750000,
+              750000,
+              0
+            ],
+            "top_pad": [
+              1,
+              1400000,
+              700000,
+              700000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 4000000,
+          "y": 0
+        },
+        {
+          "angle": 180,
+          "hole": 800000,
+          "name": "3",
+          "records": {
+            "bottom_mask": [
+              4,
+              1300000,
+              950000,
+              950000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1200000,
+              900000,
+              900000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "inner_pad": [
+              3,
+              1200000,
+              900000,
+              900000,
+              0,
+              0
+            ],
+            "top_mask": [
+              4,
+              1300000,
+              950000,
+              950000,
+              50000
+            ],
+            "top_pad": [
+              3,
+              1200000,
+              900000,
+              900000,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 6000000,
+          "y": 0
+        }
+      ],
+      "target_name": "PadGeometry_Control"
+    },
+    {
+      "diagnostics": [
+        {
+          "code": "TECHNICAL_PAD_CARRIER",
+          "message": "aperture-only source pad uses a native padstack with no copper/hole; native netlist and manufacturing behavior unverified",
+          "severity": "loss"
+        },
+        {
+          "code": "CONNECT_PAD_TYPE_FLATTENED",
+          "message": "contact pad geometry/layers preserved; KiCad connector attribute is not a native FPL field",
+          "severity": "loss"
+        },
+        {
+          "code": "MODEL_MISSING",
+          "message": "no KiCad model reference; no basename guessing",
+          "severity": "loss"
+        },
+        {
+          "code": "APERTURE_EXPLICIT",
+          "message": "pad '1' mask, size 2.1 x 1.1 mm",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_MISSING",
+          "message": "no reference; native field suppressed",
+          "severity": "info"
+        },
+        {
+          "code": "TEXT_MISSING",
+          "message": "no value; native field suppressed",
+          "severity": "info"
+        },
+        {
+          "code": "TECHNICAL_PAD_NAME",
+          "message": "unnamed aperture assigned non-electrical carrier __TECH_1",
+          "severity": "info"
+        }
+      ],
+      "fpl": "footprints/technical-contact/footprint.fpl",
+      "id": "technical-contact",
+      "kind": "standalone_2d",
+      "model_chain_available": false,
+      "pads": [
+        {
+          "angle": 0,
+          "hole": 0,
+          "name": "__TECH_1",
+          "records": {
+            "bottom_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_paste": [
+              3,
+              1000000,
+              500000,
+              500000,
+              0
+            ]
+          },
+          "x": -2000000,
+          "y": 0
+        },
+        {
+          "angle": 270,
+          "hole": 0,
+          "name": "1",
+          "records": {
+            "bottom_mask": [
+              4,
+              1100000,
+              1050000,
+              1050000,
+              50000
+            ],
+            "bottom_pad": [
+              3,
+              1000000,
+              1000000,
+              1000000,
+              0
+            ],
+            "bottom_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_mask": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_pad": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "top_paste": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "x": 2000000,
+          "y": 0
+        }
+      ],
+      "target_name": "TechnicalContact_Control"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Generated record oracle in NM; native loader/rendering and physical frame remain unverified"
+}

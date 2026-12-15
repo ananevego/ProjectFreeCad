@@ -1,0 +1,33 @@
+name: "TechnicalContact_Control"
+author: "KiCad to FreePCB converter"
+package: "TechnicalContact_Control"
+  units: NM
+description: "Synthetic native carrier/contact validation control; no 3D reference"
+  sel_rect: -3050000 -1550000 3050000 1550000
+  ref_text: 0 0 0 0 0
+  value_text: 0 0 0 0 0
+  outline_polyline: 100000 -3000000 1000000 1 0 4
+    next_corner: -1000000 1000000 0
+    next_corner: -1000000 -1000000 0
+    next_corner: -3000000 -1000000 0
+    close_polyline: 0
+  outline_polyline: 100000 1000000 1500000 1 0 5
+    next_corner: 3000000 1500000 0
+    next_corner: 3000000 -1500000 0
+    next_corner: 1000000 -1500000 0
+    close_polyline: 0
+  n_pins: 2
+    pin: "__TECH_1" 0 -2000000 0 0 ""
+      top_pad: 0 0 0 0 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 0 0 0 0 0
+      top_paste: 3 1000000 500000 500000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "1" 0 2000000 0 270 ""
+      top_pad: 0 0 0 0 0
+      bottom_pad: 3 1000000 1000000 1000000 0
+      top_mask: 0 0 0 0 0
+      top_paste: 0 0 0 0 0
+      bottom_mask: 4 1100000 1050000 1050000 50000
+      bottom_paste: 0 0 0 0 0

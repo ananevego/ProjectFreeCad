@@ -55,12 +55,46 @@ Power pins имеют `native_power_role_transferred=false`; NC —
 и native index. В multi-unit отчёте сохраняется `rendered_unit` и rebased index.
 
 Power-only sections допустимы при disjoint physical numbers и остальных
-условиях [unit profile](SYMBOL_UNITS.md). Global power symbols, virtual/
-BOM-excluded components и repeated/alternate pins отклоняются. Original
-common pins требуют [common-view policy](SYMBOL_COMMON.md), hidden pins —
+условиях [unit profile](SYMBOL_UNITS.md). Global Power symbols доступны только
+с явной CLI/API policy `visible-terminal-with-loss`; virtual/BOM-excluded
+components и repeated/alternate pins по-прежнему отклоняются. Original common
+pins требуют [common-view policy](SYMBOL_COMMON.md), hidden pins —
 [explicit reveal](SYMBOL_PINS.md). Styled markers добавлены в editor profile;
 styled NC и implicit global nets остаются отказом/потерей. Неподдержанный текст/graphic style не удаляется для
 обхода отказа. Source definitions/typed/raw records остаются неизменными.
+
+## Отдельные глобальные Power symbols и нулевая длина
+
+KiCad `power.kicad_sym` содержит отдельные значки `+5V`, `GND`, `VCC` и другие.
+В закреплённой библиотеке KiCad 9.0.0 все **101/101** имеют `(power)`, скрытые
+имя/номер pin и физическую точку подключения с `length=0`. Парсер это значение
+уже читает; обычный writer символов требует ненулевой сегмент.
+
+Явный режим `power_symbol_policy='visible-terminal-with-loss'` (CLI
+`--power-symbol-policy visible-terminal-with-loss`) разрешает только такие
+глобальные Power symbols. Для нулевого pin строится короткий native сегмент
+**0,254 мм** вдоль исходного направления. Внешний Node=1 остаётся точно на
+исходной точке подключения; короткий сегмент перекрывает часть исходного
+рисунка-стержня. Для всех 101 символов закреплённой Power-библиотеки найден
+стержень в этом же направлении. Нулевые pins у обычных компонентов этим
+режимом не разрешаются.
+
+Глобальное соединение KiCad по имени сети **не переносится**: `+5V` или `GND`
+остаётся видимым значением символа, но в Схематоре его вывод нужно подключать
+явно. KiCad reference `#PWR` заменяется валидным placeholder `PWR1`. В JSON
+отчёте есть `SYMBOL_GLOBAL_POWER_NET_NOT_TRANSFERRED`,
+`SYMBOL_ZERO_LENGTH_POWER_STUB` и `SYMBOL_POWER_REFERENCE_PLACEHOLDER`.
+Generated records ещё требуют проверки в установленном Схематора; это не
+подтверждает netlist-совместимость или автоматическое объединение одноимённых
+сетей. `--strict` отклоняет этот lossy режим.
+
+Пример одиночного `+5V`:
+
+```sh
+python3 -B -m src.symbol_converter.write \
+  output/corpus/kicad-symbols-900/power.kicad_sym output/symbols/Plus5V.cds \
+  --symbol +5V --power-symbol-policy visible-terminal-with-loss
+```
 
 `strict` отклоняет power/ERC и NC losses, не создаёт новые CDS/FPL и сохраняет
 предыдущий CDS; rejection report сохраняет policy, source/layout и proposed hash.

@@ -1,0 +1,57 @@
+name: "fp_Resistor_SMD_R_Array_Concave_2x0603_7f662ff52822a036"
+author: "KiCad to FreePCB converter"
+package: "fp_Resistor_SMD_R_Array_Concave_2x0603_7f662ff52822a036"
+  units: NM
+description: "Thick Film Chip Resistor Array, Wave soldering, Vishay CRA06P (see cra06p.pdf)"
+  sel_rect: -1350000 -980000 1350000 980000
+  ref_text: 1000000 0 1750000 0 150000
+  value_text: 1000000 0 -1850000 0 150000
+  outline_polyline: 120000 400000 920000 1 0 4
+    next_corner: -400000 920000 0
+  outline_polyline: 120000 400000 -920000 1 0 4
+    next_corner: -400000 -920000 0
+  outline_polyline: 100000 -800000 800000 1 0 7
+    next_corner: 800000 800000 0
+  outline_polyline: 100000 -800000 -800000 1 0 7
+    next_corner: -800000 800000 0
+  outline_polyline: 100000 800000 800000 1 0 7
+    next_corner: 800000 -800000 0
+  outline_polyline: 100000 800000 -800000 1 0 7
+    next_corner: -800000 -800000 0
+  n_pins: 4
+    pin: "1" 0 -850000 400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "2" 0 -850000 -400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "3" 0 850000 -400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+    pin: "4" 0 850000 400000 0 ""
+      top_pad: 3 400000 450000 450000 0
+      bottom_pad: 0 0 0 0 0
+      top_mask: 4 500000 500000 500000 50000
+      top_paste: 3 400000 450000 450000 0
+      bottom_mask: 0 0 0 0 0
+      bottom_paste: 0 0 0 0 0
+  openscad_code: "translate([0,0,0]) // (automatic adjustment when moving the footprint origin)"
+  openscad_code: "scale([1,1,1]) // (automatic adjustment when changing the project units)"
+  openscad_code: "{"
+  openscad_code: "  translate([0,0,0])"
+  openscad_code: "  rotate([0,0,0])"
+  openscad_code: "  scale([1,1,1])"
+  openscad_code: "  import(`mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl`);"
+  openscad_code: "}"

@@ -1,0 +1,425 @@
+{
+  "artifact_hashes_verified": true,
+  "components": [
+    {
+      "chain_complete": true,
+      "footprint": "components/c_LegacyL_99b8e2ff640b600b/footprint.fpl",
+      "gui_validated": false,
+      "id": "LegacyL",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 21384,
+          "canonical_path": "models/Inductor_SMD.3dshapes/L_0805_2012Metric.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+          "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Inductor_SMD.3dshapes/L_0805_2012Metric.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_LegacyL_99b8e2ff640b600b/report.json",
+      "source": {
+        "footprint_identifier": "Inductor_SMD:L_0805_2012Metric",
+        "footprint_sha256": "22f5100d304229ddc07ba8218e3b631d6db4f8fe0b5c310b078c7e41ad56517d",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "INDUCTOR",
+        "symbol_library": "../../../KiCad/Pickit-cache.lib",
+        "symbol_library_sha256": "2392caa9775ccf212837314970deee07105228d5070917c31d757d39af459b3d"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_LegacyL_99b8e2ff640b600b/symbol.cds",
+      "target_footprint": "fp_Inductor_SMD_L_0805_2012Metric_c7dd2a4c4e09a3aa"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_ModernL_9f217d6457c05cc0/footprint.fpl",
+      "gui_validated": false,
+      "id": "ModernL",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 21384,
+          "canonical_path": "models/Inductor_SMD.3dshapes/L_0805_2012Metric.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+          "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Inductor_SMD.3dshapes/L_0805_2012Metric.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "2",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_ModernL_9f217d6457c05cc0/report.json",
+      "source": {
+        "footprint_identifier": "Inductor_SMD:L_0805_2012Metric",
+        "footprint_sha256": "22f5100d304229ddc07ba8218e3b631d6db4f8fe0b5c310b078c7e41ad56517d",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "L",
+        "symbol_library": "../symbols/Device.kicad_sym",
+        "symbol_library_sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_ModernL_9f217d6457c05cc0/symbol.cds",
+      "target_footprint": "fp_Inductor_SMD_L_0805_2012Metric_c7dd2a4c4e09a3aa"
+    },
+    {
+      "chain_complete": false,
+      "footprint": "components/c_TestPoint_e362e54e3d1fb065/footprint.fpl",
+      "gui_validated": false,
+      "id": "TestPoint",
+      "model_resolution_diagnostics": [
+        "MODEL_MISSING: no visible source model reference"
+      ],
+      "models": [],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "1",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_TestPoint_e362e54e3d1fb065/report.json",
+      "source": {
+        "footprint_identifier": "TestPoint:TestPoint_Pad_D1.0mm",
+        "footprint_sha256": "6d602c576b4ab0de29fa4cc096f419a62e828ba45ceee30c1263d86b420b2b12",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "TestPoint",
+        "symbol_library": "../symbols/Connector.kicad_sym",
+        "symbol_library_sha256": "f3820e341582909b9489769c3b32dcf613e205057a8b2b66f889cdb0b1b0473a"
+      },
+      "source_model_references": [],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_TestPoint_e362e54e3d1fb065/symbol.cds",
+      "target_footprint": "fp_TestPoint_TestPoint_Pad_D1.0mm_963b6151be4c7603"
+    }
+  ],
+  "config_sha256": "c4e3194c0d2b0010d2854994dbdaf14867d2bbad0c0e692fded7a2ffbc5e72fd",
+  "files": [
+    {
+      "bytes": 768,
+      "path": "README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 1832,
+      "path": "components/c_LegacyL_99b8e2ff640b600b/footprint.fpl",
+      "sha256": "00820cdd757d89facc8ed8e074971dd4a7e33f2234f2b60d2d084f1d85814864"
+    },
+    {
+      "bytes": 53086,
+      "path": "components/c_LegacyL_99b8e2ff640b600b/report.json",
+      "sha256": "210427f58daa242b2720ee647c8b1ec9b3e844d72b6f2847380fae2420f001f6"
+    },
+    {
+      "bytes": 2832,
+      "path": "components/c_LegacyL_99b8e2ff640b600b/symbol.cds",
+      "sha256": "c8376ef7c7989d2068771eff9c9278a4eccee18c590a2a128b63ca705d2487af"
+    },
+    {
+      "bytes": 1832,
+      "path": "components/c_ModernL_9f217d6457c05cc0/footprint.fpl",
+      "sha256": "00820cdd757d89facc8ed8e074971dd4a7e33f2234f2b60d2d084f1d85814864"
+    },
+    {
+      "bytes": 52408,
+      "path": "components/c_ModernL_9f217d6457c05cc0/report.json",
+      "sha256": "8f9bc018e9f0b9fd7852aa87700f8f25e563f09572504c75043d5984c2754203"
+    },
+    {
+      "bytes": 2227,
+      "path": "components/c_ModernL_9f217d6457c05cc0/symbol.cds",
+      "sha256": "2216452d090bde858814db622c959e84cf45473613828b96173494d27f32066a"
+    },
+    {
+      "bytes": 1253,
+      "path": "components/c_TestPoint_e362e54e3d1fb065/footprint.fpl",
+      "sha256": "58119b119d52b7403ada91347dacfdccc1ad85b35b90e35ccf9f26374bb3c822"
+    },
+    {
+      "bytes": 30234,
+      "path": "components/c_TestPoint_e362e54e3d1fb065/report.json",
+      "sha256": "5e1063566f71dfdaa402873518810be4f3e3362a4433bd456826bfda49ba0142"
+    },
+    {
+      "bytes": 1380,
+      "path": "components/c_TestPoint_e362e54e3d1fb065/symbol.cds",
+      "sha256": "a4cbd47042ac78dfe9923d921290133e2284e59afc53e3b8ccd16b96be5d3ab5"
+    },
+    {
+      "bytes": 21384,
+      "path": "models/Inductor_SMD.3dshapes/L_0805_2012Metric.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    },
+    {
+      "bytes": 21384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    }
+  ],
+  "gui_validated": false,
+  "kind": "component_bundle",
+  "model_geometry_validated": false,
+  "models": [
+    {
+      "bytes": 21384,
+      "canonical_path": "models/Inductor_SMD.3dshapes/L_0805_2012Metric.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94",
+      "source_relative": "Inductor_SMD.3dshapes/L_0805_2012Metric.stl"
+    }
+  ],
+  "native_import_verified": false,
+  "native_setup": {
+    "3d_folder": "openscad_models/Bundle.3dshapes",
+    "freepcb_version": "2.428",
+    "project_units": "MM",
+    "schemator_version": "1.429"
+  },
+  "schema_version": 1,
+  "settings": {
+    "allow_missing_models": true,
+    "aperture_defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "strict": false,
+    "symbol_curve_tolerance_mm": 0.01
+  },
+  "summary": {
+    "complete_chains": 2,
+    "generated_components": 3,
+    "generated_with_loss": 3,
+    "models": 1,
+    "total": 3
+  }
+}

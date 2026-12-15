@@ -1,0 +1,63 @@
+name: "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+author: "KiCad to FreePCB converter"
+package: "fp_Resistor_THT_R_Array_SIP4_ae02942029e20835"
+  units: NM
+description: "4-pin Resistor SIP pack"
+  sel_rect: -1410000 -1370000 9030000 1370000
+  ref_text: 1000000 5080000 2310000 0 150000
+  value_text: 1000000 5080000 -2310000 0 150000
+  outline_polyline: 120000 1270000 1310000 1 0 4
+    next_corner: 1270000 -1310000 0
+  outline_polyline: 120000 -1350000 1310000 1 0 4
+    next_corner: 8970000 1310000 0
+    next_corner: 8970000 -1310000 0
+    next_corner: -1350000 -1310000 0
+    close_polyline: 0
+  outline_polyline: 100000 1270000 1250000 1 0 7
+    next_corner: 1270000 -1250000 0
+  outline_polyline: 100000 -1290000 1250000 1 0 7
+    next_corner: 8910000 1250000 0
+    next_corner: 8910000 -1250000 0
+    next_corner: -1290000 -1250000 0
+    close_polyline: 0
+  n_pins: 4
+    pin: "1" 800000 0 0 0 ""
+      top_pad: 3 1600000 800000 800000 0
+      bottom_pad: 3 1600000 800000 800000 0
+      inner_pad: 3 1600000 800000 800000 0 0
+      top_mask: 4 1700000 850000 850000 50000
+      top_paste: 0 0 0 0 0
+      bottom_mask: 4 1700000 850000 850000 50000
+      bottom_paste: 0 0 0 0 0
+    pin: "2" 800000 2540000 0 0 ""
+      top_pad: 1 1600000 800000 800000 0
+      bottom_pad: 1 1600000 800000 800000 0
+      inner_pad: 1 1600000 800000 800000 0 0
+      top_mask: 1 1700000 850000 850000 0
+      top_paste: 0 0 0 0 0
+      bottom_mask: 1 1700000 850000 850000 0
+      bottom_paste: 0 0 0 0 0
+    pin: "3" 800000 5080000 0 0 ""
+      top_pad: 1 1600000 800000 800000 0
+      bottom_pad: 1 1600000 800000 800000 0
+      inner_pad: 1 1600000 800000 800000 0 0
+      top_mask: 1 1700000 850000 850000 0
+      top_paste: 0 0 0 0 0
+      bottom_mask: 1 1700000 850000 850000 0
+      bottom_paste: 0 0 0 0 0
+    pin: "4" 800000 7620000 0 0 ""
+      top_pad: 1 1600000 800000 800000 0
+      bottom_pad: 1 1600000 800000 800000 0
+      inner_pad: 1 1600000 800000 800000 0 0
+      top_mask: 1 1700000 850000 850000 0
+      top_paste: 0 0 0 0 0
+      bottom_mask: 1 1700000 850000 850000 0
+      bottom_paste: 0 0 0 0 0
+  openscad_code: "translate([0,0,0]) // (automatic adjustment when moving the footprint origin)"
+  openscad_code: "scale([1,1,1]) // (automatic adjustment when changing the project units)"
+  openscad_code: "{"
+  openscad_code: "  translate([0,0,0])"
+  openscad_code: "  rotate([0,0,0])"
+  openscad_code: "  scale([1,1,1])"
+  openscad_code: "  import(`mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl`);"
+  openscad_code: "}"

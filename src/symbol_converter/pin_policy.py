@@ -4,11 +4,18 @@ from .model import SymbolParseError
 POWER_TYPES=frozenset({'power_in','power_out'})
 NO_CONNECT_POLICIES=('reject','connectable-with-loss')
 POWER_PROFILE='visible-line-power-v1'
+POWER_SYMBOL_POLICIES=('reject','visible-terminal-with-loss')
+POWER_SYMBOL_STUB_MM=.254
 
 
 def validate_no_connect_policy(value):
     if not isinstance(value,str) or value not in NO_CONNECT_POLICIES:
         raise SymbolParseError('No-connect policy must be reject or connectable-with-loss')
+
+
+def validate_power_symbol_policy(value):
+    if not isinstance(value,str) or value not in POWER_SYMBOL_POLICIES:
+        raise SymbolParseError('Power-symbol policy must be reject or visible-terminal-with-loss')
 
 
 def add_power_semantics(report, electrical_counts, policy):

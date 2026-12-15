@@ -1,0 +1,212 @@
+{
+  "diagnostics": [
+    {
+      "code": "CUSTOM_PAD_NONRECTANGULAR",
+      "message": "Pad 5: custom pad shape union is nonrectangular; bounding-box replacement refused",
+      "severity": "error"
+    }
+  ],
+  "pad_geometry": {
+    "manufacturing_validated": false,
+    "native_gui_validated": false,
+    "proof": {
+      "algorithm": "exact_rational_vertical_slabs",
+      "bounding_area_mm2": 5.8045,
+      "bounds_mm": [
+        -0.925,
+        -1.175,
+        1.545,
+        1.175
+      ],
+      "rectangles": 5,
+      "uncovered_area_mm2": 0.65,
+      "union_area_mm2": 5.1545,
+      "vertical_slabs": 2
+    },
+    "source_pad": [
+      "pad",
+      "5",
+      "smd",
+      "custom",
+      [
+        "at",
+        "0.405",
+        "0"
+      ],
+      [
+        "size",
+        "1.85",
+        "2.25"
+      ],
+      [
+        "layers",
+        "F.Cu",
+        "F.Mask"
+      ],
+      [
+        "zone_connect",
+        "2"
+      ],
+      [
+        "thermal_bridge_angle",
+        "45"
+      ],
+      [
+        "options",
+        [
+          "clearance",
+          "outline"
+        ],
+        [
+          "anchor",
+          "rect"
+        ]
+      ],
+      [
+        "primitives",
+        [
+          "gr_poly",
+          [
+            "pts",
+            [
+              "xy",
+              "1.545",
+              "-0.775"
+            ],
+            [
+              "xy",
+              "0.925",
+              "-0.775"
+            ],
+            [
+              "xy",
+              "0.925",
+              "-1.175"
+            ],
+            [
+              "xy",
+              "1.545",
+              "-1.175"
+            ]
+          ],
+          [
+            "width",
+            "0"
+          ],
+          [
+            "fill",
+            "yes"
+          ]
+        ],
+        [
+          "gr_poly",
+          [
+            "pts",
+            [
+              "xy",
+              "1.545",
+              "-0.125"
+            ],
+            [
+              "xy",
+              "0.925",
+              "-0.125"
+            ],
+            [
+              "xy",
+              "0.925",
+              "-0.525"
+            ],
+            [
+              "xy",
+              "1.545",
+              "-0.525"
+            ]
+          ],
+          [
+            "width",
+            "0"
+          ],
+          [
+            "fill",
+            "yes"
+          ]
+        ],
+        [
+          "gr_poly",
+          [
+            "pts",
+            [
+              "xy",
+              "1.545",
+              "0.525"
+            ],
+            [
+              "xy",
+              "0.925",
+              "0.525"
+            ],
+            [
+              "xy",
+              "0.925",
+              "0.125"
+            ],
+            [
+              "xy",
+              "1.545",
+              "0.125"
+            ]
+          ],
+          [
+            "width",
+            "0"
+          ],
+          [
+            "fill",
+            "yes"
+          ]
+        ],
+        [
+          "gr_poly",
+          [
+            "pts",
+            [
+              "xy",
+              "1.545",
+              "1.175"
+            ],
+            [
+              "xy",
+              "0.925",
+              "1.175"
+            ],
+            [
+              "xy",
+              "0.925",
+              "0.775"
+            ],
+            [
+              "xy",
+              "1.545",
+              "0.775"
+            ]
+          ],
+          [
+            "width",
+            "0"
+          ],
+          [
+            "fill",
+            "yes"
+          ]
+        ]
+      ],
+      [
+        "uuid",
+        "94bd135a-54d9-458a-8866-b6514996e8c3"
+      ]
+    ]
+  },
+  "schema_version": 1,
+  "status": "failed"
+}

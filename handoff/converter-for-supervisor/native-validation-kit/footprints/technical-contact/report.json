@@ -1,0 +1,183 @@
+{
+  "apertures": {
+    "defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "footprint_settings": {
+      "mask_margin": null,
+      "paste_margin": null,
+      "paste_ratio": null
+    },
+    "pads": [
+      {
+        "name": "",
+        "resolved": {
+          "mask_margin": 0.05,
+          "paste_margin": 0,
+          "paste_ratio": 0
+        },
+        "source": {
+          "mask_margin": null,
+          "paste_margin": null,
+          "paste_ratio": null
+        }
+      },
+      {
+        "name": "1",
+        "resolved": {
+          "mask_margin": 0.05,
+          "paste_margin": 0,
+          "paste_ratio": 0
+        },
+        "source": {
+          "mask_margin": null,
+          "paste_margin": null,
+          "paste_ratio": null
+        }
+      }
+    ]
+  },
+  "coordinates": {
+    "centroid": "computed_by_target_reader",
+    "origin_translation_mm": [
+      0,
+      0
+    ],
+    "units": "NM",
+    "y_inverted": true
+  },
+  "counts": {
+    "contact_pads": 1,
+    "matched_models": 0,
+    "source_filled_polygons": 0,
+    "source_pads": 2,
+    "source_texts": 0,
+    "technical_carriers": 1,
+    "written_pins": 2,
+    "written_polylines": 2,
+    "written_user_texts": 0
+  },
+  "curve_tolerance_mm": 0.01,
+  "diagnostics": [
+    {
+      "code": "TECHNICAL_PAD_CARRIER",
+      "message": "aperture-only source pad uses a native padstack with no copper/hole; native netlist and manufacturing behavior unverified",
+      "severity": "loss"
+    },
+    {
+      "code": "CONNECT_PAD_TYPE_FLATTENED",
+      "message": "contact pad geometry/layers preserved; KiCad connector attribute is not a native FPL field",
+      "severity": "loss"
+    },
+    {
+      "code": "MODEL_MISSING",
+      "message": "no KiCad model reference; no basename guessing",
+      "severity": "loss"
+    },
+    {
+      "code": "APERTURE_EXPLICIT",
+      "message": "pad '1' mask, size 2.1 x 1.1 mm",
+      "severity": "info"
+    },
+    {
+      "code": "TEXT_MISSING",
+      "message": "no reference; native field suppressed",
+      "severity": "info"
+    },
+    {
+      "code": "TEXT_MISSING",
+      "message": "no value; native field suppressed",
+      "severity": "info"
+    },
+    {
+      "code": "TECHNICAL_PAD_NAME",
+      "message": "unnamed aperture assigned non-electrical carrier __TECH_1",
+      "severity": "info"
+    }
+  ],
+  "fills": {
+    "gui_validated": false,
+    "manufacturing_validated": false,
+    "policy": "overlapping_strokes",
+    "source_polygons": [],
+    "stroke_model": "ideal_round_ended",
+    "tolerance_mm": 0.01,
+    "written_boundary_polylines": 0,
+    "written_scanline_polylines": 0
+  },
+  "footprint": "TechnicalContact_Control",
+  "models": [],
+  "pad_roles": {
+    "contact_pads": [
+      {
+        "native_connector_attribute_transferred": false,
+        "source": {
+          "apertures": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          },
+          "drill": 0.0,
+          "height": 1.0,
+          "kind": "connect",
+          "layers": [
+            "B.Cu",
+            "B.Mask"
+          ],
+          "name": "1",
+          "radius": 0.0,
+          "rotation": 90.0,
+          "shape": "rect",
+          "width": 2.0,
+          "x": 2.0,
+          "y": 0.0
+        },
+        "source_pad_index": 1,
+        "target_name": "1"
+      }
+    ],
+    "manufacturing_validated": false,
+    "native_netlist_verified": false,
+    "technical_carriers": [
+      {
+        "source": {
+          "apertures": {
+            "mask_margin": null,
+            "paste_margin": null,
+            "paste_ratio": null
+          },
+          "drill": 0.0,
+          "height": 1.0,
+          "kind": "smd",
+          "layers": [
+            "F.Paste"
+          ],
+          "name": "",
+          "radius": 0.0,
+          "rotation": 0,
+          "shape": "rect",
+          "width": 1.0,
+          "x": -2.0,
+          "y": 0.0
+        },
+        "source_pad_index": 0,
+        "target_copper": false,
+        "target_hole_size_nm": 0,
+        "target_name": "__TECH_1"
+      }
+    ]
+  },
+  "schema_version": 1,
+  "source_texts": [],
+  "status": "generated_with_loss",
+  "target": {
+    "application": "FreePCB2",
+    "format": "fpl",
+    "gui_validated": false,
+    "source_revision": "3af0f9b9a234c97f2d21455c936abeb8439d2d45",
+    "version": "2.428"
+  },
+  "text_variable_bindings": {}
+}

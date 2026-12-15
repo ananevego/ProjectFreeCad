@@ -1,0 +1,1728 @@
+{
+  "bundles": [
+    {
+      "id": "control",
+      "path": "bundles/control",
+      "summary": {
+        "complete_chains": 3,
+        "generated_components": 3,
+        "generated_with_loss": 3,
+        "models": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "curves",
+      "path": "bundles/curves",
+      "summary": {
+        "complete_chains": 2,
+        "generated_components": 3,
+        "generated_with_loss": 3,
+        "models": 1,
+        "total": 3
+      }
+    },
+    {
+      "id": "electrical",
+      "path": "bundles/electrical",
+      "summary": {
+        "complete_chains": 2,
+        "generated_components": 2,
+        "generated_with_loss": 2,
+        "models": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "body",
+      "path": "bundles/body",
+      "summary": {
+        "complete_chains": 2,
+        "generated_components": 2,
+        "generated_with_loss": 2,
+        "models": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "units",
+      "path": "bundles/units",
+      "summary": {
+        "complete_chains": 3,
+        "generated_components": 3,
+        "generated_with_loss": 3,
+        "models": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "power",
+      "path": "bundles/power",
+      "summary": {
+        "complete_chains": 3,
+        "generated_components": 3,
+        "generated_with_loss": 3,
+        "models": 2,
+        "total": 3
+      }
+    },
+    {
+      "id": "pins",
+      "path": "bundles/pins",
+      "summary": {
+        "complete_chains": 5,
+        "generated_components": 5,
+        "generated_with_loss": 5,
+        "models": 3,
+        "total": 5
+      }
+    },
+    {
+      "id": "common",
+      "path": "bundles/common",
+      "summary": {
+        "complete_chains": 3,
+        "generated_components": 3,
+        "generated_with_loss": 3,
+        "models": 3,
+        "total": 3
+      }
+    }
+  ],
+  "expected_complete_chains": 23,
+  "files": [
+    {
+      "bytes": 4273,
+      "path": "README.md",
+      "sha256": "adc79a7113a219b8287682ee4c8c81d41d68b92280aa825f870e520daf676c4f"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/body/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 2383,
+      "path": "bundles/body/components/c_FilledDiode_734fee43cd3e1af8/footprint.fpl",
+      "sha256": "0eb42e706519edd21dbed3c859d34ca4d9042a7d09fce3e415ff6884357160a6"
+    },
+    {
+      "bytes": 55437,
+      "path": "bundles/body/components/c_FilledDiode_734fee43cd3e1af8/report.json",
+      "sha256": "f81ea1f7d100a74821f7ce33ce5f8a018f8c42fefd7169520a7ac4801a3cb24f"
+    },
+    {
+      "bytes": 3199,
+      "path": "bundles/body/components/c_FilledDiode_734fee43cd3e1af8/symbol.cds",
+      "sha256": "9e977ea015d2f569d3b84e87c6a48b5b8fb3500bd92e6845e8ea32412dbdbf4f"
+    },
+    {
+      "bytes": 2463,
+      "path": "bundles/body/components/c_MeterText_ac5edd0f7d9662ab/footprint.fpl",
+      "sha256": "5592ed8d1a243cd96672937edfe6b3f1e631844992da2464ca8f504a3441396c"
+    },
+    {
+      "bytes": 55637,
+      "path": "bundles/body/components/c_MeterText_ac5edd0f7d9662ab/report.json",
+      "sha256": "076e10fd651e68f1b0e05deb4e9ff4e287dc4a6f7a488a641efd0db2c7f2e3fc"
+    },
+    {
+      "bytes": 2733,
+      "path": "bundles/body/components/c_MeterText_ac5edd0f7d9662ab/symbol.cds",
+      "sha256": "78af9ba1de6c7faacb1b0fabd22211342574f627fc0a97ed24b640c53f39f8bd"
+    },
+    {
+      "bytes": 11770,
+      "path": "bundles/body/manifest.json",
+      "sha256": "e8700db7ae510ad0d9b5b6c20f7246c424677428ca98f5cfa542a4b35a88b5a8"
+    },
+    {
+      "bytes": 89984,
+      "path": "bundles/body/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.stl",
+      "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac"
+    },
+    {
+      "bytes": 36384,
+      "path": "bundles/body/models/Diode_SMD.3dshapes/D_SOD-123.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4"
+    },
+    {
+      "bytes": 89984,
+      "path": "bundles/body/openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+      "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac"
+    },
+    {
+      "bytes": 36384,
+      "path": "bundles/body/openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/common/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 2554,
+      "path": "bundles/common/components/c_Network3_2aa3e3f68736f14a/footprint.fpl",
+      "sha256": "d74aa5c76e1c9b5d4f05ea6b34b9c948888d2ad470b764d9cb96a2a6e6624e64"
+    },
+    {
+      "bytes": 52177,
+      "path": "bundles/common/components/c_Network3_2aa3e3f68736f14a/report.json",
+      "sha256": "d27dbf421a8638fde858d8b54b775d0a4c3cac10b47f3b559abdf4de57945754"
+    },
+    {
+      "bytes": 1730,
+      "path": "bundles/common/components/c_Network3_2aa3e3f68736f14a/symbol.cds",
+      "sha256": "da6975eddf79688e7e4e30b4cd371dac8c61c47f406f3c8cc516b5409402f3a4"
+    },
+    {
+      "bytes": 2869,
+      "path": "bundles/common/components/c_Network4_277300ce697891eb/footprint.fpl",
+      "sha256": "e4a06021c5a26fe75941ef1de4cdbedf58e0686ceee88a961b092fa1298e3976"
+    },
+    {
+      "bytes": 59019,
+      "path": "bundles/common/components/c_Network4_277300ce697891eb/report.json",
+      "sha256": "c0ccae7cce6cec68d0fd81c40344c8c2359e017b2d771530b5a3d47b4d7c9340"
+    },
+    {
+      "bytes": 2073,
+      "path": "bundles/common/components/c_Network4_277300ce697891eb/symbol.cds",
+      "sha256": "777b8557084a35060de7bd00ae8984c5417cee2b91a31c59ac3fbc3220a160a9"
+    },
+    {
+      "bytes": 3801,
+      "path": "bundles/common/components/c_Network7_037ef47c425c2bed/footprint.fpl",
+      "sha256": "8252de58aad6ad5820c825d9a5250357d9815ac419981e0615e2c360b402577d"
+    },
+    {
+      "bytes": 79561,
+      "path": "bundles/common/components/c_Network7_037ef47c425c2bed/report.json",
+      "sha256": "2ea3db4e915bff2d2003a4c15c231f7260f523202da5534b6c4b1d3d6e091a7e"
+    },
+    {
+      "bytes": 3102,
+      "path": "bundles/common/components/c_Network7_037ef47c425c2bed/symbol.cds",
+      "sha256": "4ddd0893d2d59ef2b5599b18afb328d057177425a5629e4ff464e1f064f4fc5a"
+    },
+    {
+      "bytes": 20927,
+      "path": "bundles/common/manifest.json",
+      "sha256": "19d58ee73421e6348d87245f9a4758ec1c9713de0518297a8b442100395fce48"
+    },
+    {
+      "bytes": 112384,
+      "path": "bundles/common/models/Resistor_THT.3dshapes/R_Array_SIP4.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b"
+    },
+    {
+      "bytes": 141084,
+      "path": "bundles/common/models/Resistor_THT.3dshapes/R_Array_SIP5.stl",
+      "sha256": "41a3afe4d0d8002f5fbe36192af393298c8ba5995e249458592c27cbf8c6f07f"
+    },
+    {
+      "bytes": 212684,
+      "path": "bundles/common/models/Resistor_THT.3dshapes/R_Array_SIP8.stl",
+      "sha256": "c927fef27bc40ce8d603895d9d60f71b44993e844cd142291e899841e6984ff4"
+    },
+    {
+      "bytes": 112384,
+      "path": "bundles/common/openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b"
+    },
+    {
+      "bytes": 141084,
+      "path": "bundles/common/openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP5_1ce3e53d2d1ca96e.stl",
+      "sha256": "41a3afe4d0d8002f5fbe36192af393298c8ba5995e249458592c27cbf8c6f07f"
+    },
+    {
+      "bytes": 212684,
+      "path": "bundles/common/openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP8_86a2c26a027a203d.stl",
+      "sha256": "c927fef27bc40ce8d603895d9d60f71b44993e844cd142291e899841e6984ff4"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/control/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 1936,
+      "path": "bundles/control/components/c_C0805_492de31517d31f79/footprint.fpl",
+      "sha256": "4de7792d45e20040eba494a6dbda7452c6a316aa32be2875815ea87abc8ea3f0"
+    },
+    {
+      "bytes": 23268,
+      "path": "bundles/control/components/c_C0805_492de31517d31f79/report.json",
+      "sha256": "f5ae7cfc184fb6015c6e1f6bb08eb6eb246cd3d222d66eb9f7b6c62e85f14eec"
+    },
+    {
+      "bytes": 1053,
+      "path": "bundles/control/components/c_C0805_492de31517d31f79/symbol.cds",
+      "sha256": "7c4a4b6c5f8879125c71dfca5eb0fad274b18ef3e5207be81a618c6d3ea722de"
+    },
+    {
+      "bytes": 3719,
+      "path": "bundles/control/components/c_Header6_edd519247221ce9a/footprint.fpl",
+      "sha256": "ed28cc157d5f1106f1edf62fc07906add7ad546d2c1b64cfb59177f655d8bac5"
+    },
+    {
+      "bytes": 43432,
+      "path": "bundles/control/components/c_Header6_edd519247221ce9a/report.json",
+      "sha256": "ebaca1ef83e4505f40aa293d21d341d903e0291ed99ef1be57e97d08e13f79cd"
+    },
+    {
+      "bytes": 2788,
+      "path": "bundles/control/components/c_Header6_edd519247221ce9a/symbol.cds",
+      "sha256": "6e327684282ee0c7a95658a3d62ce6ead8aa69dbf5169e08ef9c1cf1a1c241db"
+    },
+    {
+      "bytes": 1830,
+      "path": "bundles/control/components/c_R0805_2315cd36b56d650b/footprint.fpl",
+      "sha256": "96803cfa5a9a18a34be8e3801f51471507e8db939d53467075a1612f164452ad"
+    },
+    {
+      "bytes": 22000,
+      "path": "bundles/control/components/c_R0805_2315cd36b56d650b/report.json",
+      "sha256": "b7c4b216c2439eae0b11d09e1ac3a6111e66684871ec76d4fe49327af4038862"
+    },
+    {
+      "bytes": 1005,
+      "path": "bundles/control/components/c_R0805_2315cd36b56d650b/symbol.cds",
+      "sha256": "fa676a395fecca42baa6dd9c2aef178bd1c8fb02adf15e154c2b86d92494369c"
+    },
+    {
+      "bytes": 18139,
+      "path": "bundles/control/manifest.json",
+      "sha256": "d095ac8fd19b8b22e71f5c81d320463012c9623aa3897457e29fd6b7e27f9adf"
+    },
+    {
+      "bytes": 21384,
+      "path": "bundles/control/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    },
+    {
+      "bytes": 258184,
+      "path": "bundles/control/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1"
+    },
+    {
+      "bytes": 15084,
+      "path": "bundles/control/models/Resistor_SMD.3dshapes/R_0805_2012Metric.stl",
+      "sha256": "81dcf6f1fad25c50fe6cc6d68758b3dbd555a99b42373a00e767568dce1571fd"
+    },
+    {
+      "bytes": 21384,
+      "path": "bundles/control/openscad_models/Bundle.3dshapes/mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    },
+    {
+      "bytes": 258184,
+      "path": "bundles/control/openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1"
+    },
+    {
+      "bytes": 15084,
+      "path": "bundles/control/openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+      "sha256": "81dcf6f1fad25c50fe6cc6d68758b3dbd555a99b42373a00e767568dce1571fd"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/curves/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 1832,
+      "path": "bundles/curves/components/c_LegacyL_99b8e2ff640b600b/footprint.fpl",
+      "sha256": "00820cdd757d89facc8ed8e074971dd4a7e33f2234f2b60d2d084f1d85814864"
+    },
+    {
+      "bytes": 53086,
+      "path": "bundles/curves/components/c_LegacyL_99b8e2ff640b600b/report.json",
+      "sha256": "210427f58daa242b2720ee647c8b1ec9b3e844d72b6f2847380fae2420f001f6"
+    },
+    {
+      "bytes": 2832,
+      "path": "bundles/curves/components/c_LegacyL_99b8e2ff640b600b/symbol.cds",
+      "sha256": "c8376ef7c7989d2068771eff9c9278a4eccee18c590a2a128b63ca705d2487af"
+    },
+    {
+      "bytes": 1832,
+      "path": "bundles/curves/components/c_ModernL_9f217d6457c05cc0/footprint.fpl",
+      "sha256": "00820cdd757d89facc8ed8e074971dd4a7e33f2234f2b60d2d084f1d85814864"
+    },
+    {
+      "bytes": 52408,
+      "path": "bundles/curves/components/c_ModernL_9f217d6457c05cc0/report.json",
+      "sha256": "8f9bc018e9f0b9fd7852aa87700f8f25e563f09572504c75043d5984c2754203"
+    },
+    {
+      "bytes": 2227,
+      "path": "bundles/curves/components/c_ModernL_9f217d6457c05cc0/symbol.cds",
+      "sha256": "2216452d090bde858814db622c959e84cf45473613828b96173494d27f32066a"
+    },
+    {
+      "bytes": 1253,
+      "path": "bundles/curves/components/c_TestPoint_e362e54e3d1fb065/footprint.fpl",
+      "sha256": "58119b119d52b7403ada91347dacfdccc1ad85b35b90e35ccf9f26374bb3c822"
+    },
+    {
+      "bytes": 30234,
+      "path": "bundles/curves/components/c_TestPoint_e362e54e3d1fb065/report.json",
+      "sha256": "5e1063566f71dfdaa402873518810be4f3e3362a4433bd456826bfda49ba0142"
+    },
+    {
+      "bytes": 1380,
+      "path": "bundles/curves/components/c_TestPoint_e362e54e3d1fb065/symbol.cds",
+      "sha256": "a4cbd47042ac78dfe9923d921290133e2284e59afc53e3b8ccd16b96be5d3ab5"
+    },
+    {
+      "bytes": 13058,
+      "path": "bundles/curves/manifest.json",
+      "sha256": "1b3796132332af41e6a253a8d292126df172c088e5304339369afb335463898a"
+    },
+    {
+      "bytes": 21384,
+      "path": "bundles/curves/models/Inductor_SMD.3dshapes/L_0805_2012Metric.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    },
+    {
+      "bytes": 21384,
+      "path": "bundles/curves/openscad_models/Bundle.3dshapes/mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/electrical/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 3066,
+      "path": "bundles/electrical/components/c_SCR_AGK_aea457d3cec5fc68/footprint.fpl",
+      "sha256": "1c2300da7dd381fab9d1d246618247d55db98266b53fb38ad7e8aa8ad01191ff"
+    },
+    {
+      "bytes": 47162,
+      "path": "bundles/electrical/components/c_SCR_AGK_aea457d3cec5fc68/report.json",
+      "sha256": "d9858b1d706331ab81a91b71f17212674f7983fa607206c3f9e60a7eec657ba6"
+    },
+    {
+      "bytes": 1476,
+      "path": "bundles/electrical/components/c_SCR_AGK_aea457d3cec5fc68/symbol.cds",
+      "sha256": "b150df233aec73e23ede4be9223d2139525d3a7ef0e54a8b8364ce65e45f9592"
+    },
+    {
+      "bytes": 2423,
+      "path": "bundles/electrical/components/c_Speaker_a9e0c70585121f5f/footprint.fpl",
+      "sha256": "ef3b9ec18dce70ac18028c978a2485eebd677a1d67c987589ee852775c487c9d"
+    },
+    {
+      "bytes": 36763,
+      "path": "bundles/electrical/components/c_Speaker_a9e0c70585121f5f/report.json",
+      "sha256": "835d221429bec5479530bec0d15a07b5c6d3c418b1c15ee6c0be8f07a02a6c8f"
+    },
+    {
+      "bytes": 1245,
+      "path": "bundles/electrical/components/c_Speaker_a9e0c70585121f5f/symbol.cds",
+      "sha256": "ab4d6cd93b3795200ea8519dd9fe728b58e2c535ab9e9e83d9e75f8bb8736239"
+    },
+    {
+      "bytes": 11792,
+      "path": "bundles/electrical/manifest.json",
+      "sha256": "15daacfd3d2a6fe0a0666b4ca59193f138ef0bb1dcb38bc3fcedb7247b66e191"
+    },
+    {
+      "bytes": 226584,
+      "path": "bundles/electrical/models/Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.stl",
+      "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67"
+    },
+    {
+      "bytes": 36684,
+      "path": "bundles/electrical/models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338"
+    },
+    {
+      "bytes": 226584,
+      "path": "bundles/electrical/openscad_models/Bundle.3dshapes/mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+      "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67"
+    },
+    {
+      "bytes": 36684,
+      "path": "bundles/electrical/openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/pins/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 3616,
+      "path": "bundles/pins/components/c_Clock5_5b3e2fd2a363e205/footprint.fpl",
+      "sha256": "81eadb0893cf95222c82acf2904630e683e54bed2c82c194fab91ec798f06e67"
+    },
+    {
+      "bytes": 56318,
+      "path": "bundles/pins/components/c_Clock5_5b3e2fd2a363e205/report.json",
+      "sha256": "a04240b61db5d8225f4ce33338779888f17f1ea07241207745e4a0edf5bc79c8"
+    },
+    {
+      "bytes": 2020,
+      "path": "bundles/pins/components/c_Clock5_5b3e2fd2a363e205/symbol.cds",
+      "sha256": "90495abcacfc967902325f41ebc9dadc44a02c4a0b23bce244669cb9ef2fc62b"
+    },
+    {
+      "bytes": 4648,
+      "path": "bundles/pins/components/c_DualClock8_53ac1c9b9c1c7450/footprint.fpl",
+      "sha256": "7669daf4a67eabea0ff781be33df1ca56fb620a146b51a9e5adab13f043a18a4"
+    },
+    {
+      "bytes": 88177,
+      "path": "bundles/pins/components/c_DualClock8_53ac1c9b9c1c7450/report.json",
+      "sha256": "d41ad71dbe49c5d38959f106220f5944b46520e309616853552cf6d3b4dad931"
+    },
+    {
+      "bytes": 3249,
+      "path": "bundles/pins/components/c_DualClock8_53ac1c9b9c1c7450/symbol.cds",
+      "sha256": "18daf8475258b13d03163b9fad9ac4746ba6b55432e60b9ed592c9e0a126eaa9"
+    },
+    {
+      "bytes": 3616,
+      "path": "bundles/pins/components/c_Hidden5_26b4cc09f9280c8a/footprint.fpl",
+      "sha256": "81eadb0893cf95222c82acf2904630e683e54bed2c82c194fab91ec798f06e67"
+    },
+    {
+      "bytes": 73084,
+      "path": "bundles/pins/components/c_Hidden5_26b4cc09f9280c8a/report.json",
+      "sha256": "032976a828762a0af4f30e37d137255cbd609f6791449273a4758d56def3af80"
+    },
+    {
+      "bytes": 2320,
+      "path": "bundles/pins/components/c_Hidden5_26b4cc09f9280c8a/symbol.cds",
+      "sha256": "1fc2ac038078c2c9ad9704ab5b8329c15e29cca89f5ae0bb73128201fb5dac4b"
+    },
+    {
+      "bytes": 3719,
+      "path": "bundles/pins/components/c_Hidden6_a2290aba12d2b621/footprint.fpl",
+      "sha256": "ed28cc157d5f1106f1edf62fc07906add7ad546d2c1b64cfb59177f655d8bac5"
+    },
+    {
+      "bytes": 71758,
+      "path": "bundles/pins/components/c_Hidden6_a2290aba12d2b621/report.json",
+      "sha256": "07e1bb07d9b5fd3bbf11cfcf21ce13d3910e3c0ba4b4e325c1833949ea8a7246"
+    },
+    {
+      "bytes": 2834,
+      "path": "bundles/pins/components/c_Hidden6_a2290aba12d2b621/symbol.cds",
+      "sha256": "35763c68d188b7ba5c2285d2e910cfcc9b394431879bec5053c87145349b7fd9"
+    },
+    {
+      "bytes": 3616,
+      "path": "bundles/pins/components/c_Inverted5_23d3a089b4c41b8c/footprint.fpl",
+      "sha256": "81eadb0893cf95222c82acf2904630e683e54bed2c82c194fab91ec798f06e67"
+    },
+    {
+      "bytes": 59825,
+      "path": "bundles/pins/components/c_Inverted5_23d3a089b4c41b8c/report.json",
+      "sha256": "7c291af2cc08e19ae50ec3d001806118512234a75a6fdaf24c978f51d8e9609a"
+    },
+    {
+      "bytes": 2271,
+      "path": "bundles/pins/components/c_Inverted5_23d3a089b4c41b8c/symbol.cds",
+      "sha256": "1073e48d078f9895251980ba211a955680462115e0e88ee2fc35ef76103125ab"
+    },
+    {
+      "bytes": 30766,
+      "path": "bundles/pins/manifest.json",
+      "sha256": "0a5407cfc53888e2a184fa298b39ab05d9f3e1c1f94ffb6a59d648a172c96f03"
+    },
+    {
+      "bytes": 258184,
+      "path": "bundles/pins/models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1"
+    },
+    {
+      "bytes": 250484,
+      "path": "bundles/pins/models/Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8"
+    },
+    {
+      "bytes": 44384,
+      "path": "bundles/pins/models/Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+      "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507"
+    },
+    {
+      "bytes": 258184,
+      "path": "bundles/pins/openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1"
+    },
+    {
+      "bytes": 250484,
+      "path": "bundles/pins/openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8"
+    },
+    {
+      "bytes": 44384,
+      "path": "bundles/pins/openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+      "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/power/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 4648,
+      "path": "bundles/power/components/c_Amplifier8NC_2dc6b19609a29037/footprint.fpl",
+      "sha256": "7669daf4a67eabea0ff781be33df1ca56fb620a146b51a9e5adab13f043a18a4"
+    },
+    {
+      "bytes": 45117,
+      "path": "bundles/power/components/c_Amplifier8NC_2dc6b19609a29037/report.json",
+      "sha256": "fd6aad60b5a3a067eec6644a54af1ee2bf95c52dcee77a5122f76cbe8edd40c0"
+    },
+    {
+      "bytes": 2615,
+      "path": "bundles/power/components/c_Amplifier8NC_2dc6b19609a29037/symbol.cds",
+      "sha256": "d9f252808458a02d1c361387afcb6c42663744b4a7acd355c241582298e8c378"
+    },
+    {
+      "bytes": 4648,
+      "path": "bundles/power/components/c_Comparator8_0defca3ed6443277/footprint.fpl",
+      "sha256": "7669daf4a67eabea0ff781be33df1ca56fb620a146b51a9e5adab13f043a18a4"
+    },
+    {
+      "bytes": 75776,
+      "path": "bundles/power/components/c_Comparator8_0defca3ed6443277/report.json",
+      "sha256": "3f2e803e7a87649861bc5aefb67cc6921ce0bc2172095439d69f24a48b472cac"
+    },
+    {
+      "bytes": 3053,
+      "path": "bundles/power/components/c_Comparator8_0defca3ed6443277/symbol.cds",
+      "sha256": "6ade53bdd441ddcd1f415b1eefbf2cd36ad23ff9f6f1e3ba123f1a73dc27c2af"
+    },
+    {
+      "bytes": 3066,
+      "path": "bundles/power/components/c_Regulator3_a7e9f5c3e787657e/footprint.fpl",
+      "sha256": "1c2300da7dd381fab9d1d246618247d55db98266b53fb38ad7e8aa8ad01191ff"
+    },
+    {
+      "bytes": 28476,
+      "path": "bundles/power/components/c_Regulator3_a7e9f5c3e787657e/report.json",
+      "sha256": "9312eb12abbf011770ce4dd4b7365b9109ee692ac03a54b38068ecdb10ad70f8"
+    },
+    {
+      "bytes": 1414,
+      "path": "bundles/power/components/c_Regulator3_a7e9f5c3e787657e/symbol.cds",
+      "sha256": "3efc2ff55f837e635b9645af1312aebcfbe16b6ef8e25faf2b93f6ddef1aba5b"
+    },
+    {
+      "bytes": 19204,
+      "path": "bundles/power/manifest.json",
+      "sha256": "3f6ffb073f6168089f13dc1acdc74d1629145d1a83198bf7b67fb03cdb4c4bd7"
+    },
+    {
+      "bytes": 250484,
+      "path": "bundles/power/models/Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8"
+    },
+    {
+      "bytes": 36684,
+      "path": "bundles/power/models/Package_TO_SOT_SMD.3dshapes/SOT-23.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338"
+    },
+    {
+      "bytes": 250484,
+      "path": "bundles/power/openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8"
+    },
+    {
+      "bytes": 36684,
+      "path": "bundles/power/openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338"
+    },
+    {
+      "bytes": 768,
+      "path": "bundles/units/README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 2345,
+      "path": "bundles/units/components/c_Array2_920a8d53d0bee6a2/footprint.fpl",
+      "sha256": "c8c82924a4882bc3cef039f8101ff064956b3a306c702f43e1b12d70f754d299"
+    },
+    {
+      "bytes": 47710,
+      "path": "bundles/units/components/c_Array2_920a8d53d0bee6a2/report.json",
+      "sha256": "3097e04c475eabf11c19aade00662b7adc44a9329480aaaff20335b061ebd0ac"
+    },
+    {
+      "bytes": 1545,
+      "path": "bundles/units/components/c_Array2_920a8d53d0bee6a2/symbol.cds",
+      "sha256": "431b0f16c559123698f3c343eeff0cdd2e22d6c2887bc533520d05c2b8f75ea2"
+    },
+    {
+      "bytes": 3359,
+      "path": "bundles/units/components/c_Array4_e9c4f9a4e5b43d55/footprint.fpl",
+      "sha256": "854d1fb3bf065119580267c4ab32229915888e872d36d7b993f7190adcf86224"
+    },
+    {
+      "bytes": 70189,
+      "path": "bundles/units/components/c_Array4_e9c4f9a4e5b43d55/report.json",
+      "sha256": "d1e3b3d70de4584d51fee2aae389ab6248e507cf0052c90f6ea59f526eee15f8"
+    },
+    {
+      "bytes": 2557,
+      "path": "bundles/units/components/c_Array4_e9c4f9a4e5b43d55/symbol.cds",
+      "sha256": "b959ebac15dfb5c741d882f98a2fd465a48cc7a96703099d97039232ed4bfd41"
+    },
+    {
+      "bytes": 2554,
+      "path": "bundles/units/components/c_SIP4_3ac72b3c8ddc76e8/footprint.fpl",
+      "sha256": "d74aa5c76e1c9b5d4f05ea6b34b9c948888d2ad470b764d9cb96a2a6e6624e64"
+    },
+    {
+      "bytes": 47253,
+      "path": "bundles/units/components/c_SIP4_3ac72b3c8ddc76e8/report.json",
+      "sha256": "1c726121abd0fa75ba33f349a63aaf9b6f4b6f986877bc7b5a4dcc2dd8844606"
+    },
+    {
+      "bytes": 1539,
+      "path": "bundles/units/components/c_SIP4_3ac72b3c8ddc76e8/symbol.cds",
+      "sha256": "9f1a04b6dff3a6f9f3ddb21c490652362e4ed0198017ebc1176caa6a58dfd8e4"
+    },
+    {
+      "bytes": 19518,
+      "path": "bundles/units/manifest.json",
+      "sha256": "1512806b63303324e3ba2f1f2f3b3896c5acc64bb518815d02031375464ec8af"
+    },
+    {
+      "bytes": 31184,
+      "path": "bundles/units/models/Resistor_SMD.3dshapes/R_Array_Concave_2x0603.stl",
+      "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e"
+    },
+    {
+      "bytes": 60684,
+      "path": "bundles/units/models/Resistor_SMD.3dshapes/R_Array_Concave_4x0603.stl",
+      "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45"
+    },
+    {
+      "bytes": 112384,
+      "path": "bundles/units/models/Resistor_THT.3dshapes/R_Array_SIP4.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b"
+    },
+    {
+      "bytes": 31184,
+      "path": "bundles/units/openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+      "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e"
+    },
+    {
+      "bytes": 60684,
+      "path": "bundles/units/openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+      "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45"
+    },
+    {
+      "bytes": 112384,
+      "path": "bundles/units/openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b"
+    },
+    {
+      "bytes": 183540,
+      "path": "expected-catalog.json",
+      "sha256": "d953d40cb5094a89351847db229be381b82a9ff2c6234df4655214d10e1b26e5"
+    },
+    {
+      "bytes": 9167,
+      "path": "footprints/fills/footprint.fpl",
+      "sha256": "e22cc4fa6e3e91168533a1ca8c4f5789f5b93acfe9316d681e42981d225c6333"
+    },
+    {
+      "bytes": 5173,
+      "path": "footprints/fills/report.json",
+      "sha256": "3e190050cd01d552a481b046a235f810537db5a54a8a7c89b4d1233cab24322b"
+    },
+    {
+      "bytes": 2059,
+      "path": "footprints/npth/footprint.fpl",
+      "sha256": "32dd919b8b4c816f6f83346ff9ca00db5a3041854cd082358297c9018a3e449b"
+    },
+    {
+      "bytes": 4908,
+      "path": "footprints/npth/report.json",
+      "sha256": "5cba082609feb44c6127d7ca9fb921873ff1d6d55e9f4cee663fff6a177069d8"
+    },
+    {
+      "bytes": 1187,
+      "path": "footprints/pad-reductions/footprint.fpl",
+      "sha256": "266662465854e36370ef3fb3c8b6a93d8cb598ba340db343f7523ba0c8895778"
+    },
+    {
+      "bytes": 11037,
+      "path": "footprints/pad-reductions/report.json",
+      "sha256": "ae50bd3e33e7443736c4af008571b55c72a8c2ac9be70ab5823cd0ad2c2e9244"
+    },
+    {
+      "bytes": 6569,
+      "path": "footprints/strokes/footprint.fpl",
+      "sha256": "d5ecec18e13059b47e097b738d935ff09262567a7d28eb703f266c370c631ed4"
+    },
+    {
+      "bytes": 5239,
+      "path": "footprints/strokes/report.json",
+      "sha256": "fabc81f77eaaac146a82798a537aaac6d366b47dad86f1e06cc948bd349cde2a"
+    },
+    {
+      "bytes": 1122,
+      "path": "footprints/technical-contact/footprint.fpl",
+      "sha256": "ef175ce7db76927bd02df4bf645857c148d53d27ef9a1e63c09afbb14101a7c9"
+    },
+    {
+      "bytes": 4403,
+      "path": "footprints/technical-contact/report.json",
+      "sha256": "af8b2b45132e714ad3962b993a7c89a333a2c7212e2de4c6e295191b235dbac6"
+    },
+    {
+      "bytes": 226584,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+      "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67"
+    },
+    {
+      "bytes": 21384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    },
+    {
+      "bytes": 89984,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+      "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac"
+    },
+    {
+      "bytes": 258184,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1"
+    },
+    {
+      "bytes": 36384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4"
+    },
+    {
+      "bytes": 21384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94"
+    },
+    {
+      "bytes": 250484,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8"
+    },
+    {
+      "bytes": 44384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+      "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507"
+    },
+    {
+      "bytes": 36684,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338"
+    },
+    {
+      "bytes": 15084,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+      "sha256": "81dcf6f1fad25c50fe6cc6d68758b3dbd555a99b42373a00e767568dce1571fd"
+    },
+    {
+      "bytes": 31184,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+      "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e"
+    },
+    {
+      "bytes": 60684,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+      "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45"
+    },
+    {
+      "bytes": 112384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b"
+    },
+    {
+      "bytes": 141084,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP5_1ce3e53d2d1ca96e.stl",
+      "sha256": "41a3afe4d0d8002f5fbe36192af393298c8ba5995e249458592c27cbf8c6f07f"
+    },
+    {
+      "bytes": 212684,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP8_86a2c26a027a203d.stl",
+      "sha256": "c927fef27bc40ce8d603895d9d60f71b44993e844cd142291e899841e6984ff4"
+    },
+    {
+      "bytes": 7105,
+      "path": "protocol.json",
+      "sha256": "9b06db09628fe028a34f0e36f6d14e240ae664e1ede4be3ecc6e6e62138903ef"
+    },
+    {
+      "bytes": 3676,
+      "path": "refusals/LFPAK33.json",
+      "sha256": "3a8f4adb2a04e7183f26be500eea37291460eee6028e5a0b0eb1efcc78fcbf5f"
+    },
+    {
+      "bytes": 1954,
+      "path": "refusals/SOT-89-3.json",
+      "sha256": "c9881b0e4179879fbb06fa2bd1d25b3c2421251a04500edadc4d0406824ecaba"
+    },
+    {
+      "bytes": 1007,
+      "path": "refusals/USB3_A_Molex_48393-001.json",
+      "sha256": "07d1136052231e4773c260cfba9b1d4b86e6c7d35df470e6178ad2bf31572c27"
+    },
+    {
+      "bytes": 1074,
+      "path": "refusals/USB_A_Connfly_DS1098_Horizontal.json",
+      "sha256": "1588608aa530a67d9d7323a8394c5e6a0bff0b5a743e3897bb8be5193dbc883f"
+    },
+    {
+      "bytes": 1074,
+      "path": "refusals/USB_C_Receptacle_G-Switch_GT-USB-7010ASV.json",
+      "sha256": "211bc9664c6a1a7a8c8f3dc1024416d80ea328d07ed8ee19949c50df475befd0"
+    },
+    {
+      "bytes": 1091,
+      "path": "refusals/USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal.json",
+      "sha256": "6367d990bc0aeb84aca67aa5e2b497ad8a05ac2dfc1f5854880d2295c7b4b5cd"
+    },
+    {
+      "bytes": 1076,
+      "path": "refusals/USB_C_Receptacle_Molex_105450-0101.json",
+      "sha256": "39c1fc7fc837532d3837a7b39a9c25e501d059292112526eb29fea2937b09698"
+    },
+    {
+      "bytes": 1076,
+      "path": "refusals/USB_Micro-B_Amphenol_10118194_Horizontal.json",
+      "sha256": "40840eb0922f3615a4fe6a720827b33644b085154ba30f051419d8aa36b33407"
+    },
+    {
+      "bytes": 1077,
+      "path": "refusals/Vishay_HVM-DIP-3_W7.62mm.json",
+      "sha256": "6e62274357d01e02537ef91befa72c8fcf26ad8c87db25632b641633132eb711"
+    },
+    {
+      "bytes": 2484,
+      "path": "refusals/Vishay_PowerPAK_SC70-6L_Single.json",
+      "sha256": "019240358aff0bf12d8a5d810f15be789223c1faf332b6c1342c6ca3a1a70231"
+    },
+    {
+      "bytes": 1338,
+      "path": "results-template.json",
+      "sha256": "bc1fdece872df05be3af7cae9fcdbf79ffb201a907d81e2f6b0b9344d9616518"
+    },
+    {
+      "bytes": 215,
+      "path": "scenes/body.FilledDiode.scad",
+      "sha256": "9ccd6609de3cf6abee3eb702b783124687692e760ba04d64a71385f5d1d43f57"
+    },
+    {
+      "bytes": 247,
+      "path": "scenes/body.MeterText.scad",
+      "sha256": "85d9c94b2bc8475144364c9e5b6e3f9872c220e4ae7475830b15e68b0e85fe0c"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/common.Network3.scad",
+      "sha256": "36d9ac50a437bc89ea4d97caabbb6e4cf34f32af2dd24840c3d85155db8493ee"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/common.Network4.scad",
+      "sha256": "07c9da41b6d285a2f05764ce46093e8933b9882f1ea4884d199afc048994e66b"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/common.Network7.scad",
+      "sha256": "7cf263cdcd96900179285b818408ba7e34afa3f3aaf4e292f3eb0c42efc403b5"
+    },
+    {
+      "bytes": 227,
+      "path": "scenes/control.C0805.scad",
+      "sha256": "14bf4bd313d1a3082eb6406122c0b538a85f3163a57088144238030b5f954779"
+    },
+    {
+      "bytes": 247,
+      "path": "scenes/control.Header6.scad",
+      "sha256": "ce178ac475b27319e01109061541829fba7ea789d73a3615e6937b04c2ed1e7e"
+    },
+    {
+      "bytes": 226,
+      "path": "scenes/control.R0805.scad",
+      "sha256": "2913312901a3e1a449660d6d9a874b5637933df40f4774ddeab1ce420a8a4bcb"
+    },
+    {
+      "bytes": 226,
+      "path": "scenes/curves.LegacyL.scad",
+      "sha256": "1ee8ee25bf819ea3b36dd00fc2cbc93c741463fb40ba880870ba2ad63f57ebf0"
+    },
+    {
+      "bytes": 226,
+      "path": "scenes/curves.ModernL.scad",
+      "sha256": "1ee8ee25bf819ea3b36dd00fc2cbc93c741463fb40ba880870ba2ad63f57ebf0"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/electrical.SCR_AGK.scad",
+      "sha256": "64f4acfcf0e602f92f6530731928fcef07eee5fb2c600866b6501fb0e30e0788"
+    },
+    {
+      "bytes": 234,
+      "path": "scenes/electrical.Speaker.scad",
+      "sha256": "501305b662fc5b5cd18f3abb4d8a8754f0d09e228c8049e91e88eb6d9a8b6361"
+    },
+    {
+      "bytes": 223,
+      "path": "scenes/pins.Clock5.scad",
+      "sha256": "694451d011164d3083be7afe19637a86fc0d6697103141ca5ef00a8699e810d1"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/pins.DualClock8.scad",
+      "sha256": "2af081de86b818d0f2cd953385072ca0035afaa6bb5cc1384df0429743e25e9b"
+    },
+    {
+      "bytes": 223,
+      "path": "scenes/pins.Hidden5.scad",
+      "sha256": "694451d011164d3083be7afe19637a86fc0d6697103141ca5ef00a8699e810d1"
+    },
+    {
+      "bytes": 247,
+      "path": "scenes/pins.Hidden6.scad",
+      "sha256": "ce178ac475b27319e01109061541829fba7ea789d73a3615e6937b04c2ed1e7e"
+    },
+    {
+      "bytes": 223,
+      "path": "scenes/pins.Inverted5.scad",
+      "sha256": "694451d011164d3083be7afe19637a86fc0d6697103141ca5ef00a8699e810d1"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/power.Amplifier8NC.scad",
+      "sha256": "2af081de86b818d0f2cd953385072ca0035afaa6bb5cc1384df0429743e25e9b"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/power.Comparator8.scad",
+      "sha256": "2af081de86b818d0f2cd953385072ca0035afaa6bb5cc1384df0429743e25e9b"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/power.Regulator3.scad",
+      "sha256": "64f4acfcf0e602f92f6530731928fcef07eee5fb2c600866b6501fb0e30e0788"
+    },
+    {
+      "bytes": 231,
+      "path": "scenes/units.Array2.scad",
+      "sha256": "8d1666f1326e7f75c339c0b190c6110ab69ed149a957902c0f35c679119b42f4"
+    },
+    {
+      "bytes": 231,
+      "path": "scenes/units.Array4.scad",
+      "sha256": "c737b6c8ff8163a35041a6fbc5b7527520abb610c90dcdc311f4940ef1302ba8"
+    },
+    {
+      "bytes": 221,
+      "path": "scenes/units.SIP4.scad",
+      "sha256": "36d9ac50a437bc89ea4d97caabbb6e4cf34f32af2dd24840c3d85155db8493ee"
+    },
+    {
+      "bytes": 17355,
+      "path": "source/KiCad/Pickit-cache.lib",
+      "sha256": "2392caa9775ccf212837314970deee07105228d5070917c31d757d39af459b3d"
+    },
+    {
+      "bytes": 2030,
+      "path": "source/tests/fixtures/C_0805_2012Metric.kicad_mod",
+      "sha256": "62775a51fe74ba7f1b572de327bdbd3fc92582721b2abcaa47787865590d89cb"
+    },
+    {
+      "bytes": 3641,
+      "path": "source/tests/fixtures/DIP-8_W7.62mm.kicad_mod",
+      "sha256": "222fb44370968119abbd978176814cc43a71bc32ac2de275d8a3c418c0830fc6"
+    },
+    {
+      "bytes": 4584,
+      "path": "source/tests/fixtures/D_SOD-123.kicad_mod",
+      "sha256": "fd16785935b01254e1076f490e12f0f096da73cf087adefce51225585c62557a"
+    },
+    {
+      "bytes": 732,
+      "path": "source/tests/fixtures/FilledCircle_Control.kicad_mod",
+      "sha256": "277830ab89f19aef0bb1a9922bcd46a1ec8dd4385f2b8e31da4bd1b9501dd518"
+    },
+    {
+      "bytes": 2101,
+      "path": "source/tests/fixtures/LICENSE.md",
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    {
+      "bytes": 1931,
+      "path": "source/tests/fixtures/L_0805_2012Metric.kicad_mod",
+      "sha256": "22f5100d304229ddc07ba8218e3b631d6db4f8fe0b5c310b078c7e41ad56517d"
+    },
+    {
+      "bytes": 1287,
+      "path": "source/tests/fixtures/MountingHole_3.2mm_M3.kicad_mod",
+      "sha256": "b83ec84428449465df3b459f1bc24b285045c812102a2052b1b7ce0f67e018f2"
+    },
+    {
+      "bytes": 2809,
+      "path": "source/tests/fixtures/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "sha256": "5301303268f72ba9cc94b7fdbac355951933e6854272ce8d300b679b86b5d45d"
+    },
+    {
+      "bytes": 3332,
+      "path": "source/tests/fixtures/PinHeader_1x06_P2.54mm_Vertical.kicad_mod",
+      "sha256": "5f2993c50dbd5024384bf6fa972fcd10d40d0837039e1e371b326a27d9f5b8b7"
+    },
+    {
+      "bytes": 17306,
+      "path": "source/tests/fixtures/README.md",
+      "sha256": "9d77a5e33bcee7a0950b95303e03550c399b693b893fb964aafb7d65da68b84f"
+    },
+    {
+      "bytes": 1945,
+      "path": "source/tests/fixtures/R_0805_2012Metric.kicad_mod",
+      "sha256": "f050b6a50cc7e6f86291fb7aa8f87b0d02255e21cfbddf291cdccc87e5889794"
+    },
+    {
+      "bytes": 3665,
+      "path": "source/tests/fixtures/R_Array_Concave_2x0603.kicad_mod",
+      "sha256": "2a20378a19df8b853836a24e84c4f57086cd31b5396dd9566b9d6af25c6cbca0"
+    },
+    {
+      "bytes": 4229,
+      "path": "source/tests/fixtures/R_Array_Concave_4x0603.kicad_mod",
+      "sha256": "bd5991fb39612d06b71292dedc0004a404cbf8c3744f22742d59e16cc02f1e7e"
+    },
+    {
+      "bytes": 2111,
+      "path": "source/tests/fixtures/R_Array_SIP4.kicad_mod",
+      "sha256": "f6735b1a668caffbac184cd2d74b796ba88d2e6d77976292b86abb00dacaac5b"
+    },
+    {
+      "bytes": 2245,
+      "path": "source/tests/fixtures/R_Array_SIP5.kicad_mod",
+      "sha256": "101a63bc1488f83fdf0af3d181d9a8b19cefde2dc03c97844368cb4e2b824d08"
+    },
+    {
+      "bytes": 2640,
+      "path": "source/tests/fixtures/R_Array_SIP8.kicad_mod",
+      "sha256": "6e98959a7ea59e760eec3ee98ecf902d77f24129449399eb0eae352a3293e4db"
+    },
+    {
+      "bytes": 4745,
+      "path": "source/tests/fixtures/SOT-23-5.kicad_mod",
+      "sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761"
+    },
+    {
+      "bytes": 4485,
+      "path": "source/tests/fixtures/SOT-23.kicad_mod",
+      "sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15"
+    },
+    {
+      "bytes": 5634,
+      "path": "source/tests/fixtures/Speaker_CUI_CMR-1206S-67.kicad_mod",
+      "sha256": "147b68c1962d67c3908892fb4611adfb272c48ffe6969c44b156eed6a6b487cd"
+    },
+    {
+      "bytes": 1748,
+      "path": "source/tests/fixtures/TestPoint_Pad_D1.0mm.kicad_mod",
+      "sha256": "6d602c576b4ab0de29fa4cc096f419a62e828ba45ceee30c1263d86b420b2b12"
+    },
+    {
+      "bytes": 463,
+      "path": "source/tests/fixtures/components/body-provenance.json",
+      "sha256": "858995f34f36399978af34121543666423db5f53dc7104321459eb61f6891172"
+    },
+    {
+      "bytes": 692,
+      "path": "source/tests/fixtures/components/body.json",
+      "sha256": "a7931e443315c0df5f3454233a373406e4d16ca1bbfb26589edf4d3596b73c50"
+    },
+    {
+      "bytes": 725,
+      "path": "source/tests/fixtures/components/common-provenance.json",
+      "sha256": "f064428d9069e1890cad38b43edf12fc99b3c0b28e6d398853dd786218b27c37"
+    },
+    {
+      "bytes": 607,
+      "path": "source/tests/fixtures/components/common.json",
+      "sha256": "20505c1b3e392fe1ff30df2c7bd2173ef64fb7d18aff7fd34709cd62134212e3"
+    },
+    {
+      "bytes": 884,
+      "path": "source/tests/fixtures/components/control.json",
+      "sha256": "b89370708ca9c1dcaec7fb38cc3a100503357fbb7dc23f7502ce67e098bb7ba7"
+    },
+    {
+      "bytes": 748,
+      "path": "source/tests/fixtures/components/curves-provenance.json",
+      "sha256": "d587811f671f06620ee8e55e3fe3f1abd277d5a98cb6a23c61ddf8d2d85a51bc"
+    },
+    {
+      "bytes": 853,
+      "path": "source/tests/fixtures/components/curves.json",
+      "sha256": "c4e3194c0d2b0010d2854994dbdaf14867d2bbad0c0e692fded7a2ffbc5e72fd"
+    },
+    {
+      "bytes": 744,
+      "path": "source/tests/fixtures/components/electrical-provenance.json",
+      "sha256": "ab188ad4cd611c7691f836745eba8f518a29a4b6f7a4497029505e743477dab8"
+    },
+    {
+      "bytes": 633,
+      "path": "source/tests/fixtures/components/electrical.json",
+      "sha256": "9037277c68413b2cd05bbc11ca77b9747d9c2df5b1edef15e2ef1809906755f1"
+    },
+    {
+      "bytes": 409,
+      "path": "source/tests/fixtures/components/pins-provenance.json",
+      "sha256": "8e69c96cc152b45593f944d50e6bbadef9b69afb0587b8b9d23f284016fd85ac"
+    },
+    {
+      "bytes": 1193,
+      "path": "source/tests/fixtures/components/pins.json",
+      "sha256": "d63df7f61cee531fe793aaecf7b7ae0d61d39d9db25ad3eb14d99058303d52bb"
+    },
+    {
+      "bytes": 412,
+      "path": "source/tests/fixtures/components/power-provenance.json",
+      "sha256": "233899b39c364d1cc700cb4f70898a3f27710c3298399c1560841ca152a2d0d2"
+    },
+    {
+      "bytes": 886,
+      "path": "source/tests/fixtures/components/power.json",
+      "sha256": "1fbf7e8b2219e36ec54438740d74cc385717b3fcac358b939c72935831622172"
+    },
+    {
+      "bytes": 788,
+      "path": "source/tests/fixtures/components/provenance.json",
+      "sha256": "030d139ecf6fba1c32cedf0f9c065f93e3a59d34b4cfe28b0bd06e915c70473d"
+    },
+    {
+      "bytes": 1079,
+      "path": "source/tests/fixtures/components/units-provenance.json",
+      "sha256": "8fc9cf61a2b59b347dcd67738c8c06f8a8d6e9779ccd7c88539346cd2e6a0154"
+    },
+    {
+      "bytes": 822,
+      "path": "source/tests/fixtures/components/units.json",
+      "sha256": "304747e211a5ecae108b5d58aa783f8e111bb6de3fe4259c7aab730998cf46ef"
+    },
+    {
+      "bytes": 6493,
+      "path": "source/tests/fixtures/medium/Connector_USB.pretty/USB3_A_Molex_48393-001.kicad_mod",
+      "sha256": "f2045f67f810b6d3ab8b8e066fe6c93464059d127b4105bda0144787e5d9c670"
+    },
+    {
+      "bytes": 5908,
+      "path": "source/tests/fixtures/medium/Connector_USB.pretty/USB_A_Connfly_DS1098_Horizontal.kicad_mod",
+      "sha256": "171c962443e83a88a4e33cf04404f32f539c2b8ee6c5863a25a0d82255a0883d"
+    },
+    {
+      "bytes": 7749,
+      "path": "source/tests/fixtures/medium/Connector_USB.pretty/USB_C_Receptacle_G-Switch_GT-USB-7010ASV.kicad_mod",
+      "sha256": "f5b0d469bf30aead721a8f87fcc7662ce857ef13cf65be66ab09c6d7a686c5f2"
+    },
+    {
+      "bytes": 4745,
+      "path": "source/tests/fixtures/medium/Connector_USB.pretty/USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal.kicad_mod",
+      "sha256": "74e6d9084674ec8091f3153f1d8bcfd24828ac0096ac88bd382fe615145c378c"
+    },
+    {
+      "bytes": 9789,
+      "path": "source/tests/fixtures/medium/Connector_USB.pretty/USB_C_Receptacle_Molex_105450-0101.kicad_mod",
+      "sha256": "4c0ad553929671d01ad6f9bd6c54004970e6482d62016af39fa7812d5c043540"
+    },
+    {
+      "bytes": 7764,
+      "path": "source/tests/fixtures/medium/Connector_USB.pretty/USB_Micro-B_Amphenol_10118194_Horizontal.kicad_mod",
+      "sha256": "76e4ab3edd7bbd792b2f677e9ee95f2eb1e773230456f023649139602d244e72"
+    },
+    {
+      "bytes": 2101,
+      "path": "source/tests/fixtures/medium/LICENSE.md",
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    {
+      "bytes": 5672,
+      "path": "source/tests/fixtures/medium/Package_DIP.pretty/Vishay_HVM-DIP-3_W7.62mm.kicad_mod",
+      "sha256": "b9b504cb1d1defcbd28f56c0b4127aeb98ce88063d8bd06f2a6c721f719255fd"
+    },
+    {
+      "bytes": 7504,
+      "path": "source/tests/fixtures/medium/Package_TO_SOT_SMD.pretty/LFPAK33.kicad_mod",
+      "sha256": "b49555bae92a0d4c9329b24fe02a3adc6365f5665ab783e66da112e0b2e74cc5"
+    },
+    {
+      "bytes": 4547,
+      "path": "source/tests/fixtures/medium/Package_TO_SOT_SMD.pretty/SOT-89-3.kicad_mod",
+      "sha256": "0b8db9f4a8f2547a53e80e3d400798979e84b4e0b2972160ddaca99c1f659b93"
+    },
+    {
+      "bytes": 5070,
+      "path": "source/tests/fixtures/medium/Package_TO_SOT_SMD.pretty/Vishay_PowerPAK_SC70-6L_Single.kicad_mod",
+      "sha256": "80a46e985b93d6ec977b9def4456ae63bc0914c03b3b81cc8e02cb6d2b7c2b3d"
+    },
+    {
+      "bytes": 54410,
+      "path": "source/tests/fixtures/medium/provenance.json",
+      "sha256": "f4c0d7c8d5ff12038741b3eae0854525448a1982d4dfa4c2b95ed430cd61e901"
+    },
+    {
+      "bytes": 490,
+      "path": "source/tests/fixtures/native/README.md",
+      "sha256": "2ea6257211fc11b0dc408988b0d1db2ebf919463c0d3bca5df684c8cfd462cb0"
+    },
+    {
+      "bytes": 454,
+      "path": "source/tests/fixtures/native/TechnicalContact_Control.kicad_mod",
+      "sha256": "9970b5d6ddd4c3173ebc909ad4b916cd9af9a9e425ad33f4a9b6040653d22062"
+    },
+    {
+      "bytes": 650,
+      "path": "source/tests/fixtures/pad-geometry/PadGeometry_Control.kicad_mod",
+      "sha256": "e2abe0358a92feedc432ad49da0e58cd238ac4fcd5640f249074a8a02a56c8b9"
+    },
+    {
+      "bytes": 990,
+      "path": "source/tests/fixtures/pad-geometry/README.md",
+      "sha256": "d528efc7705d3366ba1e70410c6b5ed7de28b7ed52f3ad84311cd90fae71f6cb"
+    },
+    {
+      "bytes": 878,
+      "path": "source/tests/fixtures/strokes/README.md",
+      "sha256": "8945c510a1d294f3ac7de3be39c1c89aeb05c09e8eeee6563609c00e76c4799b"
+    },
+    {
+      "bytes": 780,
+      "path": "source/tests/fixtures/strokes/StrokePatterns_Control.kicad_mod",
+      "sha256": "a3ed06e5b5000c5899173cd9491c907bd448aba59ffe27919d44bdafbe00d002"
+    },
+    {
+      "bytes": 359792,
+      "path": "source/tests/fixtures/symbols/74xGxx.kicad_sym",
+      "sha256": "daa0c2b0ed7f39dd63833dac8721d621c97b12179b72d1157e7de7125ac08a8a"
+    },
+    {
+      "bytes": 183411,
+      "path": "source/tests/fixtures/symbols/Comparator.kicad_sym",
+      "sha256": "7edcabe434cc8fe34d8c773483ab1ac5019829cf07836397c1689e7c3a3503bc"
+    },
+    {
+      "bytes": 4875263,
+      "path": "source/tests/fixtures/symbols/Connector.kicad_sym",
+      "sha256": "f3820e341582909b9489769c3b32dcf613e205057a8b2b66f889cdb0b1b0473a"
+    },
+    {
+      "bytes": 2213878,
+      "path": "source/tests/fixtures/symbols/Device.kicad_sym",
+      "sha256": "972f851ebf7c10dfe97eefd5d847406154b18ee6158013bd19165477d6364abd"
+    },
+    {
+      "bytes": 2101,
+      "path": "source/tests/fixtures/symbols/LICENSE.md",
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    {
+      "bytes": 1864,
+      "path": "source/tests/fixtures/symbols/provenance.json",
+      "sha256": "20a8c4034f1aa351de88f42ed91acd52852bbfec8b150178ae94ef7b7f7f866f"
+    },
+    {
+      "bytes": 3504,
+      "path": "source-index.json",
+      "sha256": "3e448a84771a89418b310fec213efd72ffbfae984cba05028d177de8ceb17448"
+    },
+    {
+      "bytes": 13623,
+      "path": "verify_kit.py",
+      "sha256": "f8dad989ab67952f356f5830ad24510282fbb14ff602d2aa811c1c125ba8b550"
+    }
+  ],
+  "footprints": [
+    {
+      "id": "npth",
+      "output": "footprints/npth/footprint.fpl",
+      "report": "footprints/npth/report.json",
+      "source": "source/tests/fixtures/MountingHole_3.2mm_M3.kicad_mod"
+    },
+    {
+      "id": "fills",
+      "output": "footprints/fills/footprint.fpl",
+      "report": "footprints/fills/report.json",
+      "source": "source/tests/fixtures/FilledCircle_Control.kicad_mod"
+    },
+    {
+      "id": "strokes",
+      "output": "footprints/strokes/footprint.fpl",
+      "report": "footprints/strokes/report.json",
+      "source": "source/tests/fixtures/strokes/StrokePatterns_Control.kicad_mod"
+    },
+    {
+      "id": "pad-reductions",
+      "output": "footprints/pad-reductions/footprint.fpl",
+      "report": "footprints/pad-reductions/report.json",
+      "source": "source/tests/fixtures/pad-geometry/PadGeometry_Control.kicad_mod"
+    },
+    {
+      "id": "technical-contact",
+      "output": "footprints/technical-contact/footprint.fpl",
+      "report": "footprints/technical-contact/report.json",
+      "source": "source/tests/fixtures/native/TechnicalContact_Control.kicad_mod"
+    }
+  ],
+  "gui_validated": false,
+  "kind": "native_validation_kit",
+  "manufacturing_validated": false,
+  "model_geometry_validated": false,
+  "models": [
+    {
+      "bytes": 226584,
+      "import_basename": "mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl",
+      "sha256": "40949fb2cc5fab5ba80d0ae172603fe8b35155ece222244928d2eb66a1631c67",
+      "source_relative": "Buzzer_Beeper.3dshapes/Speaker_CUI_CMR-1206S-67.stl"
+    },
+    {
+      "bytes": 21384,
+      "import_basename": "mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94",
+      "source_relative": "Capacitor_SMD.3dshapes/C_0805_2012Metric.stl"
+    },
+    {
+      "bytes": 89984,
+      "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl",
+      "sha256": "11abb7d6ee626300408e7402a5c64a388e7f0479f3465ddf5f806343ca5d89ac",
+      "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.stl"
+    },
+    {
+      "bytes": 258184,
+      "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1",
+      "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl"
+    },
+    {
+      "bytes": 36384,
+      "import_basename": "mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl",
+      "sha256": "3b0901cdea96b85a54652ebad0bff02cc1a8d1983b49e31bc7dcdc24ed54e2f4",
+      "source_relative": "Diode_SMD.3dshapes/D_SOD-123.stl"
+    },
+    {
+      "bytes": 21384,
+      "import_basename": "mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl",
+      "sha256": "2d212d4bdd55a180a45bca750a3ea509b9bf6e2413bfbfb5ee15556567e64c94",
+      "source_relative": "Inductor_SMD.3dshapes/L_0805_2012Metric.stl"
+    },
+    {
+      "bytes": 250484,
+      "import_basename": "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8",
+      "source_relative": "Package_DIP.3dshapes/DIP-8_W7.62mm.stl"
+    },
+    {
+      "bytes": 44384,
+      "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+      "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507",
+      "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl"
+    },
+    {
+      "bytes": 36684,
+      "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl",
+      "sha256": "f7503d3059c3ebe4e03ca4ddb744e3f9ae154c36d2bb53de4ecf3668f2518338",
+      "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23.stl"
+    },
+    {
+      "bytes": 15084,
+      "import_basename": "mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl",
+      "sha256": "81dcf6f1fad25c50fe6cc6d68758b3dbd555a99b42373a00e767568dce1571fd",
+      "source_relative": "Resistor_SMD.3dshapes/R_0805_2012Metric.stl"
+    },
+    {
+      "bytes": 31184,
+      "import_basename": "mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl",
+      "sha256": "04d843c1f44d08bb77261beff1ceafcdfcd4aadc88147ef534dca9d4d7bf545e",
+      "source_relative": "Resistor_SMD.3dshapes/R_Array_Concave_2x0603.stl"
+    },
+    {
+      "bytes": 60684,
+      "import_basename": "mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl",
+      "sha256": "11b01059a28ea1c2cf514e6e1f2c3ef8df9515d99cd0f3325801383e5a395e45",
+      "source_relative": "Resistor_SMD.3dshapes/R_Array_Concave_4x0603.stl"
+    },
+    {
+      "bytes": 112384,
+      "import_basename": "mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl",
+      "sha256": "3cf4c5bc0e78896dfbf9f2a7e5667b321500efe56d84c3a214f68b03a721d35b",
+      "source_relative": "Resistor_THT.3dshapes/R_Array_SIP4.stl"
+    },
+    {
+      "bytes": 141084,
+      "import_basename": "mdl_Resistor_THT.3dshapes_R_Array_SIP5_1ce3e53d2d1ca96e.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP5_1ce3e53d2d1ca96e.stl",
+      "sha256": "41a3afe4d0d8002f5fbe36192af393298c8ba5995e249458592c27cbf8c6f07f",
+      "source_relative": "Resistor_THT.3dshapes/R_Array_SIP5.stl"
+    },
+    {
+      "bytes": 212684,
+      "import_basename": "mdl_Resistor_THT.3dshapes_R_Array_SIP8_86a2c26a027a203d.stl",
+      "path": "openscad_models/Bundle.3dshapes/mdl_Resistor_THT.3dshapes_R_Array_SIP8_86a2c26a027a203d.stl",
+      "sha256": "c927fef27bc40ce8d603895d9d60f71b44993e844cd142291e899841e6984ff4",
+      "source_relative": "Resistor_THT.3dshapes/R_Array_SIP8.stl"
+    }
+  ],
+  "native_import_verified": false,
+  "native_netlist_verified": false,
+  "ready_for_3d_checks": true,
+  "refusals": [
+    {
+      "code": "DRILL_SLOT_UNSUPPORTED",
+      "report": "refusals/USB3_A_Molex_48393-001.json",
+      "source": "source/tests/fixtures/medium/Connector_USB.pretty/USB3_A_Molex_48393-001.kicad_mod"
+    },
+    {
+      "code": "DRILL_SLOT_UNSUPPORTED",
+      "report": "refusals/USB_A_Connfly_DS1098_Horizontal.json",
+      "source": "source/tests/fixtures/medium/Connector_USB.pretty/USB_A_Connfly_DS1098_Horizontal.kicad_mod"
+    },
+    {
+      "code": "DRILL_SLOT_UNSUPPORTED",
+      "report": "refusals/USB_C_Receptacle_G-Switch_GT-USB-7010ASV.json",
+      "source": "source/tests/fixtures/medium/Connector_USB.pretty/USB_C_Receptacle_G-Switch_GT-USB-7010ASV.kicad_mod"
+    },
+    {
+      "code": "DRILL_SLOT_UNSUPPORTED",
+      "report": "refusals/USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal.json",
+      "source": "source/tests/fixtures/medium/Connector_USB.pretty/USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal.kicad_mod"
+    },
+    {
+      "code": "DRILL_SLOT_UNSUPPORTED",
+      "report": "refusals/USB_C_Receptacle_Molex_105450-0101.json",
+      "source": "source/tests/fixtures/medium/Connector_USB.pretty/USB_C_Receptacle_Molex_105450-0101.kicad_mod"
+    },
+    {
+      "code": "DRILL_SLOT_UNSUPPORTED",
+      "report": "refusals/USB_Micro-B_Amphenol_10118194_Horizontal.json",
+      "source": "source/tests/fixtures/medium/Connector_USB.pretty/USB_Micro-B_Amphenol_10118194_Horizontal.kicad_mod"
+    },
+    {
+      "code": "PAD_OFFSET_UNSUPPORTED",
+      "report": "refusals/Vishay_HVM-DIP-3_W7.62mm.json",
+      "source": "source/tests/fixtures/medium/Package_DIP.pretty/Vishay_HVM-DIP-3_W7.62mm.kicad_mod"
+    },
+    {
+      "code": "CUSTOM_PAD_NONRECTANGULAR",
+      "report": "refusals/LFPAK33.json",
+      "source": "source/tests/fixtures/medium/Package_TO_SOT_SMD.pretty/LFPAK33.kicad_mod"
+    },
+    {
+      "code": "CUSTOM_PAD_NONRECTANGULAR",
+      "report": "refusals/SOT-89-3.json",
+      "source": "source/tests/fixtures/medium/Package_TO_SOT_SMD.pretty/SOT-89-3.kicad_mod"
+    },
+    {
+      "code": "CUSTOM_PAD_NONRECTANGULAR",
+      "report": "refusals/Vishay_PowerPAK_SC70-6L_Single.json",
+      "source": "source/tests/fixtures/medium/Package_TO_SOT_SMD.pretty/Vishay_PowerPAK_SC70-6L_Single.kicad_mod"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "control.C0805",
+      "imports": [
+        "mdl_Capacitor_SMD.3dshapes_C_0805_2012Metric_54dc537275d6d7ea.stl"
+      ],
+      "path": "scenes/control.C0805.scad"
+    },
+    {
+      "id": "control.Header6",
+      "imports": [
+        "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl"
+      ],
+      "path": "scenes/control.Header6.scad"
+    },
+    {
+      "id": "control.R0805",
+      "imports": [
+        "mdl_Resistor_SMD.3dshapes_R_0805_2012Metric_32579fcf66304c54.stl"
+      ],
+      "path": "scenes/control.R0805.scad"
+    },
+    {
+      "id": "curves.LegacyL",
+      "imports": [
+        "mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl"
+      ],
+      "path": "scenes/curves.LegacyL.scad"
+    },
+    {
+      "id": "curves.ModernL",
+      "imports": [
+        "mdl_Inductor_SMD.3dshapes_L_0805_2012Metric_0365923e5f028bd6.stl"
+      ],
+      "path": "scenes/curves.ModernL.scad"
+    },
+    {
+      "id": "electrical.SCR_AGK",
+      "imports": [
+        "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl"
+      ],
+      "path": "scenes/electrical.SCR_AGK.scad"
+    },
+    {
+      "id": "electrical.Speaker",
+      "imports": [
+        "mdl_Buzzer_Beeper.3dshapes_Speaker_CUI_CMR-1206S-67_590bd328f29c6a0b.stl"
+      ],
+      "path": "scenes/electrical.Speaker.scad"
+    },
+    {
+      "id": "body.FilledDiode",
+      "imports": [
+        "mdl_Diode_SMD.3dshapes_D_SOD-123_ab0ed97943d7ea32.stl"
+      ],
+      "path": "scenes/body.FilledDiode.scad"
+    },
+    {
+      "id": "body.MeterText",
+      "imports": [
+        "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x02_P2.54mm_V_4a64ae3a15a847fe.stl"
+      ],
+      "path": "scenes/body.MeterText.scad"
+    },
+    {
+      "id": "units.Array2",
+      "imports": [
+        "mdl_Resistor_SMD.3dshapes_R_Array_Concave_2x0603_a5a10a814338b9a2.stl"
+      ],
+      "path": "scenes/units.Array2.scad"
+    },
+    {
+      "id": "units.Array4",
+      "imports": [
+        "mdl_Resistor_SMD.3dshapes_R_Array_Concave_4x0603_df14394c4d8df713.stl"
+      ],
+      "path": "scenes/units.Array4.scad"
+    },
+    {
+      "id": "units.SIP4",
+      "imports": [
+        "mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl"
+      ],
+      "path": "scenes/units.SIP4.scad"
+    },
+    {
+      "id": "power.Amplifier8NC",
+      "imports": [
+        "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl"
+      ],
+      "path": "scenes/power.Amplifier8NC.scad"
+    },
+    {
+      "id": "power.Comparator8",
+      "imports": [
+        "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl"
+      ],
+      "path": "scenes/power.Comparator8.scad"
+    },
+    {
+      "id": "power.Regulator3",
+      "imports": [
+        "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23_269a7bc9c71b73bf.stl"
+      ],
+      "path": "scenes/power.Regulator3.scad"
+    },
+    {
+      "id": "pins.Clock5",
+      "imports": [
+        "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl"
+      ],
+      "path": "scenes/pins.Clock5.scad"
+    },
+    {
+      "id": "pins.DualClock8",
+      "imports": [
+        "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl"
+      ],
+      "path": "scenes/pins.DualClock8.scad"
+    },
+    {
+      "id": "pins.Hidden5",
+      "imports": [
+        "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl"
+      ],
+      "path": "scenes/pins.Hidden5.scad"
+    },
+    {
+      "id": "pins.Hidden6",
+      "imports": [
+        "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl"
+      ],
+      "path": "scenes/pins.Hidden6.scad"
+    },
+    {
+      "id": "pins.Inverted5",
+      "imports": [
+        "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl"
+      ],
+      "path": "scenes/pins.Inverted5.scad"
+    },
+    {
+      "id": "common.Network3",
+      "imports": [
+        "mdl_Resistor_THT.3dshapes_R_Array_SIP4_e85a27d696a92b5c.stl"
+      ],
+      "path": "scenes/common.Network3.scad"
+    },
+    {
+      "id": "common.Network4",
+      "imports": [
+        "mdl_Resistor_THT.3dshapes_R_Array_SIP5_1ce3e53d2d1ca96e.stl"
+      ],
+      "path": "scenes/common.Network4.scad"
+    },
+    {
+      "id": "common.Network7",
+      "imports": [
+        "mdl_Resistor_THT.3dshapes_R_Array_SIP8_86a2c26a027a203d.stl"
+      ],
+      "path": "scenes/common.Network7.scad"
+    }
+  ],
+  "schema_version": 1,
+  "summary": {
+    "bundles": 8,
+    "complete_chains": 23,
+    "components": 24,
+    "footprints": 5,
+    "generated_components": 24,
+    "manual_checks": 10,
+    "models": 15,
+    "refusals": 10,
+    "scenes": 23
+  },
+  "targets": {
+    "freepcb": "2.428",
+    "schemator": "1.429",
+    "units": "MM"
+  }
+}

@@ -1,0 +1,1078 @@
+{
+  "artifact_hashes_verified": true,
+  "components": [
+    {
+      "chain_complete": true,
+      "footprint": "components/c_Clock5_5b3e2fd2a363e205/footprint.fpl",
+      "gui_validated": false,
+      "id": "Clock5",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 44384,
+          "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+          "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "D",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "C",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "Q",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_Clock5_5b3e2fd2a363e205/report.json",
+      "source": {
+        "footprint_identifier": "Package_TO_SOT_SMD:SOT-23-5",
+        "footprint_sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "74LVC1G79",
+        "symbol_library": "../symbols/74xGxx.kicad_sym",
+        "symbol_library_sha256": "daa0c2b0ed7f39dd63833dac8721d621c97b12179b72d1157e7de7125ac08a8a"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_Clock5_5b3e2fd2a363e205/symbol.cds",
+      "target_footprint": "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_DualClock8_53ac1c9b9c1c7450/footprint.fpl",
+      "gui_validated": false,
+      "id": "DualClock8",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 250484,
+          "canonical_path": "models/Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+          "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "C",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "D",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "Q",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "C",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "D",
+                "style": 1,
+                "unit": 2
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "Q",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "7",
+            "pin": "7"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 3
+              }
+            ],
+            "pad": "8",
+            "pin": "8"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_DualClock8_53ac1c9b9c1c7450/report.json",
+      "source": {
+        "footprint_identifier": "Package_DIP:DIP-8_W7.62mm",
+        "footprint_sha256": "222fb44370968119abbd978176814cc43a71bc32ac2de275d8a3c418c0830fc6",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "74LVC2G79",
+        "symbol_library": "../symbols/74xGxx.kicad_sym",
+        "symbol_library_sha256": "daa0c2b0ed7f39dd63833dac8721d621c97b12179b72d1157e7de7125ac08a8a"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_DualClock8_53ac1c9b9c1c7450/symbol.cds",
+      "target_footprint": "fp_Package_DIP_DIP-8_W7.62mm_0462b6a97a26d090"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_Hidden5_26b4cc09f9280c8a/footprint.fpl",
+      "gui_validated": false,
+      "id": "Hidden5",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 44384,
+          "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+          "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "NIC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "V+",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_Hidden5_26b4cc09f9280c8a/report.json",
+      "source": {
+        "footprint_identifier": "Package_TO_SOT_SMD:SOT-23-5",
+        "footprint_sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761",
+        "selection": "explicit_config",
+        "source_footprint_property": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+        "symbol": "MIC845H",
+        "symbol_library": "../symbols/Comparator.kicad_sym",
+        "symbol_library_sha256": "7edcabe434cc8fe34d8c773483ab1ac5019829cf07836397c1689e7c3a3503bc"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_Hidden5_26b4cc09f9280c8a/symbol.cds",
+      "target_footprint": "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_Hidden6_a2290aba12d2b621/footprint.fpl",
+      "gui_validated": false,
+      "id": "Hidden6",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 258184,
+          "canonical_path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+          "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "DATA",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "NC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "NC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "CLOCK",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "6",
+            "pin": "6"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_Hidden6_a2290aba12d2b621/report.json",
+      "source": {
+        "footprint_identifier": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+        "footprint_sha256": "5f2993c50dbd5024384bf6fa972fcd10d40d0837039e1e371b326a27d9f5b8b7",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "AVR-PDI-6",
+        "symbol_library": "../symbols/Connector.kicad_sym",
+        "symbol_library_sha256": "f3820e341582909b9489769c3b32dcf613e205057a8b2b66f889cdb0b1b0473a"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_Hidden6_a2290aba12d2b621/symbol.cds",
+      "target_footprint": "fp_Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical_102db76fad6e653e"
+    },
+    {
+      "chain_complete": true,
+      "footprint": "components/c_Inverted5_23d3a089b4c41b8c/footprint.fpl",
+      "gui_validated": false,
+      "id": "Inverted5",
+      "model_resolution_diagnostics": [],
+      "models": [
+        {
+          "bytes": 44384,
+          "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+          "frame_validated": false,
+          "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+          "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+          "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507",
+          "source_reference": {
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+          "transform": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "native_import_verified": false,
+      "pin_mapping": {
+        "alternate_style_mismatch": false,
+        "duplicate_pad_numbers": [],
+        "duplicate_pin_numbers": [],
+        "extra_pads": [],
+        "mechanical_pads": 0,
+        "missing_pads": [],
+        "pad_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "pairs": [
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "1",
+            "pin": "1"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "2",
+            "pin": "2"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "GND",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "3",
+            "pin": "3"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "~",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "4",
+            "pin": "4"
+          },
+          {
+            "occurrences": [
+              {
+                "name": "VCC",
+                "style": 1,
+                "unit": 1
+              }
+            ],
+            "pad": "5",
+            "pin": "5"
+          }
+        ],
+        "scope": "Exact physical number identity; function, mechanical suitability and native netlist unverified",
+        "source_numbers": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "status": "verified",
+        "verified": true
+      },
+      "report": "components/c_Inverted5_23d3a089b4c41b8c/report.json",
+      "source": {
+        "footprint_identifier": "Package_TO_SOT_SMD:SOT-23-5",
+        "footprint_sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761",
+        "selection": "explicit_config",
+        "source_footprint_property": "",
+        "symbol": "74LVC1G125",
+        "symbol_library": "../symbols/74xGxx.kicad_sym",
+        "symbol_library_sha256": "daa0c2b0ed7f39dd63833dac8721d621c97b12179b72d1157e7de7125ac08a8a"
+      },
+      "source_model_references": [
+        {
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "source_target_mapping_verified": true,
+      "status": "generated_with_loss",
+      "symbol": "components/c_Inverted5_23d3a089b4c41b8c/symbol.cds",
+      "target_footprint": "fp_Package_TO_SOT_SMD_SOT-23-5_d9e25a7647ea8d43"
+    }
+  ],
+  "config_sha256": "d63df7f61cee531fe793aaecf7b7ae0d61d39d9db25ad3eb14d99058303d52bb",
+  "files": [
+    {
+      "bytes": 768,
+      "path": "README.txt",
+      "sha256": "fe77dd953cd77789079281a6f84fe3eb7f65cc571b433ebe55f59b5cad2ed74a"
+    },
+    {
+      "bytes": 3616,
+      "path": "components/c_Clock5_5b3e2fd2a363e205/footprint.fpl",
+      "sha256": "81eadb0893cf95222c82acf2904630e683e54bed2c82c194fab91ec798f06e67"
+    },
+    {
+      "bytes": 56318,
+      "path": "components/c_Clock5_5b3e2fd2a363e205/report.json",
+      "sha256": "a04240b61db5d8225f4ce33338779888f17f1ea07241207745e4a0edf5bc79c8"
+    },
+    {
+      "bytes": 2020,
+      "path": "components/c_Clock5_5b3e2fd2a363e205/symbol.cds",
+      "sha256": "90495abcacfc967902325f41ebc9dadc44a02c4a0b23bce244669cb9ef2fc62b"
+    },
+    {
+      "bytes": 4648,
+      "path": "components/c_DualClock8_53ac1c9b9c1c7450/footprint.fpl",
+      "sha256": "7669daf4a67eabea0ff781be33df1ca56fb620a146b51a9e5adab13f043a18a4"
+    },
+    {
+      "bytes": 88177,
+      "path": "components/c_DualClock8_53ac1c9b9c1c7450/report.json",
+      "sha256": "d41ad71dbe49c5d38959f106220f5944b46520e309616853552cf6d3b4dad931"
+    },
+    {
+      "bytes": 3249,
+      "path": "components/c_DualClock8_53ac1c9b9c1c7450/symbol.cds",
+      "sha256": "18daf8475258b13d03163b9fad9ac4746ba6b55432e60b9ed592c9e0a126eaa9"
+    },
+    {
+      "bytes": 3616,
+      "path": "components/c_Hidden5_26b4cc09f9280c8a/footprint.fpl",
+      "sha256": "81eadb0893cf95222c82acf2904630e683e54bed2c82c194fab91ec798f06e67"
+    },
+    {
+      "bytes": 73084,
+      "path": "components/c_Hidden5_26b4cc09f9280c8a/report.json",
+      "sha256": "032976a828762a0af4f30e37d137255cbd609f6791449273a4758d56def3af80"
+    },
+    {
+      "bytes": 2320,
+      "path": "components/c_Hidden5_26b4cc09f9280c8a/symbol.cds",
+      "sha256": "1fc2ac038078c2c9ad9704ab5b8329c15e29cca89f5ae0bb73128201fb5dac4b"
+    },
+    {
+      "bytes": 3719,
+      "path": "components/c_Hidden6_a2290aba12d2b621/footprint.fpl",
+      "sha256": "ed28cc157d5f1106f1edf62fc07906add7ad546d2c1b64cfb59177f655d8bac5"
+    },
+    {
+      "bytes": 71758,
+      "path": "components/c_Hidden6_a2290aba12d2b621/report.json",
+      "sha256": "07e1bb07d9b5fd3bbf11cfcf21ce13d3910e3c0ba4b4e325c1833949ea8a7246"
+    },
+    {
+      "bytes": 2834,
+      "path": "components/c_Hidden6_a2290aba12d2b621/symbol.cds",
+      "sha256": "35763c68d188b7ba5c2285d2e910cfcc9b394431879bec5053c87145349b7fd9"
+    },
+    {
+      "bytes": 3616,
+      "path": "components/c_Inverted5_23d3a089b4c41b8c/footprint.fpl",
+      "sha256": "81eadb0893cf95222c82acf2904630e683e54bed2c82c194fab91ec798f06e67"
+    },
+    {
+      "bytes": 59825,
+      "path": "components/c_Inverted5_23d3a089b4c41b8c/report.json",
+      "sha256": "7c291af2cc08e19ae50ec3d001806118512234a75a6fdaf24c978f51d8e9609a"
+    },
+    {
+      "bytes": 2271,
+      "path": "components/c_Inverted5_23d3a089b4c41b8c/symbol.cds",
+      "sha256": "1073e48d078f9895251980ba211a955680462115e0e88ee2fc35ef76103125ab"
+    },
+    {
+      "bytes": 258184,
+      "path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1"
+    },
+    {
+      "bytes": 250484,
+      "path": "models/Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8"
+    },
+    {
+      "bytes": 44384,
+      "path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+      "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507"
+    },
+    {
+      "bytes": 258184,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1"
+    },
+    {
+      "bytes": 250484,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8"
+    },
+    {
+      "bytes": 44384,
+      "path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+      "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507"
+    }
+  ],
+  "gui_validated": false,
+  "kind": "component_bundle",
+  "model_geometry_validated": false,
+  "models": [
+    {
+      "bytes": 258184,
+      "canonical_path": "models/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Connector_PinHeader_2.54mm.3dshapes_PinHeader_1x06_P2.54mm_V_8bd87857e511204a.stl",
+      "sha256": "0ce7ac295621dba994dcdb549dd436c7ca28466aae7dad82ad1d45934f505dc1",
+      "source_relative": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.stl"
+    },
+    {
+      "bytes": 250484,
+      "canonical_path": "models/Package_DIP.3dshapes/DIP-8_W7.62mm.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_DIP.3dshapes_DIP-8_W7.62mm_31cca7f26b74f516.stl",
+      "sha256": "9ce840ed4fcff379271f7300115728fff58e1868ad676ce9d62ccafed5cfdce8",
+      "source_relative": "Package_DIP.3dshapes/DIP-8_W7.62mm.stl"
+    },
+    {
+      "bytes": 44384,
+      "canonical_path": "models/Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl",
+      "frame_validated": false,
+      "import_basename": "mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+      "runtime_path": "openscad_models/Bundle.3dshapes/mdl_Package_TO_SOT_SMD.3dshapes_SOT-23-5_bc14922ffd39e0ca.stl",
+      "sha256": "fba5277f3bfa3c2a500350ddaf23f568ac97586b07c12b9f402849d3dcfc1507",
+      "source_relative": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.stl"
+    }
+  ],
+  "native_import_verified": false,
+  "native_setup": {
+    "3d_folder": "openscad_models/Bundle.3dshapes",
+    "freepcb_version": "2.428",
+    "project_units": "MM",
+    "schemator_version": "1.429"
+  },
+  "schema_version": 1,
+  "settings": {
+    "allow_missing_models": false,
+    "aperture_defaults": {
+      "mask_margin": 0.05,
+      "paste_margin": 0,
+      "paste_ratio": 0
+    },
+    "strict": false,
+    "symbol_hidden_pin_policy": "reveal-with-loss",
+    "symbol_no_connect_policy": "connectable-with-loss"
+  },
+  "summary": {
+    "complete_chains": 5,
+    "generated_components": 5,
+    "generated_with_loss": 5,
+    "models": 3,
+    "total": 5
+  }
+}
