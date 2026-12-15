@@ -161,7 +161,7 @@ class SchematorContractTests(unittest.TestCase):
     def test_multiunit_power_uses_numbered_terminals_and_virtual_body_styles_reject(self):
         lib=parse_library((PROJECT/'tests/fixtures/symbols/Comparator.kicad_sym').read_text())
         self.assertEqual(convert_symbol(lib,'LM393').document.components[0].pin_count,8)
-        with self.assertRaisesRegex(SymbolParseError,'Power/virtual'):
+        with self.assertRaisesRegex(SymbolParseError,'Global Power symbols require explicit'):
             convert_symbol(self.legacy,'GND')
         bad=modern();bad.symbols['Base'].units[0].style=2
         with self.assertRaisesRegex(SymbolParseError,'body style'):

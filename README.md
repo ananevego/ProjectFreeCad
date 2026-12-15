@@ -83,7 +83,9 @@ Alternate pins пока отклоняются. Добавлены
 Foreground rectangles/closed simple polygons/circles покрываются straight
 strokes с fill bound, default `--fill-tolerance 0.01`. Background передаётся
 только как boundary с occlusion loss; modern graphic text/legacy T — как
-body description с font/layout losses. Добавлены шесть real controls и две
+body description с font/layout losses. Точные дубли graphic records внутри
+одной секции удаляются из target с явной диагностикой; графика разных units
+сохраняется. Добавлены шесть real controls и две
 linked chains diode/meter. [Правила и проверки](docs/SYMBOL_BODY.md).
 
 2–16 секций с disjoint physical numbers размещаются рядом в одном native

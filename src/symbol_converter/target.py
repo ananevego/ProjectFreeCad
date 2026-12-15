@@ -203,7 +203,17 @@ def convert_symbol(library: Library, name: str, *, footprint_name: str | None = 
     fill_strokes=0
     body_corners=0
     for unit in symbol.units:
+        source_graphics_seen={}
         for index,graphic in enumerate(unit.graphics):
+            signature=repr((graphic.kind,graphic.geometry,graphic.width,graphic.fill,graphic.raw))
+            if signature in source_graphics_seen:
+                diagnostic('SYMBOL_EXACT_DUPLICATE_GRAPHIC_OMITTED','loss',
+                    'An exact repeated graphic record in the same source unit is emitted once. The original '
+                    'records remain in source_symbol in this report.',
+                    unit=unit.number,graphic=index,duplicate_of_graphic=source_graphics_seen[signature],
+                    source_kind=graphic.kind)
+                continue
+            source_graphics_seen[signature]=index
             if graphic.kind=='text':
                 if graphic.fill!='none':
                     raise SymbolParseError('Filled graphic text is outside the body profile')

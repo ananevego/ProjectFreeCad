@@ -155,10 +155,21 @@ class SymbolBodyTests(unittest.TestCase):
                 convert_symbol(modern(rectangle()),'Base',fill_tolerance=value)
         with patch('src.symbol_converter.target.MAX_SYMBOL_FILL_STROKES',300):
             with self.assertRaisesRegex(SymbolParseError,'4096 emitted'):
-                convert_symbol(modern(rectangle()+rectangle()),'Base')
+                convert_symbol(modern(rectangle()+rectangle(start='-1.001 -1')),'Base')
         with patch('src.symbol_converter.target.MAX_BODY_CORNERS',10):
             with self.assertRaisesRegex(SymbolParseError,'native corners'):
                 convert_symbol(modern(rectangle()),'Base')
+
+    def test_exact_duplicate_graphic_within_unit_is_emitted_once_with_loss(self):
+        duplicate=convert_symbol(modern(rectangle()+rectangle()),'Base')
+        single=convert_symbol(modern(rectangle()),'Base')
+        self.assertEqual(duplicate.cds,single.cds)
+        losses=[d for d in duplicate.report['diagnostics']
+                if d['code']=='SYMBOL_EXACT_DUPLICATE_GRAPHIC_OMITTED']
+        self.assertEqual(len(losses),1)
+        self.assertEqual(losses[0]['severity'],'loss')
+        self.assertEqual(losses[0]['context']['duplicate_of_graphic'],0)
+        self.assertEqual(losses[0]['context']['graphic'],1)
 
     def test_body_text_attaches_to_outline_without_adding_a_pin(self):
         result=convert_symbol(modern(rectangle('none')+text('Hz',at='0 0 90')),'Base')

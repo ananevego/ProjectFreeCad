@@ -116,7 +116,9 @@ class SymbolPowerTests(unittest.TestCase):
     def test_power_symbol_and_virtual_flags_remain_rejected(self):
         for attr,value in [('power',True),('in_bom',False),('on_board',False)]:
             source=modern(('power_in',));setattr(source.symbols['Base'],attr,value)
-            with self.subTest(attr=attr),self.assertRaisesRegex(SymbolParseError,'Power/virtual/BOM-excluded'):
+            message=('Global Power symbols require explicit' if attr=='power'
+                     else 'Virtual/BOM-excluded symbols are outside')
+            with self.subTest(attr=attr),self.assertRaisesRegex(SymbolParseError,message):
                 convert_symbol(source,'Base',no_connect_policy=POLICY)
 
     def test_invalid_nc_policy_rejects_even_when_no_nc_pin_exists(self):

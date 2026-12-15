@@ -22,6 +22,12 @@ rectangles автоматически не исправляются. В част
 из cache и современные LED_RGB со zero-size body rectangles остаются отказами.
 Поддержка нескольких реальных примеров не означает поддержку всего Device.
 
+Точная повторная graphic record внутри одной source unit теперь записывается
+в native output один раз. В report добавляется loss
+`SYMBOL_EXACT_DUPLICATE_GRAPHIC_OMITTED` с индексами обеих записей; исходные
+данные остаются в `source_symbol`. Графика разных logical units не сливается:
+она может изображать разные секции одного физического корпуса.
+
 Foreground fill переиспользует чистую геометрию существующего footprint
 tessellator, сохраняя source **Y up**. Footprint writer и его Y inversion не
 вызываются. Запись fill geometry идёт по сетке 10 NM; остальная symbol geometry
