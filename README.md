@@ -19,10 +19,12 @@ Writer создаёт `.cds` для R/C/connector, составных resistor p
 symbol → footprint → существующий STL на трёх controls; GUI и физическое
 совмещение 3D ещё впереди. Полная footprint-библиотека закреплена: 15 464 файла
 в 155 категориях: **14 109 FPL (91,24%) с известными losses**, 1 355 явных
-отказов; 542 теста проходят. Исходники и все успешные pad records проверены.
+отказов; полный набор из **545 тестов проходит** (`python3 -B -m unittest discover -s tests -q`).
+Исходники и все успешные pad records проверены.
 [Полный прогон, поставка и воспроизведение](docs/FULL_LIBRARY.md).
 [Порядок передачи другу для Windows-проверки](docs/WINDOWS_HANDOFF.md).
 [Критерии приёмки рабочего конвертера и STEP → STL-проба](docs/WORKING_CONVERTER_ACCEPTANCE.md).
+[Контекст проекта для Claude Code](CLAUDE.md).
 
 ## Исходные УГО KiCad
 
