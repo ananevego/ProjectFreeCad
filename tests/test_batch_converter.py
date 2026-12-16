@@ -11,6 +11,10 @@ from unittest.mock import patch
 from src.footprint_converter import ConversionError
 from src.footprint_converter import batch
 from test_footprint_converter import decode_fpl, source_pad
+try:
+    from _win_compat import symlink_or_skip
+except ImportError:
+    from tests._win_compat import symlink_or_skip
 
 PROJECT = Path(__file__).resolve().parents[1]
 
@@ -84,6 +88,8 @@ class BatchConverterTests(unittest.TestCase):
         self.assertTrue(report['unexpected_error'])
 
     def test_names_are_stable_unique_and_windows_safe_for_duplicate_source_names(self):
+        if os.name == 'nt':
+            self.skipTest("Windows filesystem rejects filenames with ':' or '?' or reserved device names like 'CON'")
         self.source('a.pretty/CON.kicad_mod')
         self.source('b.pretty/CON.kicad_mod')
         self.source('c.pretty/a:b.kicad_mod')
@@ -316,7 +322,7 @@ class BatchConverterTests(unittest.TestCase):
     def test_output_symlink_escape_and_unowned_artifact_are_refused(self):
         self.source('a.kicad_mod')
         self.output.mkdir()
-        (self.output/'footprints').symlink_to(self.input, target_is_directory=True)
+        symlink_or_skip(self.output/'footprints', self.input, target_is_directory=True)
         with self.assertRaises(ConversionError):
             self.run_batch()
         (self.output/'footprints').unlink()
@@ -331,11 +337,11 @@ class BatchConverterTests(unittest.TestCase):
         outside = self.base/'outside.kicad_mod'
         outside.write_text(footprint())
         self.source('a.kicad_mod')
-        (self.input/'b.kicad_mod').symlink_to(outside)
+        symlink_or_skip(self.input/'b.kicad_mod', outside)
         external_directory = self.base/'external'
         external_directory.mkdir()
         (external_directory/'c.kicad_mod').write_text(footprint())
-        (self.input/'linked').symlink_to(external_directory, target_is_directory=True)
+        symlink_or_skip(self.input/'linked', external_directory, target_is_directory=True)
         result = self.run_batch()
         self.assertEqual(result['summary']['total'], 2)
         self.assertEqual(result['summary']['generated'], 1)
@@ -346,7 +352,7 @@ class BatchConverterTests(unittest.TestCase):
         self.run_batch()
         original = (self.output/'manifest.json').read_bytes()
         (self.output/'reports').rename(self.output/'moved-reports')
-        (self.output/'reports').symlink_to(self.output/'moved-reports', target_is_directory=True)
+        symlink_or_skip(self.output/'reports', self.output/'moved-reports', target_is_directory=True)
         with self.assertRaisesRegex(ConversionError, 'symlink'):
             self.run_batch(resume=True)
         self.assertEqual((self.output/'manifest.json').read_bytes(), original)

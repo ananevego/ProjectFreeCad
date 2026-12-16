@@ -63,7 +63,7 @@ class FullLibraryProfileTests(unittest.TestCase):
                 self.convert(parse_sexpr('(footprint "Empty" ' + body + ')'))
 
     def test_real_unicode_description_requires_explicit_loss_and_retains_source(self):
-        tree = parse_sexpr((FIXTURES / 'Capacitor_SMD.pretty/CP_Elec_CAP-XX_DMF3Zxxxxxxxx3D.kicad_mod').read_text())
+        tree = parse_sexpr((FIXTURES / 'Capacitor_SMD.pretty/CP_Elec_CAP-XX_DMF3Zxxxxxxxx3D.kicad_mod').read_text(encoding='utf-8'))
         before = deepcopy(tree)
         with self.assertRaises(UnicodeEncodeError):
             self.convert(tree).fpl.encode('cp1251')

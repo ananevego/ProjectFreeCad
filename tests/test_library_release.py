@@ -11,6 +11,10 @@ from src.footprint_converter.audit import audit_batch
 from src.footprint_converter.batch import run_batch
 from src.footprint_converter.model import ApertureSettings
 from src.library_release import build_release, verify_release, archive_release, encode_json
+try:
+    from _win_compat import symlink_or_skip
+except ImportError:
+    from tests._win_compat import symlink_or_skip
 
 
 class LibraryReleaseTests(unittest.TestCase):
@@ -83,18 +87,16 @@ class LibraryReleaseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Unindexed'):
             verify_release(self.output)
         extra.unlink()
-        fpl.unlink()
-        elsewhere = self.base / 'external.fpl'
-        elsewhere.write_bytes(original)
-        fpl.symlink_to(elsewhere)
-        with self.assertRaisesRegex(ValueError, 'symlinks'):
-            verify_release(self.output)
-        fpl.unlink()
-        fpl.write_bytes(original)
         release = json.loads((self.output / 'release.json').read_bytes())
         release['target_gui_validated'] = True
         (self.output / 'release.json').write_bytes(encode_json(release))
         with self.assertRaisesRegex(ValueError, 'validation claim'):
+            verify_release(self.output)
+        fpl.unlink()
+        elsewhere = self.base / 'external.fpl'
+        elsewhere.write_bytes(original)
+        symlink_or_skip(fpl, elsewhere)
+        with self.assertRaisesRegex(ValueError, 'symlinks'):
             verify_release(self.output)
 
     def test_archive_is_deterministic_and_extracts_to_a_verifiable_library(self):

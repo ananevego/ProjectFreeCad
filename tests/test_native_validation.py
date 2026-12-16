@@ -13,6 +13,10 @@ from src.native_validation.kit import build_kit
 from src.native_validation.portable import (compile_scenes, digest, init_results, json_bytes,
     load_json, member, validate_results, verify_kit)
 from src.footprint_converter.parser import parse_sexpr, children
+try:
+    from _win_compat import symlink_or_skip
+except ImportError:
+    from tests._win_compat import symlink_or_skip
 
 PROJECT = Path(__file__).resolve().parents[1]
 
@@ -107,7 +111,7 @@ class NativeValidationTests(unittest.TestCase):
         shutil.copyfile(self.full/'README.md',p)
         extra=self.root/'extra.txt';extra.write_text('extra')
         with self.assertRaisesRegex(ValueError,'Unindexed'):verify_kit(self.root)
-        extra.unlink();(self.root/'results').symlink_to(Path(self.temp.name),target_is_directory=True)
+        extra.unlink();symlink_or_skip(self.root/'results', Path(self.temp.name), target_is_directory=True)
         with self.assertRaisesRegex(ValueError,'Symlink'):verify_kit(self.root)
 
     def test_unsafe_windows_paths_case_collisions_and_native_scope_claims_reject(self):

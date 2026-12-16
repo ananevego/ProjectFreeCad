@@ -16,6 +16,10 @@ from src.symbol_converter.schemator_format import parse_cds
 from src.symbol_converter.schemator_writer import write_cds
 from test_symbol_converter import library, symbol, pin
 from test_symbol_multiunit import multi
+try:
+    from _win_compat import symlink_or_skip
+except ImportError:
+    from tests._win_compat import symlink_or_skip
 
 
 def basic(name='Base', extra=''):
@@ -119,7 +123,7 @@ class SymbolBatchTests(unittest.TestCase):
             self.run_batch()
         self.assertEqual(destination.read_bytes(), b'user-owned')
         destination.unlink()
-        destination.symlink_to(self.path)
+        symlink_or_skip(destination, self.path)
         with self.assertRaisesRegex(ValueError, 'symlink|escapes'):
             self.run_batch()
         with self.assertRaisesRegex(ValueError, 'disjoint'):
