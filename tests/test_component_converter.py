@@ -21,6 +21,10 @@ from src.footprint_converter.model import ModelMatch, ModelReference
 from pathlib import PurePosixPath
 from src.symbol_converter import parse_library
 from src.symbol_converter.schemator_format import parse_cds
+try:
+    from _win_compat import symlink_or_skip
+except ImportError:
+    from tests._win_compat import symlink_or_skip
 
 PROJECT = Path(__file__).resolve().parents[1]
 FIXTURES = PROJECT/'tests/fixtures'
@@ -71,7 +75,7 @@ class ComponentConverterTests(unittest.TestCase):
 
     def edit_r(self, function):
         path = self.fpdir/'R_0805_2012Metric.kicad_mod'
-        path.write_text(function(path.read_text()))
+        path.write_text(function(path.read_text(encoding='utf-8')), encoding='utf-8')
 
     def manifest_write(self, result):
         (self.output/'manifest.json').write_bytes(bundle.json_bytes(result))
@@ -249,7 +253,7 @@ class ComponentConverterTests(unittest.TestCase):
     def test_model_symlink_outside_store_is_not_followed_into_bundle(self):
         self.r_only();original=self.models/MODEL_PATHS[0];original.unlink()
         external=self.base/'external.stl';external.write_bytes(b'external')
-        original.symlink_to(external)
+        symlink_or_skip(original, external)
         result = self.run_bundle()
         self.assertEqual(result['components'][0]['status'],'failed')
         self.assertEqual(result['models'],[])
@@ -312,6 +316,8 @@ class ComponentConverterTests(unittest.TestCase):
                                   PurePosixPath('category.3dshapes/file.stl')))
 
     def test_windows_unsafe_model_basename_is_ambiguous(self):
+        if os.name == 'nt':
+            self.skipTest("Windows filesystem rejects '?' in filename")
         self.r_only();self.model('Resistor_SMD.3dshapes/Bad?.stl')
         self.edit_r(lambda s:s.replace('/R_0805_2012Metric.step','/Bad?.step'))
         result=self.run_bundle()
@@ -410,12 +416,13 @@ class ComponentConverterTests(unittest.TestCase):
         self.assertFalse((self.models/'bundle').exists())
 
     def test_output_symlink_and_input_hardlink_are_rejected(self):
-        self.output.symlink_to(self.fpdir,target_is_directory=True)
-        with self.assertRaises(ValueError): self.run_bundle()
-        self.output.unlink();os.link(self.lib,self.output)
+        os.link(self.lib,self.output)
         before=self.lib.read_bytes()
         with self.assertRaises(ValueError): self.run_bundle()
         self.assertEqual(self.lib.read_bytes(),before)
+        self.output.unlink()
+        symlink_or_skip(self.output,self.fpdir,target_is_directory=True)
+        with self.assertRaises(ValueError): self.run_bundle()
 
     def test_config_duplicate_keys_casefold_ids_unknown_fields_and_nonfinite_values_rejected(self):
         mutations=[lambda c:c.update(schema_version=2),lambda c:c.update(extra=True),
@@ -453,11 +460,13 @@ class ComponentConverterTests(unittest.TestCase):
         with self.assertRaises(ValueError): verify_bundle(self.output)
 
     def test_unindexed_extra_file_symlink_and_traversal_are_rejected(self):
-        result=self.run_bundle();extra=self.output/'foreign.txt';extra.write_text('foreign')
-        with self.assertRaises(ValueError): verify_bundle(self.output)
-        extra.unlink();extra.symlink_to(self.lib)
+        result=self.run_bundle();original=deepcopy(result)
+        extra=self.output/'foreign.txt';extra.write_text('foreign')
         with self.assertRaises(ValueError): verify_bundle(self.output)
         extra.unlink();result['files'][0]['path']='../symbols/cache.lib';self.manifest_write(result)
+        with self.assertRaises(ValueError): verify_bundle(self.output)
+        self.manifest_write(original)
+        symlink_or_skip(extra,self.lib)
         with self.assertRaises(ValueError): verify_bundle(self.output)
 
     def test_false_gui_and_summary_claims_are_rejected(self):

@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+*.cds text eol=crlf
+*.csv text eol=crlf
+tests/fixtures/schemator/Detector_R3.component.txt text eol=crlf
+
+*.zip binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pyc binary
+*.stl binary
+*.pptx binary
+*.mp4 binary
+*.b binary

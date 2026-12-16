@@ -16,6 +16,10 @@ from src.footprint_converter.model import ApertureSettings
 from src.footprint_converter.batch import run_batch
 from src.footprint_converter.audit import audit_batch, read_pads
 from test_footprint_converter import source_pad
+try:
+    from _win_compat import symlink_or_skip
+except ImportError:
+    from tests._win_compat import symlink_or_skip
 
 PROJECT=Path(__file__).resolve().parents[1]
 CORPUS=PROJECT/'tests/fixtures/medium'
@@ -150,14 +154,14 @@ class FootprintCoverageTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,'checksum'):audit_batch(source,out)
 
     def test_audit_rejects_traversal_symlink_and_unfinished_manifest(self):
-        for mode in ('traversal','symlink','running'):
+        for mode in ('traversal','running','symlink'):
             with tempfile.TemporaryDirectory() as directory:
                 root_dir=Path(directory);source,out=self.make_batch(root_dir)
                 p=out/'manifest.json';m=json.loads(p.read_text());e=m['entries'][0]
                 if mode=='traversal':e['output_file']='../outside.fpl'
                 elif mode=='running':m['status']='running'
                 else:
-                    path=out/e['output_file'];outside=root_dir/'copy.fpl';shutil.move(path,outside);path.symlink_to(outside)
+                    path=out/e['output_file'];outside=root_dir/'copy.fpl';shutil.move(path,outside);symlink_or_skip(path,outside)
                 p.write_text(json.dumps(m))
                 with self.assertRaises(ValueError):audit_batch(source,out)
 

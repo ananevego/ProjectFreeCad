@@ -10,6 +10,10 @@ import unittest
 from unittest.mock import patch
 
 from src import library_corpus as corpus
+try:
+    from _win_compat import symlink_or_skip
+except ImportError:
+    from tests._win_compat import symlink_or_skip
 
 
 class LibraryCorpusTests(unittest.TestCase):
@@ -97,7 +101,7 @@ class LibraryCorpusTests(unittest.TestCase):
             self.prepare()
         self.assertEqual(sentinel.read_text(), 'retain')
         link = self.base / 'link'
-        link.symlink_to(self.output, target_is_directory=True)
+        symlink_or_skip(link, self.output, target_is_directory=True)
         with self.assertRaisesRegex(ValueError, 'new directory'):
             corpus.prepare_corpus(self.archive, self.tree, link)
 
